@@ -1,0 +1,1001 @@
+order_id,order_date,customer_name	,customer_email,city,region,product_name,category,brand,unit_price_php,quantity,discount_php,shipping_fee_php,payment_method,order_status
+1047,2025-08-26,Jody Layfield,jlayfield0@51.la,Taguig,Ilocos Region,Reusable Silicone Mixing Cups 10pcs,Palette Knives,Pebeo,1432.71,1,19.57,39,Maya,Cancelled
+1392,2025-11-29,Selby La Rosa,sla1@prweb.com,Quezon City,Soccsksargen,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Daler-Rowney,1207.26,2,27.99,39,GCash,Shipped
+1224,2025-08-28,Carmella MacVay,cmacvay2@yale.edu,Davao City,Ilocos Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Pouring Medium,Princeton,601.95,3,34.54,49,GCash,Shipped
+1385,2025-12-08,Laurens Charker,lcharker3@timesonline.co.uk,Marikina,Davao Region,Liquitex Basics Fluid Acrylic Set of 6,Glitter Paint,Daler-Rowney,605.34,2,43.92,39,COD,Cancelled
+1361,2025-05-15,Fredericka Annon,fannon4@ebay.com,Baguio,Davao Region,Palette Knife Stainless Steel 5pc Set,Iridescent Paint,Sakura,2043.3,3,41.89,39,Credit Card,Shipped
+1147,2025-08-23,Merry Needs,mneeds5@baidu.com,Makati,Northern Mindanao,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glitter Paint,DecoArt,2144.81,2,56.94,79,COD,Cancelled
+1068,2025-02-21,Gwendolin Quinton,gquinton6@goo.gl,Bacolod,Soccsksargen,Palette Knife Stainless Steel 5pc Set,Pouring Paint,Arteza,580.49,1,30.91,79,Credit Card,Shipped
+1106,2025-03-29,Britt Lethbury,blethbury7@google.pl,Quezon City,Ilocos Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Varnish & Sealers,DecoArt,948.81,3,68.83,39,GCash,Shipped
+1393,2025-09-08,Justin Seeds,jseeds8@google.co.uk,Baguio,CAR,Mont Marte Metallic Acrylic Paint 8-Piece Set,Stretched Canvas,Mont Marte,1522.56,1,82.83,0,Maya,Delivered
+1198,2025-06-06,Nolie Southernwood,nsouthernwood9@scientificamerican.com,Manila,Northern Mindanao,Mont Marte Metallic Acrylic Paint 8-Piece Set,Mixing Tools,Faber-Castell,1790.14,1,64.14,99,COD,Cancelled
+1392,2025-06-07,Ertha Castanone,ecastanonea@guardian.co.uk,Iloilo City,Davao Region,Princeton Round Brush Set 6pcs,Glow Paint,Mont Marte,2303.08,1,8.55,99,ShopeePay,Shipped
+1004,2025-05-20,Lauretta Newband,lnewbandb@wiley.com,Davao City,Cagayan Valley,Liquitex Basics Fluid Acrylic Set of 6,Varnish & Sealers,Arteza,1197.14,1,78.2,99,COD,Shipped
+1140,2025-01-24,Mommy Deme,mdemec@wp.com,Manila,Davao Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glow Paint,Arteza,1712.44,2,59.17,49,ShopeePay,Shipped
+1106,2025-06-16,Karin Norrey,knorreyd@bloomberg.com,Bacolod,Central Luzon,Mont Marte Metallic Acrylic Paint 8-Piece Set,Neon Paint,Faber-Castell,584.83,2,63.15,39,ShopeePay,Shipped
+1373,2025-11-14,Abe Maile,amailee@blog.com,Pasig,Ilocos Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Palette Knives,DecoArt,2250.91,3,24.81,39,Maya,Shipped
+1340,2025-08-19,Quinlan Danilyuk,qdanilyukf@jugem.jp,Las Piñas,NCR,Arteza Stretched Canvas 8x10 Pack of 5,Varnish & Sealers,Pebeo,471.89,2,65.48,79,Credit Card,Cancelled
+1234,2025-04-02,Rosita Bidewel,rbidewelg@bandcamp.com,Dasmariñas,Cagayan Valley,Liquitex Gloss Varnish 237ml,Fluid Acrylic,Winsor & Newton,2428.38,1,1.67,0,Maya,Delivered
+1322,2025-07-03,Riobard Romaint,rromainth@wired.com,Cebu City,Ilocos Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Glow Paint,Princeton,805.52,1,3.91,0,Maya,Cancelled
+1228,2025-02-04,Anna-maria O'Neill,aoneilli@slideshare.net,Manila,Western Visayas,Liquitex Basics Fluid Acrylic Set of 6,Mixing Tools,Princeton,905.46,3,8.1,99,COD,Delivered
+1200,2025-12-16,Lorettalorna Leggott,lleggottj@forbes.com,Quezon City,Eastern Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Glitter Paint,Arteza,106.97,3,50.07,79,GCash,Shipped
+1100,2025-12-27,Adara McCandie,amccandiek@nature.com,Makati,Mimaropa,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pearl Paint,Liquitex,379.12,2,59.4,49,ShopeePay,Shipped
+1185,2025-05-25,Bryant Ryott,bryottl@google.co.uk,Davao City,Ilocos Region,Liquitex Pouring Medium 473ml,Mixing Tools,Winsor & Newton,989.77,1,53.45,49,COD,Delivered
+1127,2025-05-04,Ardyth Daingerfield,adaingerfieldm@google.cn,Manila,Calabarzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Palette Knives,Liquitex,207.83,1,54.05,0,GCash,Shipped
+1186,2025-11-06,Saunderson McAuley,smcauleyn@smh.com.au,Parañaque,Calabarzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Fluid Acrylic,Sakura,792.2,2,43.4,39,ShopeePay,Shipped
+1245,2025-02-10,Desiree Josovich,djosovicho@timesonline.co.uk,Baguio,Northern Mindanao,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Faber-Castell,946.95,3,76.21,79,ShopeePay,Cancelled
+1194,2025-11-06,Alis Drewet,adrewetp@dailymotion.com,Mandaluyong,Ilocos Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pearl Paint,Pebeo,1115.61,1,0.25,99,ShopeePay,Cancelled
+1157,2025-11-30,Fergus Jamieson,fjamiesonq@pen.io,Cebu City,Ilocos Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Palette Knives,Princeton,1653.57,3,85.31,99,ShopeePay,Cancelled
+1388,2025-08-21,Beilul Banthorpe,bbanthorper@cocolog-nifty.com,Parañaque,CAR,Arteza Stretched Canvas 8x10 Pack of 5,Fluid Acrylic,DecoArt,2026.24,2,24.75,49,GCash,Delivered
+1298,2025-10-15,Ker Wilds,kwildss@cornell.edu,Baguio,Calabarzon,Princeton Round Brush Set 6pcs,Brushes,Sakura,2170.47,2,31.18,49,Maya,Shipped
+1344,2025-10-20,Duky O'Shaughnessy,doshaughnessyt@independent.co.uk,Quezon City,Bicol Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Glow Paint,Sakura,980.08,2,71.59,0,Maya,Shipped
+1148,2025-10-11,Connie Blayd,cblaydu@freewebs.com,Pasig,CAR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Iridescent Paint,Mont Marte,709.47,3,61.19,49,GCash,Delivered
+1090,2025-04-16,Andee Colbeck,acolbeckv@pcworld.com,Iloilo City,Central Luzon,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pearl Paint,Faber-Castell,305.49,3,20.76,99,GCash,Cancelled
+1311,2025-09-24,Charlena Chalcraft,cchalcraftw@merriam-webster.com,Manila,Ilocos Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Fluid Acrylic,DecoArt,1324.18,2,21.46,49,ShopeePay,Cancelled
+1273,2025-02-07,Erik Augar,eaugarx@weibo.com,Manila,Central Luzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pearl Paint,Sakura,2352.05,3,47.92,0,GCash,Cancelled
+1141,2025-02-02,Cory Dallman,cdallmany@bbc.co.uk,Marikina,Bicol Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Arteza,100.65,3,60.31,0,Credit Card,Cancelled
+1306,2025-11-19,Rice Getch,rgetchz@msu.edu,Pasig,Western Visayas,Reusable Silicone Mixing Cups 10pcs,Pouring Medium,Pebeo,1480.96,2,64.68,39,Credit Card,Delivered
+1079,2025-01-27,Rickard Doram,rdoram10@salon.com,Taguig,Western Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Medium,Winsor & Newton,1730.87,1,41.01,39,COD,Delivered
+1137,2025-12-02,Humphrey Pacheco,hpacheco11@printfriendly.com,Makati,Mimaropa,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Pentel,744.81,2,59.41,39,Maya,Cancelled
+1031,2025-08-25,Zebedee Ellins,zellins12@wikia.com,Davao City,Ilocos Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glow Paint,Sakura,1707.67,3,19.54,79,Credit Card,Shipped
+1196,2025-03-26,Cristen Shemelt,cshemelt13@nps.gov,Las Piñas,Eastern Visayas,Palette Knife Stainless Steel 5pc Set,Mixing Tools,Sakura,555.21,2,50.98,39,COD,Delivered
+1038,2025-10-17,Pat Novichenko,pnovichenko14@cbsnews.com,Baguio,Central Luzon,Princeton Round Brush Set 6pcs,Varnish & Sealers,Daler-Rowney,2280.73,2,41.93,99,COD,Shipped
+1271,2025-07-14,Isaak Woan,iwoan15@qq.com,Manila,CAR,Arteza Stretched Canvas 8x10 Pack of 5,Palette Knives,Faber-Castell,2279.4,1,85.48,99,ShopeePay,Shipped
+1194,2025-03-14,Allis Brophy,abrophy16@123-reg.co.uk,Pasig,Northern Mindanao,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Mixing Tools,Daler-Rowney,536.03,2,16.24,99,COD,Shipped
+1088,2025-03-07,Justino Leale,jleale17@wikipedia.org,Parañaque,Cagayan Valley,Arteza Iridescent Acrylic Paint Set 24 Colors,Fluid Acrylic,Mont Marte,768.48,1,70.78,49,Maya,Cancelled
+1062,2025-04-03,Roze Hebden,rhebden18@so-net.ne.jp,Marikina,Western Visayas,Reusable Silicone Mixing Cups 10pcs,Stretched Canvas,Faber-Castell,853.37,1,49.79,49,ShopeePay,Cancelled
+1345,2025-06-30,Mitzi Coalburn,mcoalburn19@addthis.com,Mandaluyong,Bicol Region,Liquitex Basics Fluid Acrylic Set of 6,Varnish & Sealers,Pebeo,1063.12,1,47.82,79,ShopeePay,Delivered
+1249,2025-01-06,Amelina Aronovich,aaronovich1a@examiner.com,Bacolod,Soccsksargen,Arteza Iridescent Acrylic Paint Set 24 Colors,Palette Knives,Mont Marte,1973.6,3,43.29,79,ShopeePay,Delivered
+1378,2025-06-24,Margy Maseres,mmaseres1b@economist.com,Las Piñas,Soccsksargen,Arteza Iridescent Acrylic Paint Set 24 Colors,Stretched Canvas,Winsor & Newton,2297.6,2,43.64,49,ShopeePay,Delivered
+1233,2025-05-23,Aloysia Naisby,anaisby1c@topsy.com,Cebu City,Davao Region,Palette Knife Stainless Steel 5pc Set,Stretched Canvas,Faber-Castell,190.2,2,45.18,0,COD,Shipped
+1125,2025-07-05,Feodor Vittori,fvittori1d@youtu.be,Dasmariñas,Calabarzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Pouring Medium,Sakura,116.01,3,4.29,39,ShopeePay,Shipped
+1331,2025-09-07,Lorianna Capron,lcapron1e@miibeian.gov.cn,Iloilo City,Northern Mindanao,Arteza Iridescent Acrylic Paint Set 24 Colors,Stretched Canvas,Winsor & Newton,248.31,1,54.22,79,GCash,Cancelled
+1283,2025-05-03,Korie Remmer,kremmer1f@indiatimes.com,Mandaluyong,Davao Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Stretched Canvas,Golden,1710.97,3,72.7,39,Credit Card,Shipped
+1155,2025-01-27,Shawnee Mebius,smebius1g@phoca.cz,Mandaluyong,Central Luzon,Arteza Stretched Canvas 8x10 Pack of 5,Brushes,DecoArt,1864.89,1,88.2,99,COD,Shipped
+1030,2025-05-21,Lauryn Conley,lconley1h@ustream.tv,Marikina,Ilocos Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glitter Paint,DecoArt,948.27,1,3.55,39,ShopeePay,Delivered
+1342,2025-07-24,Kristoforo Mussett,kmussett1i@miitbeian.gov.cn,Marikina,Bicol Region,Reusable Silicone Mixing Cups 10pcs,Metallic Paint,Sakura,1997.32,2,45.41,79,COD,Shipped
+1392,2025-07-12,Saw Harkess,sharkess1j@dedecms.com,Makati,NCR,Liquitex Gloss Varnish 237ml,Pouring Medium,Daler-Rowney,638.83,1,60.11,39,COD,Cancelled
+1258,2025-05-18,Shelley Lupton,slupton1k@list-manage.com,Davao City,Ilocos Region,Arteza Stretched Canvas 8x10 Pack of 5,Neon Paint,Mont Marte,207.72,1,18.66,79,ShopeePay,Shipped
+1043,2025-04-20,Jelene Bereford,jbereford1l@diigo.com,Davao City,Calabarzon,Reusable Silicone Mixing Cups 10pcs,Stretched Canvas,Daler-Rowney,1159.97,2,79.94,0,Maya,Shipped
+1400,2025-01-18,Jenifer Brotheridge,jbrotheridge1m@google.it,Mandaluyong,Central Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Varnish & Sealers,Mont Marte,1524.0,2,37.47,39,COD,Delivered
+1300,2025-08-07,Erminie Braiden,ebraiden1n@pbs.org,Quezon City,Bicol Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pearl Paint,Princeton,479.55,1,48.56,0,ShopeePay,Cancelled
+1033,2025-03-15,Theda Russe,trusse1o@google.fr,Marikina,Central Visayas,Reusable Silicone Mixing Cups 10pcs,Neon Paint,Golden,493.88,1,40.84,0,ShopeePay,Cancelled
+1002,2025-01-05,Mariam Hurling,mhurling1p@slashdot.org,Cebu City,NCR,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pearl Paint,Pebeo,2488.51,1,39.52,99,GCash,Cancelled
+1323,2025-03-03,Jobye Beavers,jbeavers1q@hp.com,Baguio,Ilocos Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Fluid Acrylic,Mont Marte,418.35,1,10.08,0,ShopeePay,Cancelled
+1385,2025-02-11,Barnaby Waskett,bwaskett1r@godaddy.com,Baguio,Ilocos Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Brushes,Sakura,2131.36,2,34.46,99,COD,Shipped
+1296,2025-04-11,Paige Scurr,pscurr1s@example.com,Davao City,Central Luzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Varnish & Sealers,Winsor & Newton,1438.52,3,14.11,39,Maya,Delivered
+1398,2025-11-15,Kareem Lamas,klamas1t@skyrock.com,Makati,Cagayan Valley,Palette Knife Stainless Steel 5pc Set,Pearl Paint,Pebeo,2187.63,3,57.81,0,Credit Card,Delivered
+1054,2025-07-11,Anjanette Cooch,acooch1u@usgs.gov,Bacolod,CAR,Arteza Stretched Canvas 8x10 Pack of 5,Brushes,Golden,1037.26,1,74.79,99,ShopeePay,Shipped
+1278,2025-08-07,Inglis Grassett,igrassett1v@umn.edu,Dasmariñas,Western Visayas,Princeton Round Brush Set 6pcs,Neon Paint,Liquitex,1433.81,2,65.83,99,Maya,Shipped
+1140,2025-09-22,Sansone Bestman,sbestman1w@loc.gov,Pasig,Northern Mindanao,Princeton Round Brush Set 6pcs,Brushes,Mont Marte,1928.68,1,81.28,49,GCash,Cancelled
+1033,2025-08-24,Celka Balmer,cbalmer1x@sakura.ne.jp,Parañaque,Mimaropa,Reusable Silicone Mixing Cups 10pcs,Iridescent Paint,Pebeo,2280.07,1,65.0,39,ShopeePay,Delivered
+1175,2025-09-23,Louisette Ruppele,lruppele1y@chronoengine.com,Quezon City,Mimaropa,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Paint,Princeton,253.86,3,78.42,79,Maya,Shipped
+1313,2025-09-14,Worthy Corzon,wcorzon1z@answers.com,Las Piñas,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Metallic Paint,Winsor & Newton,1229.81,1,42.78,99,GCash,Shipped
+1021,2025-08-08,Hyman Rahlof,hrahlof20@cloudflare.com,Bacolod,Western Visayas,Palette Knife Stainless Steel 5pc Set,Pearl Paint,Winsor & Newton,852.24,2,50.21,99,Credit Card,Shipped
+1309,2025-07-10,Kenyon Blackborne,kblackborne21@amazonaws.com,Iloilo City,Central Luzon,Liquitex Pouring Medium 473ml,Pouring Paint,DecoArt,1112.31,1,38.51,39,Maya,Cancelled
+1272,2025-03-09,Emera Meckiff,emeckiff22@spiegel.de,Dasmariñas,Mimaropa,Palette Knife Stainless Steel 5pc Set,Stretched Canvas,Golden,296.07,3,8.12,39,Credit Card,Delivered
+1077,2025-01-24,Darrin Klaes,dklaes23@istockphoto.com,Taguig,Calabarzon,Reusable Silicone Mixing Cups 10pcs,Fluid Acrylic,Princeton,1002.37,2,6.38,39,COD,Cancelled
+1362,2025-05-22,Cynthie Labbey,clabbey24@domainmarket.com,Dasmariñas,Ilocos Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Iridescent Paint,Golden,2404.12,1,84.81,39,Maya,Shipped
+1365,2025-12-19,Terrance Beachamp,tbeachamp25@scribd.com,Las Piñas,Ilocos Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Pearl Paint,Liquitex,640.83,2,24.74,79,COD,Delivered
+1159,2025-08-20,Christi Rounce,crounce26@ovh.net,Bacolod,Mimaropa,Palette Knife Stainless Steel 5pc Set,Pouring Medium,Mont Marte,1351.92,3,5.89,49,Maya,Cancelled
+1021,2025-03-16,Ashbey Roly,aroly27@nba.com,Makati,Central Luzon,Princeton Round Brush Set 6pcs,Pouring Paint,Sakura,127.23,3,40.6,49,GCash,Shipped
+1104,2025-01-02,Leanora McCaskill,lmccaskill28@odnoklassniki.ru,Baguio,NCR,Liquitex Pouring Medium 473ml,Brushes,Pebeo,468.5,3,50.64,79,GCash,Delivered
+1089,2025-10-25,Leilah Molloy,lmolloy29@edublogs.org,Makati,Ilocos Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pouring Paint,Golden,2062.77,1,11.48,49,Credit Card,Shipped
+1262,2025-08-23,Marlane Lowth,mlowth2a@mozilla.org,Bacolod,Eastern Visayas,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Glitter Paint,Arteza,1675.3,3,59.94,99,ShopeePay,Delivered
+1040,2025-08-29,Ruggiero Van Der Weedenburg,rvan2b@fda.gov,Marikina,Central Visayas,Liquitex Gloss Varnish 237ml,Pouring Medium,Golden,353.6,3,88.31,0,COD,Shipped
+1208,2025-07-24,Sydney Hamnet,shamnet2c@furl.net,Taguig,Davao Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glitter Paint,Pentel,582.1,3,12.68,49,COD,Delivered
+1026,2025-09-23,Weston Volette,wvolette2d@amazon.de,Iloilo City,Mimaropa,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Iridescent Paint,Princeton,532.13,3,3.88,79,Maya,Cancelled
+1079,2025-04-05,Florry Hews,fhews2e@mayoclinic.com,Dasmariñas,NCR,Arteza Stretched Canvas 8x10 Pack of 5,Glow Paint,Liquitex,2183.97,3,2.8,99,Credit Card,Cancelled
+1136,2025-04-21,Lil Bilbee,lbilbee2f@oakley.com,Quezon City,Soccsksargen,Arteza Iridescent Acrylic Paint Set 24 Colors,Fluid Acrylic,Princeton,1646.48,2,13.11,99,ShopeePay,Shipped
+1190,2025-01-05,Nancee Grinley,ngrinley2g@google.pl,Parañaque,Bicol Region,Palette Knife Stainless Steel 5pc Set,Glitter Paint,Pentel,506.39,3,62.5,79,Credit Card,Delivered
+1117,2025-09-18,Luise Kitchinghan,lkitchinghan2h@cnet.com,Pasig,Cagayan Valley,DecoArt Glitter Acrylic Paint Set 6x59ml,Neon Paint,Sakura,362.19,1,47.25,49,ShopeePay,Delivered
+1282,2025-04-27,Francklyn Donegan,fdonegan2i@seesaa.net,Mandaluyong,Bicol Region,Princeton Round Brush Set 6pcs,Stretched Canvas,DecoArt,1896.04,2,65.44,49,Maya,Cancelled
+1202,2025-07-23,Fredek Boays,fboays2j@ustream.tv,Davao City,NCR,Liquitex Gloss Varnish 237ml,Mixing Tools,Princeton,1956.6,2,77.91,99,ShopeePay,Cancelled
+1304,2025-06-24,Derick Cordeau],dcordeau2k@eventbrite.com,Cebu City,Soccsksargen,Winsor & Newton Galeria Acrylic 120ml Titanium White,Varnish & Sealers,Pentel,1622.38,3,59.78,39,Credit Card,Cancelled
+1139,2025-11-15,Darnell Fullerton,dfullerton2l@cafepress.com,Manila,NCR,Arteza Iridescent Acrylic Paint Set 24 Colors,Pearl Paint,Faber-Castell,474.76,3,50.0,49,GCash,Shipped
+1224,2025-09-12,Johnath Manuelli,jmanuelli2m@flavors.me,Mandaluyong,Northern Mindanao,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Iridescent Paint,DecoArt,1700.83,3,43.67,49,GCash,Shipped
+1022,2025-10-17,Kylen Polland,kpolland2n@pinterest.com,Davao City,Soccsksargen,Winsor & Newton Galeria Acrylic 120ml Titanium White,Neon Paint,DecoArt,974.5,3,42.69,49,Maya,Delivered
+1379,2025-06-25,Layla Akers,lakers2o@merriam-webster.com,Pasig,Western Visayas,Liquitex Gloss Varnish 237ml,Glow Paint,Princeton,320.51,3,28.12,49,Credit Card,Delivered
+1060,2025-06-13,Ardyce Desantis,adesantis2p@cargocollective.com,Mandaluyong,Soccsksargen,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Palette Knives,Winsor & Newton,1921.71,1,57.36,0,Credit Card,Cancelled
+1287,2025-10-31,Dougy Iddon,diddon2q@clickbank.net,Davao City,Western Visayas,Liquitex Basics Fluid Acrylic Set of 6,Varnish & Sealers,Daler-Rowney,381.28,1,26.95,0,Credit Card,Delivered
+1127,2025-11-25,Maybelle Arnoll,marnoll2r@homestead.com,Manila,Mimaropa,Winsor & Newton Galeria Acrylic 120ml Titanium White,Brushes,DecoArt,1932.48,3,48.23,99,ShopeePay,Delivered
+1083,2025-04-05,Ericka Pococke,epococke2s@myspace.com,Manila,Soccsksargen,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pouring Medium,Arteza,1105.44,2,12.96,79,Maya,Delivered
+1183,2025-10-15,Nisse Dowdeswell,ndowdeswell2t@google.de,Taguig,Bicol Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Glitter Paint,Mont Marte,1420.36,1,50.74,99,Credit Card,Cancelled
+1279,2025-03-12,Dolf Marciek,dmarciek2u@bloomberg.com,Mandaluyong,Mimaropa,Winsor & Newton Galeria Acrylic 120ml Titanium White,Iridescent Paint,Daler-Rowney,907.69,1,41.02,99,GCash,Delivered
+1327,2025-09-18,Kirbee O' Ronan,ko2v@prweb.com,Quezon City,Bicol Region,Liquitex Pouring Medium 473ml,Brushes,Golden,1114.24,1,15.21,99,ShopeePay,Delivered
+1347,2025-04-03,Susanna Billany,sbillany2w@icio.us,Las Piñas,Calabarzon,Liquitex Basics Fluid Acrylic Set of 6,Varnish & Sealers,Pebeo,2331.25,3,88.32,49,GCash,Delivered
+1262,2025-05-12,Vanny Petrushkevich,vpetrushkevich2x@vistaprint.com,Bacolod,Western Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Varnish & Sealers,Sakura,284.69,1,62.54,39,GCash,Delivered
+1162,2025-02-18,Rickie Gronowe,rgronowe2y@arizona.edu,Dasmariñas,NCR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Stretched Canvas,Winsor & Newton,2151.84,3,44.97,0,Credit Card,Delivered
+1269,2025-03-07,Morgan Larsen,mlarsen2z@economist.com,Marikina,Ilocos Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Fluid Acrylic,Princeton,2097.54,2,75.07,79,Credit Card,Delivered
+1144,2025-03-28,Heath Elwell,helwell30@csmonitor.com,Makati,NCR,Liquitex Pouring Medium 473ml,Stretched Canvas,Princeton,614.69,3,81.09,49,Maya,Delivered
+1211,2025-10-25,Emmalee Spencelayh,espencelayh31@who.int,Taguig,Northern Mindanao,Reusable Silicone Mixing Cups 10pcs,Neon Paint,Princeton,2075.5,1,43.8,39,ShopeePay,Cancelled
+1389,2025-07-04,Robby Staynes,rstaynes32@sbwire.com,Las Piñas,Ilocos Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Varnish & Sealers,Mont Marte,575.0,2,29.25,99,ShopeePay,Shipped
+1027,2025-09-29,Doralynne Jellico,djellico33@vimeo.com,Dasmariñas,Central Visayas,Liquitex Basics Fluid Acrylic Set of 6,Fluid Acrylic,Princeton,2034.49,1,60.68,79,ShopeePay,Shipped
+1055,2025-08-10,Cloe Singyard,csingyard34@tamu.edu,Taguig,Central Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Brushes,Winsor & Newton,674.17,2,29.51,49,Credit Card,Shipped
+1027,2025-11-28,Calli Spires,cspires35@abc.net.au,Davao City,Central Luzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Neon Paint,Golden,598.64,2,47.94,39,ShopeePay,Shipped
+1061,2025-01-06,Zachariah Akess,zakess36@forbes.com,Parañaque,Western Visayas,Liquitex Pouring Medium 473ml,Pearl Paint,Arteza,1362.55,1,86.91,79,COD,Delivered
+1319,2025-04-07,Benson Borgnol,bborgnol37@thetimes.co.uk,Las Piñas,Western Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Brushes,Liquitex,574.04,1,15.88,49,Credit Card,Cancelled
+1348,2025-04-28,Odella Fuidge,ofuidge38@msn.com,Taguig,Eastern Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Faber-Castell,2174.92,1,11.46,49,GCash,Cancelled
+1145,2025-09-14,Alejandro Iddenden,aiddenden39@statcounter.com,Iloilo City,CAR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Stretched Canvas,Winsor & Newton,260.56,3,1.34,99,Maya,Cancelled
+1049,2025-06-30,Ranee Rhoades,rrhoades3a@comsenz.com,Baguio,Cagayan Valley,Liquitex Gloss Varnish 237ml,Fluid Acrylic,DecoArt,433.44,2,60.78,49,Maya,Shipped
+1381,2025-01-31,Linzy Sherebrook,lsherebrook3b@gnu.org,Taguig,Cagayan Valley,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Mixing Tools,Daler-Rowney,530.16,3,39.0,49,ShopeePay,Cancelled
+1251,2025-05-18,Rasia Sergeant,rsergeant3c@dropbox.com,Baguio,Eastern Visayas,Liquitex Pouring Medium 473ml,Metallic Paint,Liquitex,2443.09,3,20.07,0,Credit Card,Shipped
+1053,2025-09-02,Leone Kyffin,lkyffin3d@illinois.edu,Makati,Cagayan Valley,Mont Marte Metallic Acrylic Paint 8-Piece Set,Brushes,Pebeo,1621.84,2,80.39,79,GCash,Cancelled
+1400,2025-05-03,Micheline Jakubovsky,mjakubovsky3e@yelp.com,Pasig,Eastern Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Fluid Acrylic,Winsor & Newton,1666.44,1,56.66,49,COD,Delivered
+1201,2025-07-10,Malanie Isaacs,misaacs3f@ning.com,Makati,Northern Mindanao,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pouring Paint,Mont Marte,1045.53,2,17.45,39,COD,Delivered
+1263,2025-12-30,Solomon Von Der Empten,svon3g@bloglines.com,Baguio,Eastern Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Metallic Paint,Sakura,1803.83,3,12.83,79,COD,Delivered
+1356,2025-06-23,Cort De Gregario,cde3h@soundcloud.com,Davao City,Calabarzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Sakura,265.49,3,8.09,49,ShopeePay,Shipped
+1391,2025-08-06,Warde Coolbear,wcoolbear3i@parallels.com,Bacolod,Northern Mindanao,DecoArt Glitter Acrylic Paint Set 6x59ml,Pearl Paint,Golden,1469.22,2,56.19,0,GCash,Shipped
+1261,2025-05-27,Hildagarde Joreau,hjoreau3j@4shared.com,Pasig,Bicol Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Mixing Tools,Arteza,262.73,2,4.07,0,Credit Card,Cancelled
+1394,2025-12-05,Juliette Jenken,jjenken3k@lycos.com,Dasmariñas,Central Luzon,Reusable Silicone Mixing Cups 10pcs,Fluid Acrylic,Arteza,1908.98,1,80.85,79,GCash,Shipped
+1016,2025-01-09,Luce Scurrey,lscurrey3l@meetup.com,Bacolod,CAR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pouring Paint,Princeton,273.92,3,0.61,49,Maya,Delivered
+1057,2025-06-19,Teena Sprionghall,tsprionghall3m@craigslist.org,Las Piñas,Ilocos Region,Liquitex Basics Fluid Acrylic Set of 6,Varnish & Sealers,Pebeo,1432.01,3,6.54,79,GCash,Shipped
+1247,2025-04-08,Clem MacDaid,cmacdaid3n@drupal.org,Davao City,Bicol Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Medium,Pebeo,2426.15,1,58.04,99,GCash,Shipped
+1381,2025-11-05,Katherine Knowller,kknowller3o@miitbeian.gov.cn,Taguig,NCR,Arteza Stretched Canvas 8x10 Pack of 5,Pouring Medium,Mont Marte,1655.13,1,23.83,0,Maya,Cancelled
+1016,2025-07-15,Gaylor Ingliby,gingliby3p@drupal.org,Mandaluyong,Calabarzon,Liquitex Basics Fluid Acrylic Set of 6,Pearl Paint,Golden,541.0,1,29.96,49,Maya,Cancelled
+1125,2025-11-15,Fransisco Gaze,fgaze3q@twitpic.com,Marikina,Central Visayas,Liquitex Pouring Medium 473ml,Iridescent Paint,Faber-Castell,906.82,2,45.02,99,GCash,Delivered
+1337,2025-03-05,Toby Fleet,tfleet3r@unblog.fr,Marikina,Cagayan Valley,Arteza Stretched Canvas 8x10 Pack of 5,Metallic Paint,Princeton,2216.52,2,30.46,99,GCash,Delivered
+1217,2025-06-25,Lucilia McCotter,lmccotter3s@usgs.gov,Marikina,Bicol Region,Palette Knife Stainless Steel 5pc Set,Pearl Paint,Mont Marte,1153.28,3,78.66,0,Credit Card,Shipped
+1036,2025-08-17,Marnie Harmes,mharmes3t@nasa.gov,Las Piñas,Cagayan Valley,Arteza Iridescent Acrylic Paint Set 24 Colors,Stretched Canvas,Golden,703.41,2,21.21,79,COD,Shipped
+1058,2025-03-29,Jilly Stert,jstert3u@e-recht24.de,Iloilo City,Ilocos Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,DecoArt,321.27,1,81.17,0,GCash,Cancelled
+1135,2025-07-01,Jami Hawksley,jhawksley3v@about.me,Taguig,Northern Mindanao,Reusable Silicone Mixing Cups 10pcs,Fluid Acrylic,Mont Marte,266.85,1,2.68,79,Maya,Delivered
+1190,2025-11-26,Wye Bampfield,wbampfield3w@toplist.cz,Mandaluyong,Calabarzon,Mont Marte Metallic Acrylic Paint 8-Piece Set,Iridescent Paint,Faber-Castell,442.88,2,13.15,39,ShopeePay,Cancelled
+1001,2025-11-07,Angelle Prester,aprester3x@feedburner.com,Parañaque,Central Luzon,Arteza Stretched Canvas 8x10 Pack of 5,Palette Knives,Princeton,340.95,3,76.04,79,Credit Card,Shipped
+1053,2025-06-13,Hal Konzel,hkonzel3y@yellowpages.com,Las Piñas,NCR,Reusable Silicone Mixing Cups 10pcs,Pouring Medium,Arteza,1162.77,1,8.73,49,GCash,Delivered
+1182,2025-04-30,Wynnie Bennen,wbennen3z@hostgator.com,Marikina,Ilocos Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Iridescent Paint,Sakura,1128.45,1,73.8,0,COD,Cancelled
+1132,2025-01-12,Quinn Allmond,qallmond40@state.gov,Cebu City,Mimaropa,Liquitex Pouring Medium 473ml,Pouring Paint,Princeton,649.23,3,2.9,0,Credit Card,Cancelled
+1394,2025-10-16,Flint Starbeck,fstarbeck41@twitter.com,Parañaque,Eastern Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Stretched Canvas,Daler-Rowney,2400.92,1,21.19,79,ShopeePay,Delivered
+1277,2025-04-26,Lavinia Blasio,lblasio42@webs.com,Pasig,Central Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glow Paint,Princeton,990.46,2,52.09,39,COD,Shipped
+1290,2025-06-04,Joeann Gainsboro,jgainsboro43@opensource.org,Iloilo City,Central Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Varnish & Sealers,Arteza,1775.24,3,16.32,0,GCash,Shipped
+1153,2025-11-07,Etan De Souza,ede44@sciencedaily.com,Las Piñas,Eastern Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Iridescent Paint,Winsor & Newton,99.33,1,40.41,79,Credit Card,Delivered
+1169,2025-04-16,Sauveur Begent,sbegent45@arstechnica.com,Parañaque,Mimaropa,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Stretched Canvas,Golden,641.42,2,58.43,99,Credit Card,Cancelled
+1222,2025-06-13,Bartlett Rizzotto,brizzotto46@apache.org,Taguig,Mimaropa,Reusable Silicone Mixing Cups 10pcs,Varnish & Sealers,Daler-Rowney,731.57,3,80.09,79,ShopeePay,Cancelled
+1092,2025-04-12,Chester Goodley,cgoodley47@newyorker.com,Taguig,Ilocos Region,Liquitex Pouring Medium 473ml,Neon Paint,Mont Marte,606.85,3,74.6,49,COD,Shipped
+1043,2025-05-10,Cherri Paulusch,cpaulusch48@zimbio.com,Mandaluyong,Bicol Region,Liquitex Gloss Varnish 237ml,Pouring Medium,Faber-Castell,2030.96,2,58.72,0,ShopeePay,Shipped
+1270,2025-03-22,Barnard Rait,brait49@auda.org.au,Quezon City,CAR,Princeton Round Brush Set 6pcs,Varnish & Sealers,Princeton,927.89,3,46.68,99,ShopeePay,Shipped
+1317,2025-11-06,Steffane Frear,sfrear4a@lycos.com,Mandaluyong,Northern Mindanao,Palette Knife Stainless Steel 5pc Set,Metallic Paint,Mont Marte,1876.63,1,79.81,79,ShopeePay,Cancelled
+1057,2025-12-29,Melvyn Wallen,mwallen4b@adobe.com,Baguio,Central Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Metallic Paint,Mont Marte,1664.1,3,20.58,99,ShopeePay,Cancelled
+1129,2025-05-11,Ellerey Ixor,eixor4c@sbwire.com,Baguio,Bicol Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Mixing Tools,Mont Marte,2041.26,1,49.4,99,Maya,Shipped
+1148,2025-10-25,Dalis Reede,dreede4d@bloglines.com,Marikina,NCR,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Varnish & Sealers,Pebeo,1348.04,3,68.29,39,COD,Delivered
+1391,2025-03-13,Merralee Pahl,mpahl4e@theguardian.com,Taguig,Bicol Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Pebeo,1471.51,1,1.76,79,Maya,Shipped
+1212,2025-09-04,Phil Holbarrow,pholbarrow4f@spotify.com,Makati,Ilocos Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Metallic Paint,DecoArt,698.37,2,38.47,0,Maya,Shipped
+1166,2025-07-31,Jereme Fossett,jfossett4g@opera.com,Taguig,Soccsksargen,Winsor & Newton Galeria Acrylic 120ml Titanium White,Varnish & Sealers,Winsor & Newton,1459.92,3,21.9,79,GCash,Cancelled
+1205,2025-03-06,Warde Bernardo,wbernardo4h@csmonitor.com,Las Piñas,Bicol Region,Liquitex Gloss Varnish 237ml,Glow Paint,Sakura,103.09,2,80.0,99,ShopeePay,Shipped
+1356,2025-02-20,Basia Elsop,belsop4i@ezinearticles.com,Quezon City,Bicol Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Brushes,Liquitex,119.94,3,20.37,0,Maya,Cancelled
+1138,2025-12-02,Tina Gaskall,tgaskall4j@histats.com,Pasig,NCR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Palette Knives,Princeton,2229.82,1,18.26,0,ShopeePay,Shipped
+1157,2025-06-19,Simonne Philippou,sphilippou4k@webnode.com,Pasig,Northern Mindanao,Liquitex Pouring Medium 473ml,Mixing Tools,Winsor & Newton,1531.35,3,6.29,99,GCash,Delivered
+1035,2025-01-07,Tommi Geraudel,tgeraudel4l@army.mil,Manila,Cagayan Valley,Palette Knife Stainless Steel 5pc Set,Fluid Acrylic,Winsor & Newton,1580.77,1,1.39,0,Maya,Shipped
+1286,2025-09-23,Yorke Tweedle,ytweedle4m@drupal.org,Mandaluyong,Northern Mindanao,Palette Knife Stainless Steel 5pc Set,Fluid Acrylic,Golden,1354.87,2,16.46,49,COD,Shipped
+1385,2025-09-09,Daniela Kilvington,dkilvington4n@sciencedirect.com,Las Piñas,Eastern Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Mixing Tools,Mont Marte,837.87,3,28.14,99,GCash,Delivered
+1395,2025-11-16,Engracia Djorevic,edjorevic4o@wordpress.org,Baguio,Calabarzon,DecoArt Glitter Acrylic Paint Set 6x59ml,Varnish & Sealers,Pentel,1373.96,1,13.63,0,ShopeePay,Shipped
+1239,2025-10-23,Christean Mateev,cmateev4p@tinypic.com,Manila,Western Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Pouring Medium,Pentel,1429.96,1,71.06,49,Maya,Shipped
+1143,2025-10-30,Francine Nalder,fnalder4q@businesswire.com,Taguig,Calabarzon,Reusable Silicone Mixing Cups 10pcs,Neon Paint,Pentel,1888.69,3,16.64,49,Maya,Shipped
+1342,2025-06-13,Juan Yukhnin,jyukhnin4r@reddit.com,Marikina,NCR,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Medium,Liquitex,1499.36,2,75.14,39,GCash,Shipped
+1128,2025-09-17,Quinn Gooding,qgooding4s@economist.com,Parañaque,Western Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Glitter Paint,Faber-Castell,1803.12,2,32.72,39,COD,Shipped
+1022,2025-12-12,Malva Northway,mnorthway4t@aol.com,Taguig,Calabarzon,DecoArt Glitter Acrylic Paint Set 6x59ml,Pearl Paint,Princeton,1109.56,3,21.14,0,GCash,Shipped
+1271,2025-01-23,Ricki Enrdigo,renrdigo4u@ft.com,Marikina,Western Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pearl Paint,Arteza,2059.96,3,79.04,39,ShopeePay,Shipped
+1172,2025-06-20,Even Gennings,egennings4v@yellowpages.com,Baguio,Central Visayas,Reusable Silicone Mixing Cups 10pcs,Glow Paint,Princeton,2117.05,3,61.97,79,COD,Shipped
+1222,2025-08-09,Barnabe Bateman,bbateman4w@typepad.com,Taguig,Soccsksargen,Liquitex Pouring Medium 473ml,Metallic Paint,Mont Marte,1176.94,3,44.32,49,COD,Cancelled
+1092,2025-04-21,Rutledge Goathrop,rgoathrop4x@spiegel.de,Mandaluyong,Davao Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Glow Paint,Liquitex,986.97,1,56.28,39,ShopeePay,Shipped
+1321,2025-07-04,Reinaldo Fleet,rfleet4y@hatena.ne.jp,Quezon City,Calabarzon,Liquitex Gloss Varnish 237ml,Brushes,Mont Marte,2371.8,1,69.72,49,Credit Card,Delivered
+1273,2025-10-09,Orland Bruff,obruff4z@reference.com,Pasig,Eastern Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glow Paint,Daler-Rowney,2107.25,1,87.13,49,GCash,Delivered
+1305,2025-07-06,Kristoffer Wetheril,kwetheril50@ovh.net,Bacolod,Mimaropa,Winsor & Newton Galeria Acrylic 120ml Titanium White,Iridescent Paint,Princeton,910.1,1,86.56,0,ShopeePay,Shipped
+1283,2025-06-03,Blisse Victory,bvictory51@quantcast.com,Mandaluyong,Central Visayas,Liquitex Pouring Medium 473ml,Mixing Tools,Winsor & Newton,1504.25,2,62.02,39,GCash,Delivered
+1117,2025-12-14,Krysta Summons,ksummons52@over-blog.com,Davao City,Ilocos Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Glitter Paint,Golden,2045.75,1,51.22,0,ShopeePay,Shipped
+1076,2025-01-30,Frederich Bolt,fbolt53@netscape.com,Davao City,CAR,DecoArt Glitter Acrylic Paint Set 6x59ml,Palette Knives,DecoArt,1047.06,1,16.44,0,ShopeePay,Cancelled
+1303,2025-03-02,Vinnie Escala,vescala54@bravesites.com,Las Piñas,Bicol Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Glow Paint,Sakura,388.7,2,45.08,0,COD,Cancelled
+1007,2025-01-25,Yasmeen Castard,ycastard55@taobao.com,Parañaque,CAR,Liquitex Basics Fluid Acrylic Set of 6,Stretched Canvas,Pentel,453.31,2,64.55,49,Credit Card,Shipped
+1317,2025-09-28,Stacey Whilde,swhilde56@vkontakte.ru,Iloilo City,Calabarzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Mixing Tools,Daler-Rowney,874.29,2,30.39,0,Credit Card,Cancelled
+1003,2025-07-19,Mariel Hampton,mhampton57@ted.com,Parañaque,Northern Mindanao,Liquitex Pouring Medium 473ml,Glitter Paint,Princeton,2407.5,2,64.69,79,Maya,Cancelled
+1031,2025-05-20,Cori Cattermoul,ccattermoul58@google.it,Pasig,Eastern Visayas,Princeton Round Brush Set 6pcs,Fluid Acrylic,Pentel,968.12,2,88.26,49,GCash,Cancelled
+1205,2025-01-20,Upton Ormes,uormes59@stumbleupon.com,Iloilo City,Mimaropa,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Iridescent Paint,Arteza,1309.82,1,41.77,99,Maya,Shipped
+1126,2025-08-04,Kate Kort,kkort5a@ucla.edu,Iloilo City,Central Luzon,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Glow Paint,Daler-Rowney,2257.23,3,51.91,79,Credit Card,Delivered
+1215,2025-03-01,Dominga Lonie,dlonie5b@odnoklassniki.ru,Mandaluyong,Western Visayas,Palette Knife Stainless Steel 5pc Set,Fluid Acrylic,Mont Marte,259.88,1,55.01,79,ShopeePay,Shipped
+1308,2025-10-07,Lilian Maddy,lmaddy5c@hostgator.com,Dasmariñas,Ilocos Region,Arteza Stretched Canvas 8x10 Pack of 5,Pouring Paint,Daler-Rowney,614.68,2,40.01,49,Credit Card,Delivered
+1206,2025-08-28,Ainsley MacGauhy,amacgauhy5d@themeforest.net,Taguig,Northern Mindanao,Arteza Stretched Canvas 8x10 Pack of 5,Pouring Paint,Princeton,1713.72,1,25.33,79,COD,Cancelled
+1005,2025-03-06,Westbrook Afield,wafield5e@mysql.com,Makati,Western Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Brushes,Golden,899.7,1,76.28,39,Credit Card,Delivered
+1148,2025-01-29,Gian Gerardet,ggerardet5f@angelfire.com,Dasmariñas,Central Visayas,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Neon Paint,Sakura,979.57,2,66.85,39,GCash,Cancelled
+1131,2025-10-10,Riki Stuehmeier,rstuehmeier5g@gnu.org,Las Piñas,NCR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Neon Paint,Daler-Rowney,1081.74,3,62.12,0,Maya,Delivered
+1254,2025-06-06,Kissiah Tugwell,ktugwell5h@dmoz.org,Cebu City,Central Visayas,Liquitex Pouring Medium 473ml,Pouring Paint,Princeton,247.9,2,51.91,49,Credit Card,Cancelled
+1303,2025-07-06,Alaine Ferrarese,aferrarese5i@boston.com,Marikina,Bicol Region,Liquitex Gloss Varnish 237ml,Metallic Paint,Arteza,426.33,1,19.13,0,ShopeePay,Cancelled
+1233,2025-03-30,Guinna Millen,gmillen5j@fema.gov,Las Piñas,Soccsksargen,Palette Knife Stainless Steel 5pc Set,Metallic Paint,Faber-Castell,1154.13,1,24.4,79,COD,Delivered
+1361,2025-02-25,Dave Sneller,dsneller5k@dropbox.com,Baguio,Bicol Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glitter Paint,Winsor & Newton,1913.35,3,23.04,99,Credit Card,Delivered
+1364,2025-04-26,Staffard Grimsell,sgrimsell5l@delicious.com,Las Piñas,Central Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Fluid Acrylic,Arteza,1782.55,1,50.65,0,GCash,Delivered
+1020,2025-05-26,Tara Kirlin,tkirlin5m@vistaprint.com,Iloilo City,Western Visayas,Princeton Round Brush Set 6pcs,Stretched Canvas,Sakura,1471.16,3,10.23,79,COD,Cancelled
+1348,2025-12-02,Yancey Rambaut,yrambaut5n@barnesandnoble.com,Baguio,Central Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Paint,Pebeo,1197.19,1,53.88,49,Credit Card,Cancelled
+1162,2025-08-28,Kassie Jertz,kjertz5o@wired.com,Baguio,Calabarzon,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Neon Paint,Pebeo,1523.8,2,77.38,0,Credit Card,Cancelled
+1079,2025-03-31,Vaughn Rickeard,vrickeard5p@businesswire.com,Taguig,CAR,Palette Knife Stainless Steel 5pc Set,Metallic Paint,Mont Marte,1357.09,2,3.15,39,COD,Delivered
+1077,2025-12-14,Vi Lamberth,vlamberth5q@imgur.com,Bacolod,Northern Mindanao,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Paint,Mont Marte,1586.46,3,42.89,99,ShopeePay,Shipped
+1331,2025-11-18,Chaddie Silverthorn,csilverthorn5r@nature.com,Dasmariñas,Central Luzon,Liquitex Gloss Varnish 237ml,Stretched Canvas,Liquitex,1738.83,3,10.25,0,Maya,Cancelled
+1193,2025-11-25,Ricoriki Briant,rbriant5s@mozilla.org,Taguig,CAR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Palette Knives,Arteza,2139.04,3,69.51,0,ShopeePay,Delivered
+1362,2025-03-09,Betti Chupin,bchupin5t@live.com,Baguio,Cagayan Valley,Princeton Round Brush Set 6pcs,Mixing Tools,Liquitex,749.28,1,39.32,79,ShopeePay,Delivered
+1018,2025-12-22,Magda Rosas,mrosas5u@walmart.com,Bacolod,Soccsksargen,Winsor & Newton Galeria Acrylic 120ml Titanium White,Mixing Tools,Winsor & Newton,182.78,2,45.61,99,ShopeePay,Cancelled
+1111,2025-03-02,Jeno Kernocke,jkernocke5v@mac.com,Davao City,Central Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glitter Paint,Winsor & Newton,885.1,1,8.08,99,COD,Shipped
+1280,2025-01-25,Sandie Ilewicz,silewicz5w@cargocollective.com,Dasmariñas,CAR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Stretched Canvas,Princeton,2364.2,2,68.8,99,GCash,Delivered
+1387,2025-01-08,Ram Collison,rcollison5x@cnn.com,Cebu City,NCR,Arteza Stretched Canvas 8x10 Pack of 5,Pearl Paint,Mont Marte,348.76,3,3.62,39,COD,Cancelled
+1102,2025-12-27,Rad Banister,rbanister5y@paginegialle.it,Manila,Calabarzon,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Glitter Paint,Mont Marte,1875.52,2,60.91,0,Credit Card,Delivered
+1147,2025-01-05,Odilia Andrys,oandrys5z@merriam-webster.com,Makati,Cagayan Valley,Liquitex Pouring Medium 473ml,Varnish & Sealers,Daler-Rowney,1279.28,2,10.02,49,COD,Shipped
+1178,2025-03-31,Hetty Vercruysse,hvercruysse60@ebay.co.uk,Mandaluyong,Soccsksargen,Liquitex Basics Fluid Acrylic Set of 6,Stretched Canvas,Arteza,1010.69,2,26.96,0,Credit Card,Cancelled
+1193,2025-08-05,Garrot Swatton,gswatton61@cnet.com,Iloilo City,Bicol Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glow Paint,Princeton,2255.8,3,61.15,39,Credit Card,Cancelled
+1327,2025-03-29,Ailee Stebbin,astebbin62@house.gov,Cebu City,Western Visayas,Reusable Silicone Mixing Cups 10pcs,Metallic Paint,Faber-Castell,217.29,2,87.67,0,COD,Cancelled
+1077,2025-01-09,Lexie Tumbridge,ltumbridge63@nature.com,Manila,Western Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Iridescent Paint,Mont Marte,367.1,2,6.73,49,COD,Delivered
+1137,2025-10-01,Neddie Marcinkus,nmarcinkus64@go.com,Parañaque,NCR,Arteza Stretched Canvas 8x10 Pack of 5,Glitter Paint,Winsor & Newton,1175.61,3,29.42,99,Maya,Delivered
+1167,2025-07-28,Smitty Vivian,svivian65@hhs.gov,Marikina,Mimaropa,Liquitex Pouring Medium 473ml,Pouring Medium,Princeton,2276.77,2,68.07,99,GCash,Delivered
+1270,2025-12-12,Dora Peabody,dpeabody66@biblegateway.com,Las Piñas,Cagayan Valley,Liquitex Gloss Varnish 237ml,Metallic Paint,DecoArt,1753.02,3,5.27,49,COD,Shipped
+1164,2025-01-30,Goober Carette,gcarette67@prlog.org,Bacolod,Davao Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Neon Paint,Mont Marte,182.61,3,62.74,39,Maya,Cancelled
+1326,2025-10-21,Raymond Christofor,rchristofor68@nasa.gov,Pasig,CAR,Arteza Stretched Canvas 8x10 Pack of 5,Fluid Acrylic,Liquitex,1331.78,1,22.9,39,GCash,Shipped
+1184,2025-07-24,Meghan Rawnsley,mrawnsley69@gizmodo.com,Mandaluyong,NCR,Reusable Silicone Mixing Cups 10pcs,Glow Paint,Golden,330.38,2,79.9,99,Credit Card,Cancelled
+1174,2025-10-06,Giulietta Aikman,gaikman6a@discuz.net,Mandaluyong,Davao Region,Princeton Round Brush Set 6pcs,Pouring Medium,DecoArt,919.03,3,64.47,39,GCash,Shipped
+1291,2025-05-27,Barr Scimoni,bscimoni6b@yandex.ru,Quezon City,CAR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Fluid Acrylic,Princeton,1883.52,2,65.29,99,COD,Cancelled
+1261,2025-11-17,Sylvan Loraine,sloraine6c@yandex.ru,Mandaluyong,Bicol Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Mixing Tools,DecoArt,916.67,3,66.08,49,GCash,Cancelled
+1014,2025-06-22,Jodee Pudner,jpudner6d@seattletimes.com,Mandaluyong,Calabarzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pouring Paint,Pebeo,1370.24,2,51.22,0,ShopeePay,Shipped
+1300,2025-12-07,Vivianne Scullin,vscullin6e@forbes.com,Dasmariñas,Central Visayas,Liquitex Pouring Medium 473ml,Varnish & Sealers,Mont Marte,2126.64,2,58.83,79,Maya,Delivered
+1054,2025-05-02,Gilda Grattan,ggrattan6f@google.es,Iloilo City,NCR,Reusable Silicone Mixing Cups 10pcs,Fluid Acrylic,Golden,1406.26,3,81.54,39,GCash,Shipped
+1262,2025-01-03,Hurley Eggar,heggar6g@amazon.com,Makati,Central Visayas,Princeton Round Brush Set 6pcs,Iridescent Paint,Faber-Castell,1961.43,1,89.9,39,Credit Card,Delivered
+1257,2025-03-30,Barry Collisson,bcollisson6h@wordpress.com,Parañaque,Ilocos Region,Reusable Silicone Mixing Cups 10pcs,Stretched Canvas,Faber-Castell,1865.06,2,65.04,0,ShopeePay,Shipped
+1099,2025-02-04,Arnaldo Leader,aleader6i@booking.com,Davao City,Davao Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Fluid Acrylic,Golden,738.5,1,30.08,79,ShopeePay,Cancelled
+1286,2025-08-31,Kristoffer Ludgrove,kludgrove6j@devhub.com,Pasig,Davao Region,Liquitex Gloss Varnish 237ml,Brushes,Pentel,983.98,1,75.4,79,COD,Delivered
+1038,2025-10-29,Nollie Richarz,nricharz6k@nih.gov,Dasmariñas,Soccsksargen,DecoArt Glitter Acrylic Paint Set 6x59ml,Pouring Medium,Princeton,1680.52,3,88.64,49,ShopeePay,Cancelled
+1244,2025-10-02,Audy Lund,alund6l@businessinsider.com,Makati,NCR,Winsor & Newton Galeria Acrylic 120ml Titanium White,Brushes,Winsor & Newton,144.25,1,59.23,99,Credit Card,Cancelled
+1186,2025-09-16,Saba Gerg,sgerg6m@pen.io,Cebu City,Eastern Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Varnish & Sealers,Faber-Castell,1800.47,2,49.6,49,COD,Shipped
+1338,2025-01-28,Whitby Tonner,wtonner6n@forbes.com,Bacolod,Northern Mindanao,Reusable Silicone Mixing Cups 10pcs,Iridescent Paint,Winsor & Newton,320.02,3,42.71,49,ShopeePay,Shipped
+1126,2025-11-16,Reinaldo Deverose,rdeverose6o@nationalgeographic.com,Mandaluyong,CAR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Varnish & Sealers,Daler-Rowney,444.3,1,52.65,49,Credit Card,Delivered
+1210,2025-06-22,Ches McGarrell,cmcgarrell6p@elpais.com,Makati,Bicol Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Palette Knives,DecoArt,2492.6,2,84.37,99,Credit Card,Shipped
+1001,2025-03-09,Trevor Allain,tallain6q@aol.com,Taguig,Central Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glitter Paint,Faber-Castell,805.45,3,15.96,0,Credit Card,Shipped
+1312,2025-01-27,Prudi Safhill,psafhill6r@blogtalkradio.com,Cebu City,CAR,Liquitex Basics Fluid Acrylic Set of 6,Iridescent Paint,Winsor & Newton,1646.99,1,40.52,0,Maya,Shipped
+1120,2025-11-07,Cher Swatheridge,cswatheridge6s@vk.com,Dasmariñas,Cagayan Valley,Princeton Round Brush Set 6pcs,Pouring Medium,Golden,1582.29,3,24.05,49,ShopeePay,Cancelled
+1229,2025-09-02,Sher Lardeux,slardeux6t@washingtonpost.com,Marikina,Mimaropa,Arteza Iridescent Acrylic Paint Set 24 Colors,Glow Paint,DecoArt,1378.88,1,70.54,79,COD,Cancelled
+1211,2025-10-03,Penelope Duggen,pduggen6u@freewebs.com,Manila,Western Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pearl Paint,Mont Marte,447.04,1,29.79,0,Credit Card,Delivered
+1387,2025-08-10,Bird Hearthfield,bhearthfield6v@acquirethisname.com,Baguio,Ilocos Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Brushes,Sakura,1547.35,1,45.19,79,ShopeePay,Delivered
+1311,2025-12-30,Thelma Froggatt,tfroggatt6w@diigo.com,Dasmariñas,Ilocos Region,Reusable Silicone Mixing Cups 10pcs,Pouring Paint,DecoArt,1650.25,3,4.79,99,COD,Shipped
+1015,2025-07-18,Rutherford Sales,rsales6x@jugem.jp,Manila,Central Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Fluid Acrylic,DecoArt,741.79,2,41.38,79,Maya,Shipped
+1039,2025-04-16,Wade Naerup,wnaerup6y@google.ru,Davao City,Western Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Mixing Tools,Arteza,1459.32,1,34.59,39,GCash,Delivered
+1147,2025-01-28,Rosalia O'Calleran,rocalleran6z@ed.gov,Pasig,Soccsksargen,Princeton Round Brush Set 6pcs,Iridescent Paint,Winsor & Newton,1223.51,2,70.42,99,GCash,Delivered
+1336,2025-12-21,Lorrin Winder,lwinder70@delicious.com,Marikina,Mimaropa,Arteza Stretched Canvas 8x10 Pack of 5,Metallic Paint,Princeton,1817.32,3,88.72,0,COD,Delivered
+1065,2025-06-06,Rosita De Cleen,rde71@sphinn.com,Cebu City,Northern Mindanao,Liquitex Pouring Medium 473ml,Glitter Paint,Faber-Castell,2208.68,3,85.71,39,Maya,Shipped
+1306,2025-07-20,Si Moff,smoff72@themeforest.net,Davao City,Bicol Region,Reusable Silicone Mixing Cups 10pcs,Pouring Medium,Pentel,1308.35,1,21.17,49,COD,Shipped
+1125,2025-03-13,Heidi Daout,hdaout73@si.edu,Marikina,Eastern Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Stretched Canvas,Sakura,818.86,1,40.52,79,GCash,Cancelled
+1124,2025-10-15,Salome Carlill,scarlill74@goodreads.com,Pasig,Western Visayas,Reusable Silicone Mixing Cups 10pcs,Metallic Paint,Mont Marte,1721.68,1,22.15,99,Credit Card,Delivered
+1229,2025-04-15,Micky Basilotta,mbasilotta75@yellowpages.com,Parañaque,Eastern Visayas,Palette Knife Stainless Steel 5pc Set,Glow Paint,Liquitex,1022.05,3,37.02,39,Credit Card,Delivered
+1099,2025-10-18,Deny Petersen,dpetersen76@devhub.com,Quezon City,Soccsksargen,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Varnish & Sealers,Mont Marte,2345.4,2,37.43,79,COD,Cancelled
+1111,2025-01-16,Maude Shildrick,mshildrick77@mayoclinic.com,Makati,Central Luzon,Reusable Silicone Mixing Cups 10pcs,Metallic Paint,Mont Marte,2165.84,2,84.83,0,ShopeePay,Cancelled
+1070,2025-06-30,Edie Sitlington,esitlington78@ustream.tv,Manila,Calabarzon,Palette Knife Stainless Steel 5pc Set,Pouring Medium,Daler-Rowney,973.63,2,6.41,99,Credit Card,Delivered
+1310,2025-09-19,Susana Stringer,sstringer79@jiathis.com,Quezon City,Ilocos Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Glitter Paint,Winsor & Newton,2326.36,2,88.93,79,Credit Card,Cancelled
+1152,2025-03-19,Genna Plevin,gplevin7a@studiopress.com,Iloilo City,Western Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Varnish & Sealers,Daler-Rowney,1137.21,3,69.12,39,GCash,Delivered
+1239,2025-09-12,Richardo Baldini,rbaldini7b@unicef.org,Cebu City,Bicol Region,Reusable Silicone Mixing Cups 10pcs,Metallic Paint,Liquitex,1165.28,1,12.41,79,ShopeePay,Shipped
+1272,2025-08-15,Basil Zanetti,bzanetti7c@wunderground.com,Makati,Central Luzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Palette Knives,Arteza,2193.4,2,82.16,99,Maya,Cancelled
+1081,2025-05-24,Alaster Ferenczi,aferenczi7d@nsw.gov.au,Parañaque,Calabarzon,DecoArt Glitter Acrylic Paint Set 6x59ml,Fluid Acrylic,Golden,2316.43,3,13.8,0,GCash,Shipped
+1004,2025-12-21,Brendan Duckham,bduckham7e@a8.net,Cebu City,Calabarzon,Reusable Silicone Mixing Cups 10pcs,Stretched Canvas,Mont Marte,2462.52,2,83.33,0,COD,Delivered
+1288,2025-10-24,Mick Ernshaw,mernshaw7f@accuweather.com,Iloilo City,NCR,DecoArt Glitter Acrylic Paint Set 6x59ml,Glow Paint,Golden,135.56,2,75.46,49,COD,Delivered
+1024,2025-02-27,Donal Hobbema,dhobbema7g@ow.ly,Parañaque,Central Luzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Glow Paint,DecoArt,323.22,3,87.76,49,COD,Delivered
+1168,2025-12-27,Rufus Drinnan,rdrinnan7h@bloglines.com,Parañaque,Calabarzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Neon Paint,Arteza,1844.96,1,63.71,49,GCash,Shipped
+1107,2025-02-16,Evin Brigman,ebrigman7i@nydailynews.com,Bacolod,Eastern Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Neon Paint,DecoArt,1223.15,2,88.76,79,GCash,Cancelled
+1038,2025-08-27,Jarred Biaggetti,jbiaggetti7j@fda.gov,Davao City,NCR,Winsor & Newton Galeria Acrylic 120ml Titanium White,Varnish & Sealers,Golden,1299.59,1,69.92,49,Credit Card,Delivered
+1371,2025-02-13,Denis Stockings,dstockings7k@tinyurl.com,Parañaque,Davao Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glitter Paint,Daler-Rowney,857.17,1,37.31,99,GCash,Delivered
+1140,2025-06-03,Felita Gudger,fgudger7l@adobe.com,Dasmariñas,Calabarzon,Arteza Stretched Canvas 8x10 Pack of 5,Palette Knives,Arteza,981.89,1,7.42,49,ShopeePay,Cancelled
+1099,2025-04-20,Cheri Tarren,ctarren7m@4shared.com,Las Piñas,Cagayan Valley,Arteza Iridescent Acrylic Paint Set 24 Colors,Pouring Medium,Princeton,1217.28,3,61.03,79,Credit Card,Cancelled
+1265,2025-11-18,Fonz Vautrey,fvautrey7n@imageshack.us,Baguio,Ilocos Region,Liquitex Gloss Varnish 237ml,Pearl Paint,Faber-Castell,1747.42,2,88.41,0,Credit Card,Delivered
+1334,2025-05-02,Sharon Dahlborg,sdahlborg7o@xrea.com,Dasmariñas,Northern Mindanao,Palette Knife Stainless Steel 5pc Set,Glow Paint,Pebeo,1926.74,2,87.73,39,Credit Card,Shipped
+1234,2025-03-24,Jillie Warman,jwarman7p@dot.gov,Baguio,Eastern Visayas,Liquitex Gloss Varnish 237ml,Fluid Acrylic,Mont Marte,1531.26,2,17.97,0,GCash,Delivered
+1014,2025-03-02,Garvey Anten,ganten7q@archive.org,Bacolod,Ilocos Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Palette Knives,Daler-Rowney,528.15,3,42.97,0,Credit Card,Delivered
+1159,2025-03-22,Manuel Bassingden,mbassingden7r@cpanel.net,Las Piñas,Calabarzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pouring Paint,Faber-Castell,2269.46,1,1.67,49,Credit Card,Cancelled
+1215,2025-06-26,Mora Varty,mvarty7s@ca.gov,Baguio,Northern Mindanao,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Mixing Tools,Princeton,931.78,1,24.81,0,COD,Cancelled
+1003,2025-08-30,Corbet Brobeck,cbrobeck7t@skype.com,Baguio,Davao Region,Liquitex Basics Fluid Acrylic Set of 6,Pouring Paint,Liquitex,665.05,2,30.06,39,Credit Card,Shipped
+1061,2025-10-08,Rosetta Cardnell,rcardnell7u@marriott.com,Quezon City,Central Visayas,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pearl Paint,Faber-Castell,1513.28,2,21.6,49,GCash,Shipped
+1295,2025-10-16,Ki Lanktree,klanktree7v@unicef.org,Pasig,Calabarzon,Liquitex Gloss Varnish 237ml,Brushes,Golden,973.72,2,45.13,99,Credit Card,Cancelled
+1051,2025-11-03,Thom Garratty,tgarratty7w@vimeo.com,Iloilo City,NCR,Arteza Iridescent Acrylic Paint Set 24 Colors,Mixing Tools,Pentel,1889.83,1,39.72,39,Credit Card,Delivered
+1335,2025-07-04,Hector Wycliff,hwycliff7x@bravesites.com,Marikina,Calabarzon,Liquitex Basics Fluid Acrylic Set of 6,Pearl Paint,Princeton,396.4,3,37.45,99,Maya,Delivered
+1111,2025-12-19,Gianina Flemyng,gflemyng7y@ibm.com,Mandaluyong,Calabarzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pearl Paint,Daler-Rowney,2410.5,3,66.99,39,ShopeePay,Delivered
+1075,2025-03-26,Edouard Aspinal,easpinal7z@cbc.ca,Parañaque,NCR,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pouring Medium,Pentel,141.11,2,58.0,79,Credit Card,Delivered
+1369,2025-05-07,Max Elles,melles80@simplemachines.org,Las Piñas,Calabarzon,Liquitex Pouring Medium 473ml,Iridescent Paint,Liquitex,1506.79,3,86.05,39,Maya,Shipped
+1126,2025-08-10,Lucho Adshead,ladshead81@wp.com,Makati,Calabarzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Iridescent Paint,Liquitex,1912.78,1,26.79,0,COD,Delivered
+1343,2025-03-28,Lemuel Tyzack,ltyzack82@prweb.com,Parañaque,CAR,Palette Knife Stainless Steel 5pc Set,Glow Paint,Mont Marte,164.78,1,86.31,49,GCash,Cancelled
+1342,2025-03-08,Saunders Humphrys,shumphrys83@weibo.com,Baguio,Davao Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Stretched Canvas,Arteza,215.85,2,5.42,49,GCash,Shipped
+1075,2025-04-05,Anatole Foskew,afoskew84@ocn.ne.jp,Bacolod,Soccsksargen,Liquitex Gloss Varnish 237ml,Metallic Paint,Mont Marte,1069.7,3,58.79,0,ShopeePay,Delivered
+1280,2025-11-07,Opalina Sweetsur,osweetsur85@state.gov,Dasmariñas,Central Luzon,Arteza Stretched Canvas 8x10 Pack of 5,Varnish & Sealers,Pebeo,1166.1,2,55.82,79,Maya,Cancelled
+1202,2025-06-26,Melissa Ghirigori,mghirigori86@devhub.com,Iloilo City,NCR,Princeton Round Brush Set 6pcs,Neon Paint,Liquitex,204.59,2,44.96,99,Credit Card,Shipped
+1381,2025-11-30,Ian Ionesco,iionesco87@wired.com,Davao City,Mimaropa,Arteza Stretched Canvas 8x10 Pack of 5,Neon Paint,Sakura,140.17,3,43.95,49,GCash,Delivered
+1086,2025-05-25,Aurore Pinkie,apinkie88@npr.org,Las Piñas,Central Luzon,Liquitex Basics Fluid Acrylic Set of 6,Mixing Tools,Liquitex,1754.46,2,57.05,39,COD,Cancelled
+1395,2025-11-29,Gustie Pembridge,gpembridge89@economist.com,Las Piñas,Bicol Region,Princeton Round Brush Set 6pcs,Pouring Medium,Pebeo,128.94,1,60.67,79,COD,Cancelled
+1393,2025-01-11,Lissa McGuggy,lmcguggy8a@godaddy.com,Baguio,Soccsksargen,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Mixing Tools,Daler-Rowney,937.21,2,26.82,49,GCash,Shipped
+1169,2025-09-03,Sherrie Miebes,smiebes8b@about.me,Baguio,NCR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Glitter Paint,Pebeo,694.9,2,23.52,99,COD,Shipped
+1244,2025-06-09,Inez Lagadu,ilagadu8c@sfgate.com,Las Piñas,Ilocos Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Palette Knives,Arteza,297.76,3,60.39,39,GCash,Shipped
+1089,2025-04-29,Michelle Keiling,mkeiling8d@biglobe.ne.jp,Las Piñas,Bicol Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Palette Knives,Princeton,2445.37,1,22.69,0,ShopeePay,Delivered
+1020,2025-11-17,Eduardo Oakton,eoakton8e@ycombinator.com,Makati,Central Visayas,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pouring Paint,Arteza,143.92,2,66.39,99,Maya,Cancelled
+1351,2025-02-01,Morey Woosnam,mwoosnam8f@mit.edu,Iloilo City,Ilocos Region,Palette Knife Stainless Steel 5pc Set,Varnish & Sealers,Arteza,527.36,3,7.6,99,COD,Shipped
+1228,2025-06-27,Ellsworth Middis,emiddis8g@quantcast.com,Baguio,Central Visayas,Palette Knife Stainless Steel 5pc Set,Glitter Paint,DecoArt,2424.36,3,19.07,0,Maya,Shipped
+1347,2025-08-24,Gabriello Jeandon,gjeandon8h@phpbb.com,Pasig,NCR,Liquitex Gloss Varnish 237ml,Varnish & Sealers,Pentel,962.61,3,60.94,0,Maya,Delivered
+1308,2025-05-08,Eba Dorran,edorran8i@geocities.jp,Baguio,CAR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Mixing Tools,Golden,882.62,2,15.8,0,ShopeePay,Delivered
+1098,2025-09-09,Emera Walentynowicz,ewalentynowicz8j@skype.com,Pasig,CAR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Mixing Tools,Golden,481.69,1,60.67,79,Maya,Cancelled
+1309,2025-12-10,Colet Snozzwell,csnozzwell8k@accuweather.com,Cebu City,Central Luzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Metallic Paint,Pebeo,616.5,3,51.99,79,Maya,Shipped
+1367,2025-06-12,Fonsie Iacobini,fiacobini8l@jimdo.com,Dasmariñas,Cagayan Valley,Palette Knife Stainless Steel 5pc Set,Fluid Acrylic,Liquitex,2327.19,2,82.45,39,Credit Card,Cancelled
+1329,2025-11-11,Nickie Fenck,nfenck8m@hao123.com,Dasmariñas,Northern Mindanao,Winsor & Newton Galeria Acrylic 120ml Titanium White,Stretched Canvas,Daler-Rowney,2483.27,2,23.35,79,Maya,Shipped
+1337,2025-07-08,Shoshana Viant,sviant8n@apache.org,Mandaluyong,Northern Mindanao,Arteza Iridescent Acrylic Paint Set 24 Colors,Fluid Acrylic,Golden,857.32,3,67.69,79,ShopeePay,Cancelled
+1287,2025-03-11,Cece Trevarthen,ctrevarthen8o@redcross.org,Makati,Central Luzon,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Iridescent Paint,Mont Marte,969.33,2,62.36,39,GCash,Cancelled
+1339,2025-08-23,Nathanael Winchcum,nwinchcum8p@narod.ru,Davao City,Eastern Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Brushes,Liquitex,1447.25,2,68.35,39,COD,Shipped
+1281,2025-01-29,Uri Weatherhogg,uweatherhogg8q@cnn.com,Dasmariñas,Western Visayas,Palette Knife Stainless Steel 5pc Set,Pearl Paint,Faber-Castell,258.61,3,59.51,79,GCash,Cancelled
+1241,2025-12-23,Talya Sparkwell,tsparkwell8r@de.vu,Cebu City,Davao Region,Reusable Silicone Mixing Cups 10pcs,Stretched Canvas,Winsor & Newton,908.55,1,27.91,99,GCash,Shipped
+1283,2025-08-21,Elvis Rosettini,erosettini8s@altervista.org,Mandaluyong,Northern Mindanao,Liquitex Basics Fluid Acrylic Set of 6,Brushes,DecoArt,693.01,3,38.97,99,COD,Cancelled
+1009,2025-04-15,Gregorio Flattman,gflattman8t@twitter.com,Davao City,Western Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Metallic Paint,Pebeo,971.27,1,65.0,99,Maya,Cancelled
+1330,2025-08-04,Bat Cocklie,bcocklie8u@unc.edu,Mandaluyong,Bicol Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Palette Knives,Winsor & Newton,1748.89,1,54.17,99,Credit Card,Shipped
+1287,2025-10-22,Jarib Jellyman,jjellyman8v@nsw.gov.au,Bacolod,NCR,Liquitex Gloss Varnish 237ml,Glitter Paint,DecoArt,1814.85,3,87.49,0,Credit Card,Delivered
+1295,2025-01-06,Birgitta Wasmuth,bwasmuth8w@naver.com,Iloilo City,Western Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pouring Medium,Golden,2123.38,2,0.99,49,GCash,Shipped
+1357,2025-04-23,Erie Vedishchev,evedishchev8x@scientificamerican.com,Parañaque,Soccsksargen,Liquitex Basics Fluid Acrylic Set of 6,Glitter Paint,Faber-Castell,2024.73,2,74.81,79,Maya,Cancelled
+1208,2025-09-22,Mannie Ludy,mludy8y@naver.com,Iloilo City,Cagayan Valley,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Iridescent Paint,Princeton,1550.05,1,1.79,49,Maya,Delivered
+1094,2025-04-27,Cirstoforo Hamley,chamley8z@tuttocitta.it,Bacolod,Central Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pouring Paint,Golden,2350.48,1,34.46,49,Maya,Delivered
+1311,2025-06-05,Berkeley Giacopini,bgiacopini90@taobao.com,Mandaluyong,NCR,Princeton Round Brush Set 6pcs,Stretched Canvas,Princeton,320.56,3,35.67,39,GCash,Shipped
+1333,2025-05-24,Annabel Ivanichev,aivanichev91@dagondesign.com,Taguig,Western Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Faber-Castell,989.88,1,9.64,49,COD,Cancelled
+1246,2025-05-25,Christopher Loadman,cloadman92@blogs.com,Quezon City,Mimaropa,Reusable Silicone Mixing Cups 10pcs,Pearl Paint,Arteza,1802.79,3,73.85,39,Maya,Cancelled
+1344,2025-10-05,Leeland Cregg,lcregg93@godaddy.com,Quezon City,CAR,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Fluid Acrylic,Arteza,708.65,1,31.52,0,Credit Card,Shipped
+1320,2025-08-23,Morris Woollam,mwoollam94@imdb.com,Las Piñas,Calabarzon,Princeton Round Brush Set 6pcs,Neon Paint,Liquitex,2420.27,2,43.44,49,GCash,Delivered
+1209,2025-09-27,Niki Haig,nhaig95@pen.io,Marikina,Mimaropa,Liquitex Basics Fluid Acrylic Set of 6,Varnish & Sealers,Winsor & Newton,1777.04,1,21.43,39,COD,Shipped
+1318,2025-06-20,Peterus Samsonsen,psamsonsen96@tripadvisor.com,Baguio,Calabarzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glow Paint,Mont Marte,1376.09,2,50.72,49,ShopeePay,Shipped
+1339,2025-07-16,Darrin Marcombe,dmarcombe97@bandcamp.com,Iloilo City,CAR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Mixing Tools,Mont Marte,1961.38,1,59.66,49,Credit Card,Delivered
+1147,2025-07-10,Ludovika Strike,lstrike98@businessinsider.com,Dasmariñas,Calabarzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Iridescent Paint,Winsor & Newton,1646.37,3,43.94,79,COD,Shipped
+1049,2025-11-02,Korie Miliffe,kmiliffe99@china.com.cn,Pasig,Western Visayas,Liquitex Pouring Medium 473ml,Glitter Paint,Sakura,395.51,2,27.98,0,Credit Card,Shipped
+1126,2025-07-26,Anni Kilsby,akilsby9a@usatoday.com,Dasmariñas,CAR,Liquitex Basics Fluid Acrylic Set of 6,Neon Paint,Sakura,2151.44,1,14.77,0,Credit Card,Cancelled
+1270,2025-06-14,Jaquenette Castagnier,jcastagnier9b@fda.gov,Iloilo City,Calabarzon,Liquitex Basics Fluid Acrylic Set of 6,Pouring Medium,Winsor & Newton,271.78,1,34.9,99,GCash,Cancelled
+1158,2025-10-12,Codie Rebichon,crebichon9c@infoseek.co.jp,Parañaque,Bicol Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Pearl Paint,Mont Marte,1101.96,3,59.88,39,Credit Card,Cancelled
+1119,2025-11-12,Rustie Peacocke,rpeacocke9d@163.com,Taguig,Calabarzon,Liquitex Pouring Medium 473ml,Fluid Acrylic,Pentel,676.42,1,22.14,49,COD,Shipped
+1269,2025-07-29,Wiley Couthard,wcouthard9e@xing.com,Iloilo City,Calabarzon,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Varnish & Sealers,Daler-Rowney,394.18,1,43.27,79,Credit Card,Shipped
+1090,2025-12-09,Arron Carss,acarss9f@is.gd,Quezon City,Mimaropa,Arteza Iridescent Acrylic Paint Set 24 Colors,Iridescent Paint,Liquitex,1935.74,2,32.51,79,ShopeePay,Delivered
+1145,2025-08-27,Gilbert Delia,gdelia9g@mysql.com,Baguio,Central Luzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pearl Paint,Faber-Castell,257.15,3,30.16,39,Credit Card,Shipped
+1107,2025-05-13,Hunt Menis,hmenis9h@mozilla.org,Taguig,NCR,Palette Knife Stainless Steel 5pc Set,Pearl Paint,Sakura,634.67,3,53.79,79,COD,Shipped
+1244,2025-07-03,Brennan Fri,bfri9i@marriott.com,Makati,Soccsksargen,Liquitex Pouring Medium 473ml,Pouring Medium,Pentel,926.56,3,88.9,0,ShopeePay,Delivered
+1149,2025-07-22,Maddie Tobin,mtobin9j@comcast.net,Cebu City,Bicol Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Neon Paint,Princeton,1717.97,1,20.89,49,Credit Card,Cancelled
+1014,2025-10-03,Carmel Curnokk,ccurnokk9k@uiuc.edu,Quezon City,Central Luzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Stretched Canvas,Pebeo,116.71,2,50.42,79,COD,Delivered
+1139,2025-09-08,Lock Beynke,lbeynke9l@accuweather.com,Davao City,CAR,Liquitex Pouring Medium 473ml,Neon Paint,Pebeo,674.52,3,82.25,39,COD,Shipped
+1336,2025-09-07,Sharona Pheasey,spheasey9m@fema.gov,Parañaque,CAR,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Palette Knives,Princeton,2261.06,1,71.63,49,ShopeePay,Delivered
+1268,2025-07-24,Ewen Backes,ebackes9n@wordpress.com,Marikina,Northern Mindanao,Palette Knife Stainless Steel 5pc Set,Varnish & Sealers,Winsor & Newton,945.02,2,7.58,49,ShopeePay,Shipped
+1364,2025-09-12,Almire Rudgard,arudgard9o@edublogs.org,Iloilo City,Mimaropa,Liquitex Pouring Medium 473ml,Glow Paint,Pebeo,2402.0,2,47.92,39,Credit Card,Shipped
+1148,2025-02-10,Herbert Bourchier,hbourchier9p@studiopress.com,Pasig,Mimaropa,Liquitex Pouring Medium 473ml,Pouring Paint,Pentel,1689.96,2,7.16,79,Maya,Shipped
+1088,2025-09-04,Roanne Lorant,rlorant9q@tiny.cc,Marikina,Ilocos Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Stretched Canvas,Daler-Rowney,1745.36,3,77.62,99,COD,Shipped
+1186,2025-12-14,Cordie Marchant,cmarchant9r@msu.edu,Cebu City,Northern Mindanao,Arteza Stretched Canvas 8x10 Pack of 5,Palette Knives,Pentel,1909.85,2,34.83,39,Maya,Delivered
+1245,2025-09-21,Gardie Gittins,ggittins9s@scribd.com,Parañaque,NCR,Liquitex Pouring Medium 473ml,Pouring Medium,Sakura,1534.09,3,22.28,0,GCash,Cancelled
+1289,2025-08-07,Sofie Northway,snorthway9t@seesaa.net,Cebu City,Mimaropa,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pouring Paint,Daler-Rowney,1858.73,3,62.09,49,COD,Cancelled
+1031,2025-01-03,Norman Ziemecki,nziemecki9u@statcounter.com,Marikina,Northern Mindanao,DecoArt Glitter Acrylic Paint Set 6x59ml,Iridescent Paint,Winsor & Newton,1249.29,3,67.6,39,GCash,Cancelled
+1358,2025-02-28,Hobart McKennan,hmckennan9v@washington.edu,Manila,Central Luzon,Liquitex Pouring Medium 473ml,Metallic Paint,Liquitex,392.64,3,0.74,49,COD,Delivered
+1361,2025-07-29,Lillian Sandcroft,lsandcroft9w@google.cn,Makati,Eastern Visayas,Liquitex Pouring Medium 473ml,Fluid Acrylic,Daler-Rowney,1259.48,1,53.88,49,COD,Delivered
+1081,2025-08-17,Clemmie Wickmann,cwickmann9x@soup.io,Parañaque,Soccsksargen,Princeton Round Brush Set 6pcs,Pouring Paint,Winsor & Newton,2186.1,3,6.5,99,ShopeePay,Shipped
+1075,2025-11-20,Gaven Petschelt,gpetschelt9y@indiegogo.com,Baguio,Northern Mindanao,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glitter Paint,Liquitex,1784.09,2,48.51,49,COD,Cancelled
+1267,2025-06-13,Mychal Forre,mforre9z@sbwire.com,Iloilo City,Soccsksargen,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Stretched Canvas,Arteza,961.11,3,21.65,0,COD,Shipped
+1290,2025-02-03,Lazaro Jordison,ljordisona0@opensource.org,Taguig,Soccsksargen,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pearl Paint,Faber-Castell,2419.15,2,73.03,0,Credit Card,Delivered
+1263,2025-09-15,Tiler Scrowby,tscrowbya1@yahoo.com,Dasmariñas,Bicol Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Neon Paint,Pentel,1016.6,3,28.15,0,ShopeePay,Cancelled
+1371,2025-09-19,Edouard Burress,eburressa2@clickbank.net,Bacolod,Davao Region,Liquitex Basics Fluid Acrylic Set of 6,Metallic Paint,Pentel,1274.33,2,54.65,99,COD,Delivered
+1208,2025-06-14,Kenyon Fonso,kfonsoa3@reference.com,Makati,Ilocos Region,Princeton Round Brush Set 6pcs,Pearl Paint,Winsor & Newton,155.88,3,40.94,0,Maya,Cancelled
+1174,2025-01-28,Avivah Brickstock,abrickstocka4@narod.ru,Bacolod,Ilocos Region,Arteza Stretched Canvas 8x10 Pack of 5,Fluid Acrylic,Pentel,2021.46,2,73.99,0,GCash,Shipped
+1284,2025-01-11,Nata Waison,nwaisona5@twitter.com,Manila,NCR,Liquitex Gloss Varnish 237ml,Varnish & Sealers,Arteza,1119.5,2,83.37,0,Credit Card,Cancelled
+1312,2025-09-04,Inness Scoyles,iscoylesa6@cdc.gov,Bacolod,Soccsksargen,Mont Marte Metallic Acrylic Paint 8-Piece Set,Iridescent Paint,Daler-Rowney,1117.29,3,9.74,39,ShopeePay,Delivered
+1142,2025-12-05,Shelley Grob,sgroba7@accuweather.com,Mandaluyong,CAR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Mixing Tools,Sakura,384.44,2,29.55,39,Maya,Shipped
+1242,2025-04-16,Madelon Dietzler,mdietzlera8@chron.com,Bacolod,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Pouring Medium,Faber-Castell,593.16,2,14.72,99,Maya,Delivered
+1236,2025-04-30,Celinda Clist,cclista9@goodreads.com,Makati,Davao Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Stretched Canvas,Winsor & Newton,788.98,2,33.46,99,GCash,Delivered
+1178,2025-06-01,Chas Buffey,cbuffeyaa@hugedomains.com,Iloilo City,Central Visayas,Liquitex Basics Fluid Acrylic Set of 6,Glow Paint,Princeton,2104.86,1,86.69,0,Maya,Shipped
+1155,2025-07-25,Hazel Piggen,hpiggenab@bloglovin.com,Dasmariñas,NCR,Winsor & Newton Galeria Acrylic 120ml Titanium White,Varnish & Sealers,Arteza,1444.93,1,0.22,79,ShopeePay,Shipped
+1048,2025-06-13,Susette Beecroft,sbeecroftac@4shared.com,Cebu City,Central Luzon,Arteza Stretched Canvas 8x10 Pack of 5,Iridescent Paint,Princeton,805.48,1,41.73,49,Credit Card,Cancelled
+1140,2025-02-08,Barbe Lesmonde,blesmondead@so-net.ne.jp,Bacolod,Central Luzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pouring Paint,Golden,417.38,2,80.42,0,Maya,Delivered
+1390,2025-08-14,Karrie Wandtke,kwandtkeae@w3.org,Dasmariñas,Cagayan Valley,Mont Marte Metallic Acrylic Paint 8-Piece Set,Metallic Paint,Golden,921.47,2,33.13,49,COD,Cancelled
+1093,2025-02-15,Wilhelmine Bumphrey,wbumphreyaf@51.la,Baguio,Central Visayas,Liquitex Basics Fluid Acrylic Set of 6,Pouring Medium,Daler-Rowney,123.22,1,15.97,99,COD,Cancelled
+1243,2025-06-15,Claudina Scudders,cscuddersag@ca.gov,Baguio,Cagayan Valley,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Brushes,Daler-Rowney,851.26,3,43.69,0,Maya,Shipped
+1052,2025-03-31,Antonella Frain,afrainah@e-recht24.de,Las Piñas,CAR,Liquitex Basics Fluid Acrylic Set of 6,Fluid Acrylic,Pebeo,1031.39,3,30.33,0,Credit Card,Cancelled
+1236,2025-05-25,Caralie Skilton,cskiltonai@elpais.com,Marikina,Soccsksargen,Liquitex Basics Fluid Acrylic Set of 6,Glitter Paint,Liquitex,1162.4,2,87.41,39,GCash,Shipped
+1391,2025-08-26,Mikel Pexton,mpextonaj@edublogs.org,Mandaluyong,Northern Mindanao,Liquitex Pouring Medium 473ml,Brushes,Princeton,602.64,3,79.06,0,COD,Shipped
+1130,2025-04-06,Sergio Mielnik,smielnikak@joomla.org,Marikina,CAR,Palette Knife Stainless Steel 5pc Set,Neon Paint,Liquitex,2399.93,3,18.93,39,Credit Card,Shipped
+1080,2025-02-09,Maurizio Wainscot,mwainscotal@odnoklassniki.ru,Manila,Bicol Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Palette Knives,Liquitex,1087.46,1,53.71,79,COD,Cancelled
+1296,2025-02-03,Franny Mercey,fmerceyam@aboutads.info,Mandaluyong,Northern Mindanao,Reusable Silicone Mixing Cups 10pcs,Pouring Medium,Sakura,1842.15,1,15.15,99,ShopeePay,Shipped
+1309,2025-09-08,Noelle Fullilove,nfullilovean@taobao.com,Mandaluyong,Davao Region,Liquitex Pouring Medium 473ml,Stretched Canvas,Pebeo,1580.01,1,74.77,99,Maya,Shipped
+1326,2025-07-01,Dorri Gotobed,dgotobedao@google.ru,Marikina,Davao Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Brushes,Princeton,2075.95,1,52.95,99,Credit Card,Cancelled
+1019,2025-01-09,Maryann Campling,mcamplingap@dagondesign.com,Baguio,Northern Mindanao,Liquitex Pouring Medium 473ml,Neon Paint,Mont Marte,2458.55,3,37.66,79,GCash,Shipped
+1196,2025-05-09,Olivie Busk,obuskaq@spiegel.de,Las Piñas,Eastern Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Glitter Paint,Arteza,1948.17,2,83.17,39,ShopeePay,Shipped
+1055,2025-10-10,Ana Hulson,ahulsonar@infoseek.co.jp,Marikina,Central Visayas,Liquitex Basics Fluid Acrylic Set of 6,Metallic Paint,Liquitex,1158.08,2,54.47,49,GCash,Shipped
+1233,2025-02-03,Letti Devennie,ldevennieas@washington.edu,Makati,Eastern Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Varnish & Sealers,Golden,247.42,2,64.84,99,GCash,Cancelled
+1287,2025-06-20,Mallory Ashbey,mashbeyat@amazon.co.jp,Iloilo City,Soccsksargen,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Palette Knives,Mont Marte,2287.85,1,79.59,39,Credit Card,Cancelled
+1371,2025-08-18,Randal Towns,rtownsau@globo.com,Bacolod,NCR,Winsor & Newton Galeria Acrylic 120ml Titanium White,Iridescent Paint,Golden,2249.09,3,20.69,79,ShopeePay,Shipped
+1128,2025-07-22,Brande Alelsandrowicz,balelsandrowiczav@topsy.com,Makati,Eastern Visayas,Liquitex Gloss Varnish 237ml,Iridescent Paint,Mont Marte,1365.32,1,25.02,49,GCash,Shipped
+1382,2025-11-10,Angeli Brunesco,abrunescoaw@ftc.gov,Bacolod,CAR,Reusable Silicone Mixing Cups 10pcs,Neon Paint,Pebeo,2480.17,3,30.51,39,Maya,Shipped
+1359,2025-08-24,Gayle Beacon,gbeaconax@cornell.edu,Pasig,Davao Region,Arteza Stretched Canvas 8x10 Pack of 5,Palette Knives,DecoArt,1911.52,1,48.15,99,COD,Delivered
+1142,2025-07-29,Bertie Dulin,bdulinay@wikia.com,Marikina,CAR,Arteza Stretched Canvas 8x10 Pack of 5,Glow Paint,Daler-Rowney,1562.93,1,17.44,99,GCash,Delivered
+1353,2025-02-28,Neile Tiffney,ntiffneyaz@dailymotion.com,Marikina,Central Visayas,Liquitex Gloss Varnish 237ml,Fluid Acrylic,DecoArt,2093.76,1,31.39,0,GCash,Shipped
+1299,2025-08-26,Delly Duffan,dduffanb0@nydailynews.com,Cebu City,Cagayan Valley,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Fluid Acrylic,Faber-Castell,1520.99,1,4.85,0,COD,Cancelled
+1189,2025-06-23,Honey Woollcott,hwoollcottb1@geocities.jp,Taguig,Soccsksargen,Arteza Iridescent Acrylic Paint Set 24 Colors,Mixing Tools,Liquitex,2480.08,2,61.78,0,COD,Shipped
+1082,2025-05-26,Wat Sampson,wsampsonb2@tinyurl.com,Makati,Eastern Visayas,Reusable Silicone Mixing Cups 10pcs,Brushes,Sakura,1044.74,3,63.85,99,GCash,Cancelled
+1195,2025-03-07,Agna Easterling,aeasterlingb3@newsvine.com,Las Piñas,Central Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Varnish & Sealers,DecoArt,279.17,1,6.08,49,GCash,Shipped
+1388,2025-07-28,Cristabel Andryunin,candryuninb4@icio.us,Davao City,Ilocos Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Neon Paint,Sakura,292.67,1,24.17,99,Credit Card,Cancelled
+1001,2025-02-26,Lauralee Pozzo,lpozzob5@addthis.com,Dasmariñas,CAR,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pearl Paint,Mont Marte,424.83,3,79.4,39,Maya,Delivered
+1167,2025-12-24,Blake Mokes,bmokesb6@uol.com.br,Bacolod,Soccsksargen,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Stretched Canvas,DecoArt,2248.23,3,24.76,49,Credit Card,Shipped
+1255,2025-11-01,Eddie Andri,eandrib7@whitehouse.gov,Bacolod,CAR,Arteza Stretched Canvas 8x10 Pack of 5,Brushes,Arteza,2465.23,1,33.67,39,Maya,Cancelled
+1203,2025-12-10,Arne Andriveaux,aandriveauxb8@usda.gov,Iloilo City,Calabarzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Brushes,Arteza,1773.1,1,67.45,99,ShopeePay,Delivered
+1385,2025-09-18,Mair Vassano,mvassanob9@geocities.com,Manila,Calabarzon,Reusable Silicone Mixing Cups 10pcs,Metallic Paint,Winsor & Newton,1700.3,2,53.65,0,GCash,Cancelled
+1320,2025-09-24,Corry Lackeye,clackeyeba@businessinsider.com,Bacolod,Cagayan Valley,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Palette Knives,Winsor & Newton,1609.74,3,89.04,49,COD,Shipped
+1381,2025-03-17,Hersh Mallinar,hmallinarbb@moonfruit.com,Manila,Calabarzon,DecoArt Glitter Acrylic Paint Set 6x59ml,Pouring Paint,Mont Marte,1339.73,3,74.12,49,Maya,Delivered
+1236,2025-09-24,Lamond Blasi,lblasibc@telegraph.co.uk,Las Piñas,Eastern Visayas,Liquitex Basics Fluid Acrylic Set of 6,Varnish & Sealers,Sakura,935.0,2,78.42,79,COD,Shipped
+1386,2025-05-24,Kienan Kinnerk,kkinnerkbd@yahoo.com,Baguio,Davao Region,Liquitex Pouring Medium 473ml,Neon Paint,Pebeo,387.78,1,88.23,99,ShopeePay,Cancelled
+1238,2025-01-19,Onfre Cutbush,ocutbushbe@scribd.com,Iloilo City,NCR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Varnish & Sealers,Faber-Castell,552.92,1,74.67,79,Credit Card,Cancelled
+1003,2025-12-25,Nealson Cousens,ncousensbf@yale.edu,Davao City,CAR,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Glow Paint,Winsor & Newton,1883.16,3,60.76,79,GCash,Cancelled
+1380,2025-08-08,Reine Boulton,rboultonbg@sfgate.com,Davao City,Soccsksargen,DecoArt Glitter Acrylic Paint Set 6x59ml,Palette Knives,Arteza,2412.47,1,79.67,79,ShopeePay,Shipped
+1362,2025-05-13,Johnny Nelsen,jnelsenbh@cam.ac.uk,Pasig,Bicol Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Varnish & Sealers,Golden,1264.82,2,2.91,39,Credit Card,Cancelled
+1352,2025-06-22,Maurits Andras,mandrasbi@nationalgeographic.com,Mandaluyong,Cagayan Valley,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glitter Paint,Liquitex,1317.05,3,54.56,79,GCash,Delivered
+1372,2025-02-26,Drew Dawidowsky,ddawidowskybj@patch.com,Parañaque,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Glow Paint,Pentel,1916.52,3,71.98,99,ShopeePay,Shipped
+1301,2025-12-29,Doe Deave,ddeavebk@cpanel.net,Iloilo City,Calabarzon,Reusable Silicone Mixing Cups 10pcs,Glitter Paint,Princeton,1862.13,1,52.07,39,COD,Cancelled
+1238,2025-02-04,Andriana Seak,aseakbl@mozilla.org,Makati,Western Visayas,Palette Knife Stainless Steel 5pc Set,Neon Paint,Faber-Castell,2042.24,1,43.25,79,ShopeePay,Shipped
+1210,2025-09-06,Charil Boliver,cboliverbm@opensource.org,Makati,Davao Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pearl Paint,Arteza,1975.21,3,38.75,49,GCash,Shipped
+1354,2025-03-04,Muire Winscum,mwinscumbn@pen.io,Mandaluyong,Mimaropa,Winsor & Newton Galeria Acrylic 120ml Titanium White,Mixing Tools,Sakura,1531.89,2,56.75,49,ShopeePay,Cancelled
+1038,2025-10-11,Bourke Devereu,bdevereubo@ft.com,Davao City,CAR,Reusable Silicone Mixing Cups 10pcs,Neon Paint,Winsor & Newton,516.86,1,72.69,0,ShopeePay,Cancelled
+1295,2025-09-08,Alie Bodman,abodmanbp@quantcast.com,Mandaluyong,Mimaropa,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pouring Paint,DecoArt,2429.54,2,34.37,79,GCash,Cancelled
+1104,2025-04-13,Llewellyn Synder,lsynderbq@edublogs.org,Cebu City,Soccsksargen,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Winsor & Newton,881.68,2,73.25,79,ShopeePay,Cancelled
+1051,2025-10-01,Kirbee Ruddell,kruddellbr@omniture.com,Marikina,Western Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Pouring Paint,Pebeo,2185.99,1,51.19,99,GCash,Delivered
+1340,2025-02-10,Melva Philippsohn,mphilippsohnbs@guardian.co.uk,Baguio,Mimaropa,Liquitex Basics Fluid Acrylic Set of 6,Neon Paint,Pebeo,2237.75,3,30.67,79,ShopeePay,Shipped
+1270,2025-01-20,Richmond Phalip,rphalipbt@joomla.org,Davao City,Eastern Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Brushes,Faber-Castell,599.19,1,5.84,79,COD,Shipped
+1065,2025-05-24,Gretel Pittock,gpittockbu@slideshare.net,Las Piñas,Northern Mindanao,Palette Knife Stainless Steel 5pc Set,Glow Paint,Winsor & Newton,1012.73,2,51.57,99,GCash,Shipped
+1310,2025-09-30,Alexia Jobin,ajobinbv@php.net,Bacolod,CAR,Princeton Round Brush Set 6pcs,Fluid Acrylic,Sakura,372.52,1,57.73,0,ShopeePay,Shipped
+1225,2025-10-11,Erica Abrahmson,eabrahmsonbw@elegantthemes.com,Makati,Western Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Varnish & Sealers,Princeton,886.56,3,80.81,39,Credit Card,Cancelled
+1198,2025-08-19,Trevor Blonfield,tblonfieldbx@time.com,Dasmariñas,Central Luzon,Reusable Silicone Mixing Cups 10pcs,Stretched Canvas,Princeton,568.79,1,17.07,39,Maya,Delivered
+1260,2025-06-28,Frasier Skelbeck,fskelbeckby@apple.com,Iloilo City,Central Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pouring Medium,Mont Marte,2396.24,2,72.61,39,Credit Card,Shipped
+1029,2025-06-11,Madelene Saile,msailebz@fda.gov,Cebu City,Davao Region,Reusable Silicone Mixing Cups 10pcs,Varnish & Sealers,Liquitex,2447.97,1,81.35,49,Credit Card,Cancelled
+1053,2025-12-26,Albie Blythin,ablythinc0@surveymonkey.com,Manila,Central Visayas,Reusable Silicone Mixing Cups 10pcs,Varnish & Sealers,Pentel,138.71,1,10.6,99,Credit Card,Delivered
+1143,2025-05-29,Margot Berrisford,mberrisfordc1@irs.gov,Manila,Soccsksargen,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Varnish & Sealers,Faber-Castell,151.75,3,11.03,49,GCash,Shipped
+1307,2025-09-20,Daven Cassey,dcasseyc2@usda.gov,Dasmariñas,Bicol Region,Liquitex Gloss Varnish 237ml,Glitter Paint,Liquitex,1606.69,3,0.88,99,Maya,Delivered
+1158,2025-08-28,Davina Espadas,despadasc3@apache.org,Bacolod,Central Luzon,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pearl Paint,Daler-Rowney,144.38,2,35.8,49,ShopeePay,Delivered
+1125,2025-03-12,Larina Muspratt,lmusprattc4@meetup.com,Dasmariñas,Eastern Visayas,Princeton Round Brush Set 6pcs,Brushes,Princeton,2046.7,1,47.55,0,Maya,Delivered
+1136,2025-03-26,Olia Warner,owarnerc5@bravesites.com,Davao City,Calabarzon,Liquitex Pouring Medium 473ml,Stretched Canvas,Faber-Castell,1286.56,3,66.34,79,Maya,Delivered
+1241,2025-10-26,Justus Tindley,jtindleyc6@imdb.com,Cebu City,Bicol Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Stretched Canvas,Pebeo,1306.1,3,15.65,0,Credit Card,Cancelled
+1199,2025-09-23,Hirsch Setterthwait,hsetterthwaitc7@twitpic.com,Cebu City,Central Luzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Metallic Paint,Winsor & Newton,1297.88,1,40.35,99,ShopeePay,Delivered
+1257,2025-03-16,Caleb Leak,cleakc8@istockphoto.com,Baguio,Northern Mindanao,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Neon Paint,Arteza,478.08,1,14.01,79,ShopeePay,Shipped
+1185,2025-06-29,Sherline Loche,slochec9@census.gov,Baguio,Eastern Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Medium,Pentel,1544.38,2,41.01,79,COD,Delivered
+1094,2025-09-20,Farrell Mapam,fmapamca@google.co.jp,Taguig,Bicol Region,Palette Knife Stainless Steel 5pc Set,Pouring Paint,Princeton,1595.14,3,4.86,99,Maya,Delivered
+1220,2025-07-14,Krystyna Grossier,kgrossiercb@phpbb.com,Iloilo City,Mimaropa,Princeton Round Brush Set 6pcs,Pouring Medium,DecoArt,1065.1,1,62.26,79,Maya,Delivered
+1047,2025-05-23,Gwen Paolino,gpaolinocc@typepad.com,Davao City,Mimaropa,Mont Marte Metallic Acrylic Paint 8-Piece Set,Mixing Tools,DecoArt,466.86,1,55.68,0,COD,Cancelled
+1134,2025-12-04,Igor McElvogue,imcelvoguecd@usda.gov,Bacolod,NCR,Winsor & Newton Galeria Acrylic 120ml Titanium White,Varnish & Sealers,Daler-Rowney,2055.94,2,1.27,49,ShopeePay,Cancelled
+1266,2025-06-05,Reynolds Thomelin,rthomelince@reverbnation.com,Las Piñas,Soccsksargen,Princeton Round Brush Set 6pcs,Pouring Medium,Winsor & Newton,2075.68,1,77.93,39,GCash,Shipped
+1322,2025-09-24,Natale MacDonnell,nmacdonnellcf@stanford.edu,Cebu City,CAR,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Daler-Rowney,582.04,2,48.64,49,Credit Card,Shipped
+1005,2025-01-05,Tonie Wasiel,twasielcg@wordpress.com,Cebu City,Soccsksargen,Winsor & Newton Galeria Acrylic 120ml Titanium White,Fluid Acrylic,Golden,2418.61,1,41.68,49,GCash,Cancelled
+1129,2025-09-26,Violetta Skitral,vskitralch@hostgator.com,Parañaque,Bicol Region,Palette Knife Stainless Steel 5pc Set,Varnish & Sealers,Liquitex,451.87,2,29.05,49,COD,Shipped
+1310,2025-10-23,Stacey Mattiassi,smattiassici@vkontakte.ru,Quezon City,Northern Mindanao,Liquitex Pouring Medium 473ml,Fluid Acrylic,Sakura,1778.21,2,3.31,39,Credit Card,Delivered
+1206,2025-07-09,Margit Sumpner,msumpnercj@moonfruit.com,Bacolod,Central Visayas,Liquitex Basics Fluid Acrylic Set of 6,Varnish & Sealers,Sakura,2263.63,1,29.9,79,COD,Delivered
+1214,2025-11-19,Elyse Menilove,emeniloveck@technorati.com,Makati,Western Visayas,Liquitex Pouring Medium 473ml,Iridescent Paint,Winsor & Newton,1384.51,1,25.72,99,GCash,Cancelled
+1178,2025-02-15,Brewster Fessler,bfesslercl@foxnews.com,Marikina,Bicol Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Glow Paint,Faber-Castell,1764.51,3,9.88,99,COD,Delivered
+1081,2025-07-06,Glad Walbrook,gwalbrookcm@github.com,Mandaluyong,NCR,Liquitex Pouring Medium 473ml,Varnish & Sealers,Pentel,1147.51,2,57.87,99,Maya,Shipped
+1247,2025-07-18,Hewet Heck,hheckcn@stumbleupon.com,Makati,Mimaropa,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Medium,Daler-Rowney,955.32,3,84.33,99,GCash,Cancelled
+1207,2025-10-28,Merell Strahan,mstrahanco@purevolume.com,Taguig,Western Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Metallic Paint,Winsor & Newton,994.32,2,62.36,39,GCash,Delivered
+1358,2025-07-10,Moyna Blanking,mblankingcp@intel.com,Dasmariñas,Eastern Visayas,Reusable Silicone Mixing Cups 10pcs,Glow Paint,Pentel,2032.61,1,3.53,99,GCash,Shipped
+1398,2025-11-22,Verene Whorlton,vwhorltoncq@nsw.gov.au,Mandaluyong,Central Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Neon Paint,Sakura,2119.49,1,2.96,49,Maya,Shipped
+1306,2025-06-30,Bevon Gooms,bgoomscr@reference.com,Baguio,CAR,Reusable Silicone Mixing Cups 10pcs,Pouring Medium,Pentel,1526.91,1,6.14,79,Maya,Cancelled
+1322,2025-01-04,Fredrick Cluse,fclusecs@multiply.com,Las Piñas,NCR,Liquitex Basics Fluid Acrylic Set of 6,Stretched Canvas,Arteza,1355.58,1,52.15,0,Credit Card,Shipped
+1361,2025-04-19,Esmaria Bourgour,ebourgourct@dmoz.org,Manila,Ilocos Region,Arteza Stretched Canvas 8x10 Pack of 5,Iridescent Paint,Pebeo,868.22,3,62.04,0,Credit Card,Shipped
+1178,2025-11-28,Alfy Belhome,abelhomecu@constantcontact.com,Manila,Eastern Visayas,Liquitex Gloss Varnish 237ml,Glow Paint,Liquitex,1210.77,3,69.52,79,ShopeePay,Cancelled
+1210,2025-10-05,Lou Edgington,ledgingtoncv@domainmarket.com,Iloilo City,Mimaropa,DecoArt Glitter Acrylic Paint Set 6x59ml,Glitter Paint,Mont Marte,726.68,1,62.44,39,Maya,Delivered
+1197,2025-04-09,Jefferson Dory,jdorycw@disqus.com,Quezon City,NCR,Reusable Silicone Mixing Cups 10pcs,Glow Paint,Mont Marte,860.71,1,23.9,0,Maya,Shipped
+1177,2025-03-25,Amory Esseby,aessebycx@jimdo.com,Quezon City,NCR,Liquitex Gloss Varnish 237ml,Pouring Paint,Faber-Castell,2031.52,1,64.12,99,COD,Cancelled
+1019,2025-08-11,Grethel Bruckental,gbruckentalcy@chronoengine.com,Baguio,Central Luzon,Palette Knife Stainless Steel 5pc Set,Fluid Acrylic,Golden,2198.11,2,39.78,99,COD,Delivered
+1235,2025-12-15,Pattie Kemmey,pkemmeycz@odnoklassniki.ru,Davao City,Cagayan Valley,Palette Knife Stainless Steel 5pc Set,Mixing Tools,Winsor & Newton,2136.16,3,55.55,79,Credit Card,Shipped
+1134,2025-12-18,Maximilien Puttnam,mputtnamd0@ox.ac.uk,Mandaluyong,Central Luzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Metallic Paint,Pentel,1920.83,2,29.29,99,GCash,Shipped
+1122,2025-07-08,Ida Dacks,idacksd1@wordpress.com,Quezon City,Central Luzon,Princeton Round Brush Set 6pcs,Pouring Paint,Pebeo,2265.91,3,30.08,99,GCash,Delivered
+1102,2025-08-24,Dalt Oughtright,doughtrightd2@amazon.co.uk,Dasmariñas,Soccsksargen,Mont Marte Metallic Acrylic Paint 8-Piece Set,Metallic Paint,DecoArt,2172.06,2,10.81,39,COD,Cancelled
+1273,2025-06-02,Nola McIlvaney,nmcilvaneyd3@indiatimes.com,Bacolod,Davao Region,Princeton Round Brush Set 6pcs,Metallic Paint,Mont Marte,1473.23,3,31.07,99,Credit Card,Delivered
+1090,2025-10-26,Seymour Ballintime,sballintimed4@google.ru,Quezon City,NCR,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pouring Medium,Sakura,1723.78,2,31.14,99,ShopeePay,Shipped
+1270,2025-12-30,Crista Senior,cseniord5@bing.com,Parañaque,Bicol Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Brushes,Pebeo,1313.3,3,27.77,79,ShopeePay,Shipped
+1049,2025-06-17,Roderigo Paddock,rpaddockd6@fema.gov,Baguio,Northern Mindanao,Arteza Iridescent Acrylic Paint Set 24 Colors,Glitter Paint,Liquitex,2140.77,1,7.71,39,GCash,Cancelled
+1115,2025-06-08,Kerrill Johann,kjohannd7@msn.com,Parañaque,Eastern Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Palette Knives,Winsor & Newton,2486.5,2,53.11,49,Maya,Cancelled
+1235,2025-10-15,Ignaz Haslum,ihaslumd8@salon.com,Iloilo City,Eastern Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pearl Paint,Daler-Rowney,1207.11,2,49.34,39,ShopeePay,Delivered
+1381,2025-03-20,Sutton Santen,ssantend9@livejournal.com,Dasmariñas,Mimaropa,Reusable Silicone Mixing Cups 10pcs,Palette Knives,Pebeo,1871.06,2,53.66,39,Maya,Cancelled
+1312,2025-02-25,Beret Skelcher,bskelcherda@purevolume.com,Bacolod,Davao Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glitter Paint,Faber-Castell,1136.55,2,32.12,99,ShopeePay,Delivered
+1166,2025-10-09,Alessandro Adshad,aadshaddb@indiegogo.com,Las Piñas,Ilocos Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Metallic Paint,Faber-Castell,762.55,2,37.91,49,Credit Card,Delivered
+1005,2025-01-23,Agace Albin,aalbindc@webnode.com,Baguio,CAR,Palette Knife Stainless Steel 5pc Set,Brushes,Faber-Castell,339.15,1,46.79,49,GCash,Cancelled
+1111,2025-06-25,Myrta Edington,medingtondd@walmart.com,Pasig,NCR,Arteza Iridescent Acrylic Paint Set 24 Colors,Metallic Paint,Pentel,2231.51,2,57.3,0,GCash,Shipped
+1103,2025-05-21,Elisabetta Gorch,egorchde@ucoz.com,Davao City,NCR,Liquitex Basics Fluid Acrylic Set of 6,Stretched Canvas,Sakura,1899.51,1,59.16,49,GCash,Shipped
+1033,2025-06-10,Anthia Episcopi,aepiscopidf@omniture.com,Baguio,Calabarzon,Liquitex Pouring Medium 473ml,Glitter Paint,Princeton,174.08,2,29.11,0,COD,Shipped
+1252,2025-01-15,Arda Tomkins,atomkinsdg@de.vu,Iloilo City,Central Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Princeton,1443.41,1,55.19,39,ShopeePay,Delivered
+1220,2025-12-24,Dean Parmley,dparmleydh@newsvine.com,Taguig,Eastern Visayas,Princeton Round Brush Set 6pcs,Stretched Canvas,Pentel,1295.9,1,6.06,49,ShopeePay,Delivered
+1278,2025-01-05,Gabriell Dudson,gdudsondi@friendfeed.com,Parañaque,Northern Mindanao,Liquitex Pouring Medium 473ml,Pouring Medium,DecoArt,369.24,1,73.23,99,Credit Card,Shipped
+1300,2025-04-05,Rory Mostin,rmostindj@trellian.com,Pasig,Central Visayas,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pouring Paint,Faber-Castell,1101.94,3,76.68,99,Maya,Delivered
+1299,2025-12-27,Maryanne Hornung,mhornungdk@jimdo.com,Dasmariñas,CAR,Mont Marte Metallic Acrylic Paint 8-Piece Set,Mixing Tools,Princeton,339.05,2,11.97,0,ShopeePay,Delivered
+1299,2025-01-07,Lyn Hicks,lhicksdl@mayoclinic.com,Marikina,Davao Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Glow Paint,Golden,1513.37,3,50.72,79,GCash,Shipped
+1341,2025-08-13,Felicle Ransbury,fransburydm@npr.org,Dasmariñas,CAR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Varnish & Sealers,Sakura,2338.56,3,28.69,0,Credit Card,Cancelled
+1109,2025-03-19,Haley Haslehurst,hhaslehurstdn@engadget.com,Marikina,Northern Mindanao,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Stretched Canvas,Faber-Castell,1807.71,3,48.99,79,GCash,Cancelled
+1048,2025-11-03,Del Hanlon,dhanlondo@samsung.com,Bacolod,Central Visayas,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Varnish & Sealers,DecoArt,1670.42,2,72.6,0,ShopeePay,Cancelled
+1005,2025-09-05,Ardis Gedge,agedgedp@wikispaces.com,Cebu City,Eastern Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Medium,Pebeo,924.0,1,23.69,99,Credit Card,Delivered
+1340,2025-04-14,Mercie Krimmer,mkrimmerdq@bloglines.com,Taguig,Northern Mindanao,Liquitex Pouring Medium 473ml,Neon Paint,Faber-Castell,1010.11,1,12.36,49,Maya,Delivered
+1098,2025-07-12,Carlin Eyes,ceyesdr@cnn.com,Dasmariñas,Ilocos Region,Arteza Stretched Canvas 8x10 Pack of 5,Brushes,Arteza,2375.84,2,67.7,79,Maya,Shipped
+1327,2025-10-03,Torrence Mil,tmilds@timesonline.co.uk,Mandaluyong,Ilocos Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Medium,Mont Marte,1218.89,1,62.89,39,ShopeePay,Shipped
+1260,2025-08-25,Errol Courtenay,ecourtenaydt@toplist.cz,Parañaque,Western Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Metallic Paint,DecoArt,910.57,1,86.1,39,COD,Cancelled
+1132,2025-09-28,Anthiathia Northin,anorthindu@twitpic.com,Iloilo City,NCR,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Varnish & Sealers,Mont Marte,640.6,3,0.83,0,GCash,Delivered
+1215,2025-03-07,Tudor Aikett,taikettdv@pen.io,Makati,Soccsksargen,Princeton Round Brush Set 6pcs,Palette Knives,Faber-Castell,781.38,3,72.15,39,Credit Card,Cancelled
+1082,2025-12-13,Bartlet Libbie,blibbiedw@cornell.edu,Marikina,Ilocos Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pearl Paint,Sakura,1025.89,1,39.68,49,Maya,Delivered
+1269,2025-02-14,Gibbie Gorger,ggorgerdx@globo.com,Mandaluyong,Cagayan Valley,Liquitex Pouring Medium 473ml,Stretched Canvas,Faber-Castell,1951.82,2,4.34,39,Maya,Shipped
+1072,2025-11-21,Minette Budleigh,mbudleighdy@psu.edu,Davao City,Ilocos Region,Arteza Stretched Canvas 8x10 Pack of 5,Neon Paint,Pebeo,1179.49,1,0.75,79,GCash,Delivered
+1132,2025-03-22,Bartlett Gherardesci,bgherardescidz@google.co.jp,Cebu City,Davao Region,Liquitex Pouring Medium 473ml,Neon Paint,Arteza,276.74,1,18.59,0,GCash,Cancelled
+1067,2025-07-07,Amabelle Greenless,agreenlesse0@cbslocal.com,Iloilo City,Cagayan Valley,DecoArt Glitter Acrylic Paint Set 6x59ml,Iridescent Paint,Faber-Castell,1260.23,1,79.33,79,ShopeePay,Shipped
+1016,2025-03-22,Sandra Oseman,sosemane1@reuters.com,Las Piñas,Soccsksargen,Reusable Silicone Mixing Cups 10pcs,Pouring Paint,Liquitex,1599.41,1,66.58,49,GCash,Delivered
+1284,2025-01-14,Koo Vennart,kvennarte2@last.fm,Iloilo City,Central Visayas,Palette Knife Stainless Steel 5pc Set,Mixing Tools,Winsor & Newton,2266.87,2,83.74,79,Maya,Delivered
+1333,2025-03-31,Elene Simao,esimaoe3@xrea.com,Quezon City,Eastern Visayas,Liquitex Pouring Medium 473ml,Glow Paint,Mont Marte,2444.55,1,70.93,39,Credit Card,Cancelled
+1072,2025-05-30,Clair Danilchev,cdanilcheve4@who.int,Baguio,Soccsksargen,Princeton Round Brush Set 6pcs,Stretched Canvas,Daler-Rowney,2251.85,1,58.72,39,COD,Cancelled
+1217,2025-07-29,Sawyere Lisciandro,slisciandroe5@yandex.ru,Davao City,Cagayan Valley,Princeton Round Brush Set 6pcs,Neon Paint,Sakura,1365.34,3,45.77,99,Credit Card,Shipped
+1303,2025-03-01,Kristien Holston,kholstone6@arizona.edu,Marikina,Bicol Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Stretched Canvas,Faber-Castell,219.98,2,17.04,99,GCash,Cancelled
+1166,2025-04-21,Adiana Harle,aharlee7@homestead.com,Bacolod,Calabarzon,Liquitex Basics Fluid Acrylic Set of 6,Mixing Tools,Pebeo,943.92,2,59.43,99,Maya,Delivered
+1016,2025-11-26,Shirlee Lamartine,slamartinee8@google.com.au,Quezon City,Central Luzon,Liquitex Pouring Medium 473ml,Pouring Paint,Sakura,818.97,1,60.73,0,Maya,Delivered
+1154,2025-10-04,Ardelis Gascone,agasconee9@wsj.com,Las Piñas,Mimaropa,Mont Marte Metallic Acrylic Paint 8-Piece Set,Palette Knives,Pentel,1804.4,2,86.78,0,Credit Card,Cancelled
+1108,2025-07-25,Eziechiele Madine,emadineea@java.com,Bacolod,Davao Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Metallic Paint,Faber-Castell,2314.05,1,80.12,49,Credit Card,Cancelled
+1167,2025-08-01,Myrlene Jedraszek,mjedraszekeb@dmoz.org,Makati,Mimaropa,DecoArt Glitter Acrylic Paint Set 6x59ml,Fluid Acrylic,Mont Marte,2197.6,3,20.45,79,Credit Card,Cancelled
+1096,2025-01-22,Garry Trelease,gtreleaseec@studiopress.com,Bacolod,Cagayan Valley,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Brushes,Pebeo,1752.44,2,75.47,99,Maya,Cancelled
+1103,2025-10-23,Audra Durand,aduranded@state.gov,Dasmariñas,Mimaropa,Liquitex Basics Fluid Acrylic Set of 6,Stretched Canvas,Arteza,2125.03,3,85.52,79,COD,Cancelled
+1125,2025-11-24,Renata Vivers,rviversee@godaddy.com,Mandaluyong,Mimaropa,Arteza Stretched Canvas 8x10 Pack of 5,Glitter Paint,DecoArt,2456.51,1,68.96,39,COD,Cancelled
+1081,2025-05-23,Wilmette Boxen,wboxenef@irs.gov,Las Piñas,Northern Mindanao,Princeton Round Brush Set 6pcs,Glow Paint,Sakura,1703.14,3,29.12,49,GCash,Shipped
+1203,2025-05-13,Kordula Algar,kalgareg@angelfire.com,Mandaluyong,Bicol Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Brushes,Arteza,904.55,1,6.24,99,ShopeePay,Cancelled
+1282,2025-05-19,Nicoli Willatts,nwillattseh@oaic.gov.au,Iloilo City,Central Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Varnish & Sealers,Winsor & Newton,856.28,1,2.44,0,COD,Shipped
+1192,2025-06-26,Sandor Drewry,sdrewryei@flickr.com,Marikina,Northern Mindanao,Liquitex Pouring Medium 473ml,Varnish & Sealers,Arteza,975.93,3,48.49,0,Maya,Shipped
+1239,2025-04-28,Aylmar Ellin,aellinej@dedecms.com,Pasig,Soccsksargen,Palette Knife Stainless Steel 5pc Set,Stretched Canvas,Pentel,2044.78,2,50.78,99,Credit Card,Cancelled
+1158,2025-08-24,Vivianne Marrable,vmarrableek@weebly.com,Marikina,Northern Mindanao,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glow Paint,Golden,185.13,3,47.67,99,COD,Cancelled
+1395,2025-06-07,Ofella Panketh,opankethel@exblog.jp,Marikina,Ilocos Region,Princeton Round Brush Set 6pcs,Varnish & Sealers,Arteza,569.45,3,51.65,49,Credit Card,Delivered
+1270,2025-04-12,Jasen Downham,jdownhamem@mit.edu,Makati,Eastern Visayas,Princeton Round Brush Set 6pcs,Metallic Paint,Liquitex,251.16,2,15.64,49,GCash,Delivered
+1352,2025-08-28,Garrot Thoma,gthomaen@apache.org,Parañaque,Northern Mindanao,Princeton Round Brush Set 6pcs,Palette Knives,Mont Marte,635.47,3,72.12,39,GCash,Cancelled
+1227,2025-01-09,Nicolette Nutting,nnuttingeo@yale.edu,Taguig,Northern Mindanao,Winsor & Newton Galeria Acrylic 120ml Titanium White,Fluid Acrylic,Liquitex,2353.92,1,73.99,0,Credit Card,Cancelled
+1280,2025-02-17,Eveline Inchboard,einchboardep@quantcast.com,Marikina,Mimaropa,Liquitex Pouring Medium 473ml,Pearl Paint,Arteza,755.61,1,20.74,39,GCash,Shipped
+1347,2025-10-17,Leroi Keirl,lkeirleq@google.es,Parañaque,Central Visayas,Liquitex Pouring Medium 473ml,Pearl Paint,Golden,2289.63,2,29.63,39,Maya,Cancelled
+1238,2025-01-30,Lora Tulloch,ltullocher@google.co.uk,Iloilo City,Eastern Visayas,Liquitex Gloss Varnish 237ml,Stretched Canvas,Pentel,255.96,3,67.11,79,Credit Card,Delivered
+1091,2025-08-12,Esmaria Shird,eshirdes@house.gov,Mandaluyong,Western Visayas,Reusable Silicone Mixing Cups 10pcs,Glow Paint,Winsor & Newton,1966.85,2,5.53,79,Maya,Shipped
+1102,2025-08-21,Thayne Matthensen,tmatthensenet@webeden.co.uk,Makati,Soccsksargen,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Varnish & Sealers,Faber-Castell,1213.3,3,39.83,49,GCash,Cancelled
+1015,2025-07-24,Ileane Eassom,ieassomeu@amazon.co.uk,Pasig,Western Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glitter Paint,Faber-Castell,2275.55,1,66.09,39,GCash,Delivered
+1269,2025-10-01,Adoree Klouz,aklouzev@msn.com,Iloilo City,Davao Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pearl Paint,Arteza,1513.7,1,1.19,0,Maya,Cancelled
+1219,2025-07-31,Marissa Oxbury,moxburyew@diigo.com,Manila,Cagayan Valley,Princeton Round Brush Set 6pcs,Iridescent Paint,DecoArt,2252.36,3,19.7,79,Maya,Shipped
+1211,2025-03-28,Toddie Escritt,tescrittex@nytimes.com,Manila,Central Luzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pouring Paint,Winsor & Newton,2311.93,1,40.08,99,Maya,Delivered
+1087,2025-01-02,Tracy Mustard,tmustardey@usatoday.com,Pasig,NCR,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glow Paint,Arteza,690.52,2,13.12,39,ShopeePay,Cancelled
+1114,2025-09-28,Jody Harrald,jharraldez@unblog.fr,Dasmariñas,Davao Region,Palette Knife Stainless Steel 5pc Set,Fluid Acrylic,Pentel,2351.87,3,43.23,79,COD,Cancelled
+1124,2025-06-27,Nikos Rustan,nrustanf0@cafepress.com,Makati,Calabarzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Iridescent Paint,DecoArt,298.63,3,48.28,39,GCash,Shipped
+1031,2025-01-16,Brook De Vaux,bdef1@bravesites.com,Marikina,CAR,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Medium,Arteza,1478.7,1,19.86,0,Credit Card,Delivered
+1393,2025-06-25,Jerrilyn Nehls,jnehlsf2@vistaprint.com,Manila,Eastern Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Iridescent Paint,Pebeo,662.93,1,64.58,99,COD,Delivered
+1021,2025-08-23,Raymund Creamer,rcreamerf3@uol.com.br,Quezon City,Ilocos Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Brushes,Faber-Castell,1391.39,2,25.56,0,ShopeePay,Delivered
+1082,2025-11-15,Burk Keough,bkeoughf4@hexun.com,Iloilo City,Ilocos Region,Palette Knife Stainless Steel 5pc Set,Stretched Canvas,Golden,375.91,3,68.62,99,COD,Delivered
+1052,2025-06-15,Carlo Iacovo,ciacovof5@people.com.cn,Mandaluyong,Cagayan Valley,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pouring Medium,Princeton,1161.89,2,1.04,79,Credit Card,Delivered
+1258,2025-10-15,Perle Read,preadf6@nytimes.com,Las Piñas,Western Visayas,Liquitex Pouring Medium 473ml,Pouring Medium,Mont Marte,1570.05,3,80.02,49,ShopeePay,Cancelled
+1253,2025-06-01,Raven Mullan,rmullanf7@mac.com,Cebu City,Calabarzon,DecoArt Glitter Acrylic Paint Set 6x59ml,Mixing Tools,Pebeo,1961.32,2,51.97,0,GCash,Shipped
+1094,2025-05-08,Gene Guerrieri,gguerrierif8@google.com.br,Parañaque,Calabarzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Stretched Canvas,Princeton,193.42,3,38.86,79,GCash,Cancelled
+1320,2025-02-14,Abagael Blewis,ablewisf9@people.com.cn,Pasig,Eastern Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Iridescent Paint,Faber-Castell,580.64,2,70.44,79,Maya,Cancelled
+1059,2025-10-14,Jodee Ivimy,jivimyfa@webmd.com,Iloilo City,Calabarzon,Palette Knife Stainless Steel 5pc Set,Iridescent Paint,Winsor & Newton,735.79,3,17.45,79,Maya,Cancelled
+1337,2025-07-15,Orin Gartland,ogartlandfb@typepad.com,Mandaluyong,CAR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Paint,Pebeo,2047.09,1,11.4,99,Credit Card,Delivered
+1393,2025-05-05,Billi Lobe,blobefc@hhs.gov,Pasig,Mimaropa,Princeton Round Brush Set 6pcs,Stretched Canvas,Golden,823.92,2,21.64,0,Maya,Shipped
+1238,2025-03-12,Ryann Simonnot,rsimonnotfd@msu.edu,Quezon City,Ilocos Region,Arteza Stretched Canvas 8x10 Pack of 5,Pouring Medium,Daler-Rowney,2169.99,2,15.0,99,Credit Card,Cancelled
+1284,2025-12-05,Tracey Mottershead,tmottersheadfe@dot.gov,Parañaque,Ilocos Region,Liquitex Pouring Medium 473ml,Brushes,Faber-Castell,125.93,2,34.87,39,GCash,Cancelled
+1059,2025-10-07,Terrie Rumsby,trumsbyff@disqus.com,Davao City,Bicol Region,Arteza Iridescent Acrylic Paint Set 24 Colors,Glow Paint,Princeton,863.48,1,47.92,79,Maya,Delivered
+1177,2025-03-21,Bethena Nappin,bnappinfg@java.com,Taguig,Eastern Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Brushes,Sakura,1004.63,3,46.31,49,Maya,Shipped
+1203,2025-05-01,Leese Zoane,lzoanefh@dedecms.com,Bacolod,Mimaropa,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pearl Paint,DecoArt,107.26,2,6.6,99,COD,Cancelled
+1315,2025-06-25,Sunny Shearstone,sshearstonefi@prnewswire.com,Marikina,NCR,Princeton Round Brush Set 6pcs,Fluid Acrylic,Daler-Rowney,2303.03,3,72.44,0,ShopeePay,Delivered
+1288,2025-01-27,Lenci Cooke,lcookefj@stanford.edu,Parañaque,Northern Mindanao,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Stretched Canvas,Mont Marte,1448.25,3,26.48,79,GCash,Cancelled
+1033,2025-09-16,Conchita Cheevers,ccheeversfk@paypal.com,Cebu City,Mimaropa,Liquitex Basics Fluid Acrylic Set of 6,Pouring Medium,Daler-Rowney,730.56,3,68.24,49,ShopeePay,Shipped
+1059,2025-07-30,Vonni Pringle,vpringlefl@princeton.edu,Davao City,Mimaropa,Reusable Silicone Mixing Cups 10pcs,Stretched Canvas,Pebeo,645.03,1,42.67,79,ShopeePay,Delivered
+1090,2025-03-11,Katina Anfusso,kanfussofm@instagram.com,Iloilo City,NCR,Princeton Round Brush Set 6pcs,Fluid Acrylic,Princeton,280.15,3,32.09,79,GCash,Shipped
+1040,2025-07-15,Pansy Skillett,pskillettfn@wikimedia.org,Davao City,Eastern Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glow Paint,Pentel,1201.43,2,78.27,39,ShopeePay,Delivered
+1399,2025-06-04,Delphinia Boat,dboatfo@jiathis.com,Manila,Central Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Iridescent Paint,Arteza,1667.29,1,76.52,99,Credit Card,Cancelled
+1007,2025-11-13,Ellswerth Berrey,eberreyfp@oakley.com,Bacolod,Northern Mindanao,Mont Marte Metallic Acrylic Paint 8-Piece Set,Varnish & Sealers,Princeton,1593.46,2,78.97,79,COD,Cancelled
+1128,2025-09-03,Ansley Somerton,asomertonfq@sciencedaily.com,Iloilo City,Mimaropa,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Mixing Tools,Winsor & Newton,489.66,2,73.0,0,Credit Card,Cancelled
+1094,2025-02-01,Deeyn Cornborough,dcornboroughfr@tripadvisor.com,Makati,Bicol Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Iridescent Paint,Winsor & Newton,2311.68,2,82.53,49,Credit Card,Cancelled
+1173,2025-01-13,Morgen Corris,mcorrisfs@auda.org.au,Marikina,Ilocos Region,Arteza Stretched Canvas 8x10 Pack of 5,Mixing Tools,DecoArt,374.35,2,36.06,0,Maya,Cancelled
+1192,2025-11-01,Shae Kynton,skyntonft@163.com,Makati,Davao Region,Reusable Silicone Mixing Cups 10pcs,Iridescent Paint,Faber-Castell,1580.61,1,32.7,39,Credit Card,Delivered
+1149,2025-02-03,Mallissa Napleton,mnapletonfu@unblog.fr,Marikina,NCR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Stretched Canvas,Pentel,271.66,2,84.64,99,ShopeePay,Shipped
+1392,2025-06-03,Jodie Dyton,jdytonfv@twitter.com,Las Piñas,Mimaropa,Mont Marte Metallic Acrylic Paint 8-Piece Set,Varnish & Sealers,Liquitex,931.96,2,37.27,0,Maya,Delivered
+1031,2025-02-21,Allard Whyte,awhytefw@angelfire.com,Iloilo City,Cagayan Valley,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pearl Paint,Princeton,2229.61,3,47.78,49,ShopeePay,Shipped
+1227,2025-07-29,Sandor Churn,schurnfx@phpbb.com,Manila,Central Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Metallic Paint,Princeton,1916.98,1,63.69,49,Credit Card,Cancelled
+1181,2025-07-01,Shannah Kadar,skadarfy@123-reg.co.uk,Dasmariñas,Northern Mindanao,Reusable Silicone Mixing Cups 10pcs,Glow Paint,Golden,1382.23,3,11.28,99,GCash,Cancelled
+1226,2025-09-15,Perl Berrill,pberrillfz@un.org,Parañaque,NCR,Arteza Stretched Canvas 8x10 Pack of 5,Fluid Acrylic,Mont Marte,2107.82,1,84.9,79,Credit Card,Delivered
+1166,2025-04-03,Tamarah Bradnock,tbradnockg0@nymag.com,Iloilo City,Eastern Visayas,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Iridescent Paint,Faber-Castell,1739.88,1,73.75,79,Maya,Cancelled
+1184,2025-04-02,Tedra Wysome,twysomeg1@joomla.org,Iloilo City,NCR,Liquitex Pouring Medium 473ml,Iridescent Paint,Arteza,559.43,2,21.35,79,Credit Card,Delivered
+1292,2025-09-10,Ogdan Biddles,obiddlesg2@tinyurl.com,Makati,Soccsksargen,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Metallic Paint,Golden,1589.72,1,4.92,99,Credit Card,Shipped
+1146,2025-03-25,Archer Olczyk,aolczykg3@issuu.com,Baguio,Soccsksargen,Liquitex Basics Fluid Acrylic Set of 6,Pouring Medium,DecoArt,751.67,2,49.26,39,Credit Card,Cancelled
+1357,2025-08-29,Leena Steanyng,lsteanyngg4@fastcompany.com,Pasig,CAR,Palette Knife Stainless Steel 5pc Set,Metallic Paint,Pentel,955.66,1,62.25,99,GCash,Cancelled
+1356,2025-11-29,Mirna Pears,mpearsg5@phoca.cz,Baguio,Northern Mindanao,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Iridescent Paint,Daler-Rowney,225.93,3,23.11,49,GCash,Delivered
+1311,2025-05-01,Teodor O'Dennehy,todennehyg6@paypal.com,Las Piñas,Bicol Region,Liquitex Basics Fluid Acrylic Set of 6,Pouring Paint,Mont Marte,239.76,3,36.89,79,ShopeePay,Shipped
+1222,2025-12-02,Samson Jaxon,sjaxong7@joomla.org,Marikina,Ilocos Region,Reusable Silicone Mixing Cups 10pcs,Brushes,Golden,1230.37,2,14.83,99,COD,Delivered
+1295,2025-02-23,Clara Shanks,cshanksg8@latimes.com,Dasmariñas,Soccsksargen,Arteza Iridescent Acrylic Paint Set 24 Colors,Stretched Canvas,Faber-Castell,2140.33,3,19.14,99,ShopeePay,Cancelled
+1105,2025-09-16,Amie Kinvan,akinvang9@ucla.edu,Makati,Western Visayas,Princeton Round Brush Set 6pcs,Brushes,Pebeo,1439.95,3,73.85,49,Maya,Cancelled
+1361,2025-08-13,Magnum Edinborough,medinboroughga@mtv.com,Davao City,Western Visayas,Princeton Round Brush Set 6pcs,Metallic Paint,Liquitex,2403.79,2,16.64,49,Maya,Cancelled
+1369,2025-12-25,Rosaleen Benduhn,rbenduhngb@state.tx.us,Makati,Northern Mindanao,Liquitex Gloss Varnish 237ml,Pouring Paint,Golden,547.6,2,24.53,39,ShopeePay,Delivered
+1222,2025-12-29,Vikky Channon,vchannongc@exblog.jp,Pasig,Soccsksargen,Reusable Silicone Mixing Cups 10pcs,Stretched Canvas,Arteza,1283.89,1,67.71,99,Credit Card,Delivered
+1087,2025-10-21,Vasilis Paulillo,vpaulillogd@nydailynews.com,Parañaque,Eastern Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pearl Paint,Liquitex,2214.57,3,43.08,99,Credit Card,Shipped
+1198,2025-06-30,Pippa Reside,presidege@flavors.me,Makati,Central Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Palette Knives,Princeton,1728.94,3,53.76,99,COD,Shipped
+1400,2025-02-05,Robinet Dacombe,rdacombegf@blogspot.com,Dasmariñas,Eastern Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Neon Paint,Golden,2211.64,3,52.79,49,COD,Shipped
+1254,2025-05-10,Odelinda Barney,obarneygg@constantcontact.com,Pasig,Calabarzon,Mont Marte Metallic Acrylic Paint 8-Piece Set,Iridescent Paint,Pebeo,2203.44,3,71.21,0,COD,Shipped
+1093,2025-03-05,Legra McJerrow,lmcjerrowgh@shareasale.com,Dasmariñas,Cagayan Valley,Reusable Silicone Mixing Cups 10pcs,Fluid Acrylic,Pentel,2078.17,3,28.77,99,Maya,Shipped
+1280,2025-11-17,Anni Penni,apennigi@cnet.com,Quezon City,Bicol Region,Arteza Stretched Canvas 8x10 Pack of 5,Varnish & Sealers,Faber-Castell,156.34,2,51.86,79,COD,Cancelled
+1237,2025-06-01,Aksel Mattiessen,amattiessengj@gnu.org,Davao City,Mimaropa,DecoArt Glitter Acrylic Paint Set 6x59ml,Palette Knives,Pentel,1010.21,2,30.21,49,COD,Cancelled
+1239,2025-09-11,Wilmar Purkis,wpurkisgk@ebay.co.uk,Bacolod,Western Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Stretched Canvas,Arteza,987.06,1,89.52,79,ShopeePay,Shipped
+1320,2025-11-03,Del Vlasin,dvlasingl@ucoz.com,Iloilo City,Central Luzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Iridescent Paint,Mont Marte,403.55,3,65.15,39,GCash,Delivered
+1065,2025-01-17,Calli Padkin,cpadkingm@devhub.com,Cebu City,Central Luzon,Mont Marte Metallic Acrylic Paint 8-Piece Set,Stretched Canvas,Faber-Castell,975.14,3,61.45,39,GCash,Cancelled
+1389,2025-05-11,Lee Leyfield,lleyfieldgn@icio.us,Bacolod,Central Visayas,Reusable Silicone Mixing Cups 10pcs,Varnish & Sealers,DecoArt,1672.25,1,8.37,49,ShopeePay,Shipped
+1156,2025-08-29,Gherardo Braunthal,gbraunthalgo@dell.com,Manila,Davao Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Paint,Pentel,651.35,2,63.18,39,Credit Card,Shipped
+1168,2025-12-11,Zondra Wagnerin,zwagneringp@tripod.com,Baguio,Cagayan Valley,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pouring Paint,DecoArt,1776.33,1,34.83,49,GCash,Delivered
+1087,2025-02-04,Chiquita Kitchener,ckitchenergq@comcast.net,Bacolod,Calabarzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Liquitex,1567.77,3,75.76,49,COD,Delivered
+1250,2025-12-02,Gene Pym,gpymgr@wisc.edu,Cebu City,Cagayan Valley,Liquitex Pouring Medium 473ml,Pearl Paint,Arteza,170.77,3,8.88,99,ShopeePay,Cancelled
+1167,2025-02-10,Alyce Leehane,aleehanegs@shareasale.com,Manila,Northern Mindanao,Arteza Iridescent Acrylic Paint Set 24 Colors,Mixing Tools,Golden,1501.9,1,15.6,99,GCash,Shipped
+1319,2025-12-04,Una Lording,ulordinggt@nasa.gov,Las Piñas,Davao Region,Princeton Round Brush Set 6pcs,Neon Paint,Faber-Castell,2163.16,1,4.07,99,Credit Card,Shipped
+1163,2025-10-02,Everett O'Looney,eolooneygu@upenn.edu,Makati,Western Visayas,Liquitex Basics Fluid Acrylic Set of 6,Palette Knives,Pentel,1160.92,3,20.62,39,Maya,Shipped
+1329,2025-01-10,Elnore Ivankovic,eivankovicgv@canalblog.com,Marikina,Central Visayas,Liquitex Gloss Varnish 237ml,Iridescent Paint,DecoArt,237.84,2,7.55,49,ShopeePay,Cancelled
+1303,2025-12-15,Tanya Cicchinelli,tcicchinelligw@mtv.com,Baguio,Cagayan Valley,Liquitex Pouring Medium 473ml,Neon Paint,DecoArt,548.71,3,22.36,99,COD,Delivered
+1347,2025-11-07,Devan Theurer,dtheurergx@jimdo.com,Bacolod,Central Visayas,Liquitex Gloss Varnish 237ml,Metallic Paint,Princeton,1374.56,1,70.25,49,GCash,Cancelled
+1331,2025-02-22,Vinson Peaurt,vpeaurtgy@prnewswire.com,Parañaque,Soccsksargen,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glitter Paint,Sakura,1009.33,2,41.75,39,GCash,Cancelled
+1086,2025-12-11,Riane Hamnett,rhamnettgz@g.co,Baguio,Ilocos Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Palette Knives,Winsor & Newton,306.72,2,7.58,0,Credit Card,Cancelled
+1191,2025-08-10,Jacquenette Forte,jforteh0@squidoo.com,Bacolod,Calabarzon,Liquitex Pouring Medium 473ml,Metallic Paint,Faber-Castell,1571.09,1,38.11,39,Credit Card,Cancelled
+1073,2025-06-17,Horatia Artois,hartoish1@addtoany.com,Taguig,Western Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pearl Paint,Faber-Castell,1811.77,3,66.76,0,COD,Cancelled
+1244,2025-07-28,Joannes Ewbanche,jewbancheh2@homestead.com,Davao City,Northern Mindanao,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pearl Paint,Liquitex,586.43,3,75.71,99,COD,Cancelled
+1114,2025-08-04,Sydel Grave,sgraveh3@addthis.com,Dasmariñas,Eastern Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Fluid Acrylic,Daler-Rowney,135.75,1,55.51,79,COD,Shipped
+1116,2025-09-11,Thorin Boote,tbooteh4@gravatar.com,Iloilo City,Northern Mindanao,Mont Marte Metallic Acrylic Paint 8-Piece Set,Iridescent Paint,Sakura,613.47,1,63.14,39,COD,Shipped
+1254,2025-04-05,Hilary Durie,hdurieh5@twitter.com,Marikina,Calabarzon,Liquitex Basics Fluid Acrylic Set of 6,Pouring Paint,Arteza,1451.62,2,61.7,79,Credit Card,Cancelled
+1121,2025-03-30,Darcy Slides,dslidesh6@google.com.hk,Pasig,Calabarzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pearl Paint,Mont Marte,2103.3,2,32.48,99,Maya,Shipped
+1027,2025-10-31,Andrei Flann,aflannh7@biblegateway.com,Pasig,Central Visayas,Liquitex Pouring Medium 473ml,Palette Knives,Pebeo,2052.49,2,42.5,39,GCash,Delivered
+1334,2025-06-08,Jermain MacNess,jmacnessh8@opera.com,Quezon City,NCR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Stretched Canvas,Arteza,692.02,2,23.8,49,GCash,Delivered
+1204,2025-04-18,Chip Loghan,cloghanh9@thetimes.co.uk,Makati,Central Visayas,Liquitex Pouring Medium 473ml,Pouring Paint,DecoArt,2262.52,1,57.43,39,GCash,Cancelled
+1358,2025-02-27,Koralle Ebanks,kebanksha@sphinn.com,Parañaque,Central Visayas,Palette Knife Stainless Steel 5pc Set,Iridescent Paint,Princeton,2053.43,1,67.63,39,Credit Card,Shipped
+1234,2025-12-26,Thorpe Lyon,tlyonhb@nba.com,Las Piñas,Western Visayas,Liquitex Pouring Medium 473ml,Glitter Paint,Winsor & Newton,1574.52,2,22.76,39,ShopeePay,Delivered
+1322,2025-05-17,Thedric Wynrehame,twynrehamehc@bloomberg.com,Baguio,Eastern Visayas,Liquitex Pouring Medium 473ml,Brushes,Liquitex,831.33,3,87.62,0,COD,Cancelled
+1345,2025-12-09,Colleen Sylett,csyletthd@sina.com.cn,Iloilo City,Central Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glow Paint,Liquitex,1239.76,2,30.78,49,Credit Card,Cancelled
+1322,2025-03-19,Jayme Learoyd,jlearoydhe@google.cn,Mandaluyong,Bicol Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Glow Paint,Daler-Rowney,1343.93,1,45.09,79,COD,Cancelled
+1203,2025-03-16,Wolfgang Quaintance,wquaintancehf@shutterfly.com,Makati,Calabarzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Glitter Paint,Liquitex,2449.83,2,76.23,99,Credit Card,Shipped
+1126,2025-05-24,Herby Lattka,hlattkahg@state.tx.us,Iloilo City,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Iridescent Paint,DecoArt,386.89,2,75.03,39,Credit Card,Shipped
+1126,2025-09-18,Gillan Yanyshev,gyanyshevhh@aol.com,Mandaluyong,Ilocos Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pouring Paint,Pentel,1663.99,2,4.09,49,Credit Card,Cancelled
+1281,2025-03-08,Janeen Knibbs,jknibbshi@usda.gov,Marikina,Western Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Fluid Acrylic,Arteza,1138.7,1,78.53,0,ShopeePay,Cancelled
+1370,2025-04-30,Yanaton Peal,ypealhj@thetimes.co.uk,Marikina,Central Luzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glow Paint,Golden,1347.58,1,35.71,39,Maya,Delivered
+1195,2025-08-14,Myca Parren,mparrenhk@ucsd.edu,Dasmariñas,Central Luzon,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pearl Paint,Winsor & Newton,132.51,1,19.71,39,Credit Card,Cancelled
+1280,2025-08-16,Teriann Morrowe,tmorrowehl@sitemeter.com,Cebu City,Ilocos Region,Princeton Round Brush Set 6pcs,Palette Knives,Sakura,1128.61,3,70.05,79,Maya,Cancelled
+1203,2025-03-13,Berte MacConnal,bmacconnalhm@booking.com,Bacolod,Eastern Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Brushes,Golden,166.26,3,66.96,0,ShopeePay,Shipped
+1183,2025-11-10,Idalia Gayden,igaydenhn@washingtonpost.com,Iloilo City,NCR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Metallic Paint,Arteza,2062.12,2,31.58,99,Maya,Delivered
+1220,2025-11-23,Jaimie Ousby,jousbyho@blinklist.com,Baguio,Calabarzon,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Palette Knives,Mont Marte,1871.96,1,49.33,39,GCash,Shipped
+1345,2025-10-25,Chancey Wharby,cwharbyhp@mysql.com,Las Piñas,Mimaropa,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Iridescent Paint,Golden,1648.03,3,42.3,0,ShopeePay,Shipped
+1073,2025-09-18,Claresta Boylan,cboylanhq@last.fm,Makati,Northern Mindanao,Mont Marte Metallic Acrylic Paint 8-Piece Set,Mixing Tools,Princeton,1013.03,1,26.19,39,COD,Cancelled
+1093,2025-08-10,Darda Brittoner,dbrittonerhr@dedecms.com,Manila,Central Luzon,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Medium,DecoArt,191.3,3,62.02,0,GCash,Delivered
+1326,2025-12-22,Blakelee Ilyin,bilyinhs@canalblog.com,Bacolod,CAR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pearl Paint,Arteza,1841.57,1,39.81,39,GCash,Delivered
+1199,2025-04-24,Katuscha Bonellie,kbonellieht@baidu.com,Makati,Central Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glow Paint,Princeton,632.95,1,74.27,49,Maya,Shipped
+1152,2025-07-02,Care Goulbourn,cgoulbournhu@hhs.gov,Parañaque,Bicol Region,Arteza Stretched Canvas 8x10 Pack of 5,Stretched Canvas,Arteza,1712.88,1,58.91,79,Credit Card,Delivered
+1026,2025-05-09,Darrel Lowle,dlowlehv@t-online.de,Marikina,NCR,DecoArt Glitter Acrylic Paint Set 6x59ml,Mixing Tools,Princeton,868.36,3,78.69,79,Maya,Delivered
+1318,2025-02-26,Mitch Lorenzetti,mlorenzettihw@aboutads.info,Mandaluyong,Bicol Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Palette Knives,Faber-Castell,1321.66,3,14.25,49,ShopeePay,Shipped
+1071,2025-04-30,Barton Hamfleet,bhamfleethx@gmpg.org,Bacolod,Calabarzon,Princeton Round Brush Set 6pcs,Iridescent Paint,Winsor & Newton,2429.68,1,62.03,99,Credit Card,Shipped
+1325,2025-08-15,Aurie McConigal,amcconigalhy@ustream.tv,Las Piñas,CAR,Liquitex Basics Fluid Acrylic Set of 6,Pearl Paint,Princeton,253.44,3,38.01,39,COD,Delivered
+1381,2025-09-20,Nalani Caudle,ncaudlehz@google.nl,Marikina,Western Visayas,Liquitex Gloss Varnish 237ml,Glow Paint,Mont Marte,1279.9,3,65.24,79,Credit Card,Shipped
+1300,2025-03-25,Claude Zecchetti,czecchettii0@nps.gov,Makati,NCR,Reusable Silicone Mixing Cups 10pcs,Pouring Paint,Pentel,2247.22,1,62.21,0,ShopeePay,Delivered
+1242,2025-08-13,Dyan Beeres,dbeeresi1@mashable.com,Cebu City,Ilocos Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Neon Paint,Golden,1513.15,2,18.4,99,Credit Card,Delivered
+1235,2025-08-11,Lynett Lemmertz,llemmertzi2@businessweek.com,Quezon City,Eastern Visayas,Palette Knife Stainless Steel 5pc Set,Palette Knives,Pebeo,1589.07,3,33.86,39,Credit Card,Shipped
+1100,2025-07-15,Skylar Threadgold,sthreadgoldi3@harvard.edu,Dasmariñas,NCR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pouring Paint,Faber-Castell,498.4,1,84.4,49,Maya,Cancelled
+1307,2025-12-13,Baldwin Ferrari,bferrarii4@patch.com,Manila,Davao Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pouring Medium,Princeton,1692.72,3,29.21,99,ShopeePay,Delivered
+1052,2025-06-12,Marian Sopper,msopperi5@reference.com,Mandaluyong,Davao Region,Liquitex Gloss Varnish 237ml,Palette Knives,DecoArt,2331.03,2,83.15,99,GCash,Shipped
+1349,2025-12-25,Jordan Cruickshanks,jcruickshanksi6@posterous.com,Dasmariñas,Mimaropa,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Brushes,Pentel,662.91,1,48.71,39,Maya,Shipped
+1233,2025-04-07,Minnnie Winney,mwinneyi7@moonfruit.com,Las Piñas,Northern Mindanao,Winsor & Newton Galeria Acrylic 120ml Titanium White,Neon Paint,Pentel,828.39,2,55.76,49,Maya,Shipped
+1019,2025-03-28,Barnett Landor,blandori8@fastcompany.com,Las Piñas,Bicol Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glow Paint,Arteza,2237.67,1,46.61,49,COD,Delivered
+1251,2025-08-31,Angele Gogerty,agogertyi9@ibm.com,Iloilo City,Bicol Region,Liquitex Gloss Varnish 237ml,Pouring Paint,Daler-Rowney,2014.67,2,6.49,79,COD,Shipped
+1394,2025-07-07,Evangelia Ebbutt,eebbuttia@about.com,Mandaluyong,Mimaropa,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Fluid Acrylic,Princeton,775.57,2,83.87,0,GCash,Delivered
+1005,2025-05-26,Thornton Bertolin,tbertolinib@auda.org.au,Baguio,NCR,Liquitex Gloss Varnish 237ml,Varnish & Sealers,Golden,2176.39,1,1.32,39,Maya,Delivered
+1277,2025-06-21,Wildon Tellett,wtellettic@whitehouse.gov,Marikina,Bicol Region,Liquitex Gloss Varnish 237ml,Stretched Canvas,Faber-Castell,1947.26,1,58.7,49,GCash,Cancelled
+1155,2025-05-30,Barri Maydway,bmaydwayid@usgs.gov,Davao City,Central Luzon,Palette Knife Stainless Steel 5pc Set,Pearl Paint,Liquitex,1623.71,1,40.27,99,Credit Card,Cancelled
+1213,2025-05-09,Bjorn Dinsale,bdinsaleie@ucoz.ru,Mandaluyong,Western Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Palette Knives,Winsor & Newton,455.04,2,42.61,0,ShopeePay,Delivered
+1166,2025-10-19,Rodolph Bagger,rbaggerif@nsw.gov.au,Taguig,NCR,Arteza Iridescent Acrylic Paint Set 24 Colors,Fluid Acrylic,Faber-Castell,1740.07,2,75.55,79,Maya,Cancelled
+1101,2025-08-28,Gradeigh Folli,gfolliig@nationalgeographic.com,Parañaque,Calabarzon,Arteza Stretched Canvas 8x10 Pack of 5,Neon Paint,Faber-Castell,2086.93,1,55.41,99,ShopeePay,Shipped
+1134,2025-02-07,Rosita Lutwyche,rlutwycheih@myspace.com,Mandaluyong,Central Luzon,DecoArt Glitter Acrylic Paint Set 6x59ml,Pouring Paint,Mont Marte,1136.26,2,89.13,39,GCash,Delivered
+1152,2025-06-17,Herve Nutley,hnutleyii@guardian.co.uk,Mandaluyong,Mimaropa,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Mixing Tools,Faber-Castell,170.96,1,38.27,99,COD,Delivered
+1023,2025-04-20,Leroi Brislane,lbrislaneij@ning.com,Las Piñas,Central Luzon,Princeton Round Brush Set 6pcs,Fluid Acrylic,Sakura,525.53,3,32.65,49,Credit Card,Cancelled
+1071,2025-05-22,Seline Punt,spuntik@usatoday.com,Baguio,Northern Mindanao,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glitter Paint,Arteza,580.06,1,45.23,0,COD,Cancelled
+1302,2025-12-14,Malissia Norcross,mnorcrossil@ocn.ne.jp,Las Piñas,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Glitter Paint,Mont Marte,1177.67,1,45.24,99,ShopeePay,Shipped
+1138,2025-10-26,Matthus Karczinski,mkarczinskiim@edublogs.org,Iloilo City,Central Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Stretched Canvas,Pebeo,607.31,3,76.72,79,Credit Card,Delivered
+1172,2025-11-09,Ammamaria Hatherell,ahatherellin@nyu.edu,Quezon City,NCR,Liquitex Pouring Medium 473ml,Palette Knives,Liquitex,412.02,2,31.64,79,ShopeePay,Delivered
+1292,2025-04-12,Myrtie Wortley,mwortleyio@jalbum.net,Pasig,Northern Mindanao,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Metallic Paint,Princeton,1756.98,3,83.12,49,GCash,Delivered
+1083,2025-02-09,Delaney Kubicki,dkubickiip@rakuten.co.jp,Mandaluyong,Central Luzon,Liquitex Basics Fluid Acrylic Set of 6,Glitter Paint,Arteza,2432.1,2,10.26,39,COD,Delivered
+1255,2025-02-19,Valentina Edmans,vedmansiq@npr.org,Mandaluyong,Davao Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Brushes,Faber-Castell,1991.67,2,8.47,39,GCash,Cancelled
+1091,2025-12-29,Edd Saffell,esaffellir@miitbeian.gov.cn,Quezon City,Calabarzon,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Iridescent Paint,Princeton,2184.04,3,31.02,79,Credit Card,Delivered
+1299,2025-01-15,Norean Kennifeck,nkennifeckis@intel.com,Quezon City,Northern Mindanao,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Mixing Tools,Faber-Castell,598.32,3,89.99,49,Credit Card,Cancelled
+1122,2025-07-29,Batsheva Belson,bbelsonit@yellowpages.com,Dasmariñas,Northern Mindanao,Liquitex Gloss Varnish 237ml,Mixing Tools,Pebeo,2372.18,2,56.35,39,ShopeePay,Cancelled
+1223,2025-09-05,Davon Kyncl,dkyncliu@oakley.com,Parañaque,Western Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Iridescent Paint,Winsor & Newton,722.26,2,4.52,79,ShopeePay,Delivered
+1070,2025-08-28,Darlleen Benyan,dbenyaniv@buzzfeed.com,Taguig,Central Luzon,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Glitter Paint,Pebeo,1905.71,2,86.47,79,Credit Card,Shipped
+1310,2025-10-14,Valeria Deam,vdeamiw@indiegogo.com,Marikina,Eastern Visayas,Liquitex Pouring Medium 473ml,Iridescent Paint,Liquitex,1466.31,3,25.8,0,Maya,Cancelled
+1214,2025-06-30,Hortensia Hessentaler,hhessentalerix@wunderground.com,Cebu City,NCR,Arteza Iridescent Acrylic Paint Set 24 Colors,Stretched Canvas,Sakura,2105.24,3,68.87,99,GCash,Cancelled
+1318,2025-07-24,Ermanno Padginton,epadgintoniy@flickr.com,Parañaque,Soccsksargen,Reusable Silicone Mixing Cups 10pcs,Palette Knives,Pebeo,738.91,3,27.32,49,ShopeePay,Shipped
+1070,2025-05-28,Doralynne Corradino,dcorradinoiz@washington.edu,Parañaque,Central Luzon,DecoArt Glitter Acrylic Paint Set 6x59ml,Neon Paint,Pebeo,1248.04,1,86.83,49,COD,Shipped
+1281,2025-10-24,Rochell Adamovitch,radamovitchj0@altervista.org,Davao City,Davao Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pouring Medium,Pentel,1838.17,3,35.97,49,ShopeePay,Cancelled
+1247,2025-01-13,Weston Yoslowitz,wyoslowitzj1@1und1.de,Las Piñas,Eastern Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Palette Knives,Golden,1776.27,1,26.52,49,COD,Shipped
+1352,2025-06-03,Carlota Bernolet,cbernoletj2@unesco.org,Baguio,Central Luzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Brushes,Golden,1983.97,3,58.05,79,Credit Card,Shipped
+1179,2025-10-28,Gery Coopey,gcoopeyj3@google.ru,Parañaque,Ilocos Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Palette Knives,DecoArt,1628.21,1,15.03,49,Credit Card,Cancelled
+1371,2025-01-04,Fianna Manus,fmanusj4@dyndns.org,Quezon City,Northern Mindanao,Reusable Silicone Mixing Cups 10pcs,Fluid Acrylic,Sakura,448.49,3,40.76,99,Maya,Cancelled
+1089,2025-08-19,Preston Gilchrest,pgilchrestj5@vistaprint.com,Bacolod,Calabarzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Stretched Canvas,Daler-Rowney,1728.91,2,82.95,79,Credit Card,Shipped
+1239,2025-10-25,Nana Jellman,njellmanj6@disqus.com,Las Piñas,Cagayan Valley,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Iridescent Paint,DecoArt,1424.56,2,75.42,0,GCash,Shipped
+1194,2025-12-26,Olive Drage,odragej7@statcounter.com,Pasig,Mimaropa,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Varnish & Sealers,Sakura,538.44,2,48.09,49,Credit Card,Delivered
+1316,2025-03-24,Tirrell Mounce,tmouncej8@ezinearticles.com,Mandaluyong,Soccsksargen,Liquitex Gloss Varnish 237ml,Neon Paint,Daler-Rowney,2303.77,1,2.65,99,Maya,Shipped
+1114,2025-07-11,Jecho Kneel,jkneelj9@mysql.com,Manila,Northern Mindanao,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Iridescent Paint,Pentel,1930.74,1,77.24,99,ShopeePay,Delivered
+1241,2025-04-26,Jada Wattisham,jwattishamja@artisteer.com,Baguio,Bicol Region,Princeton Round Brush Set 6pcs,Mixing Tools,Faber-Castell,1846.11,2,85.72,0,COD,Delivered
+1290,2025-06-26,Priscilla Tolley,ptolleyjb@washingtonpost.com,Pasig,Central Luzon,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pearl Paint,Mont Marte,2068.7,2,60.86,49,GCash,Shipped
+1356,2025-08-23,Helge Aitken,haitkenjc@hubpages.com,Dasmariñas,Eastern Visayas,Liquitex Pouring Medium 473ml,Mixing Tools,Arteza,241.77,2,46.33,0,Maya,Shipped
+1116,2025-05-19,Sergent Skyrme,sskyrmejd@meetup.com,Manila,Calabarzon,Reusable Silicone Mixing Cups 10pcs,Iridescent Paint,Pebeo,1108.01,1,57.96,39,COD,Shipped
+1164,2025-02-02,Rori Phidgin,rphidginje@sfgate.com,Davao City,Central Luzon,Palette Knife Stainless Steel 5pc Set,Varnish & Sealers,Golden,1781.83,1,8.62,79,Credit Card,Delivered
+1213,2025-08-29,Kylila Escoffrey,kescoffreyjf@ovh.net,Quezon City,Mimaropa,DecoArt Glitter Acrylic Paint Set 6x59ml,Glow Paint,Faber-Castell,147.13,3,80.1,39,COD,Cancelled
+1019,2025-08-14,Kendell Loughlan,kloughlanjg@topsy.com,Mandaluyong,NCR,Arteza Iridescent Acrylic Paint Set 24 Colors,Pouring Paint,Winsor & Newton,1255.03,3,25.69,49,ShopeePay,Cancelled
+1091,2025-03-14,Maxy Oloman,molomanjh@ihg.com,Manila,Eastern Visayas,Liquitex Gloss Varnish 237ml,Pouring Medium,DecoArt,565.1,3,48.05,79,Maya,Shipped
+1160,2025-12-29,Jamison MacGlory,jmacgloryji@tinyurl.com,Las Piñas,Cagayan Valley,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Metallic Paint,Winsor & Newton,1425.83,1,75.12,99,Credit Card,Delivered
+1214,2025-07-24,Natty Nodes,nnodesjj@harvard.edu,Las Piñas,Eastern Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Fluid Acrylic,Princeton,1328.39,3,26.64,99,Credit Card,Delivered
+1037,2025-03-17,Christel Ballard,cballardjk@quantcast.com,Dasmariñas,Soccsksargen,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Stretched Canvas,DecoArt,2135.22,3,67.82,99,Credit Card,Shipped
+1202,2025-07-28,Janette Vicarey,jvicareyjl@prnewswire.com,Iloilo City,Eastern Visayas,Princeton Round Brush Set 6pcs,Fluid Acrylic,DecoArt,173.18,2,65.62,0,COD,Delivered
+1392,2025-05-23,Thornie Redsall,tredsalljm@multiply.com,Taguig,Davao Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Brushes,Mont Marte,1614.27,3,50.62,39,Maya,Delivered
+1043,2025-09-13,Luigi Rosellini,lrosellinijn@alexa.com,Quezon City,NCR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Metallic Paint,Pentel,2288.81,1,61.72,0,GCash,Delivered
+1185,2025-09-15,Maggi Boullen,mboullenjo@deliciousdays.com,Quezon City,Calabarzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Stretched Canvas,Faber-Castell,566.31,2,18.25,39,Credit Card,Cancelled
+1152,2025-10-21,Leeanne Bavin,lbavinjp@house.gov,Iloilo City,Bicol Region,Liquitex Gloss Varnish 237ml,Iridescent Paint,Golden,2245.34,1,75.43,79,GCash,Shipped
+1215,2025-11-01,Spence Borlease,sborleasejq@webs.com,Las Piñas,Western Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Iridescent Paint,Mont Marte,1241.22,2,13.76,99,GCash,Cancelled
+1218,2025-07-24,Stacia Chawkley,schawkleyjr@twitter.com,Makati,CAR,Arteza Iridescent Acrylic Paint Set 24 Colors,Pouring Paint,Mont Marte,1963.73,3,79.8,49,COD,Cancelled
+1009,2025-12-13,Fielding Linny,flinnyjs@skype.com,Iloilo City,Mimaropa,Palette Knife Stainless Steel 5pc Set,Pearl Paint,DecoArt,852.1,1,9.41,49,ShopeePay,Shipped
+1201,2025-07-05,Cecile Shillitto,cshillittojt@vimeo.com,Taguig,Northern Mindanao,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Glow Paint,Arteza,301.82,1,6.0,0,COD,Delivered
+1030,2025-10-24,Gabriele Sterke,gsterkeju@bing.com,Quezon City,Davao Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Fluid Acrylic,Faber-Castell,1238.07,1,47.8,39,COD,Cancelled
+1349,2025-06-11,Artair Hebdon,ahebdonjv@is.gd,Bacolod,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Varnish & Sealers,Pebeo,1436.52,3,79.37,79,Credit Card,Delivered
+1025,2025-05-20,Dayna Benton,dbentonjw@ft.com,Marikina,Central Luzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Iridescent Paint,Arteza,1656.53,2,20.49,79,ShopeePay,Shipped
+1086,2025-03-03,Bruce Skade,bskadejx@dropbox.com,Baguio,Eastern Visayas,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Brushes,Sakura,2067.3,1,16.04,79,Credit Card,Delivered
+1076,2025-02-21,Bartholomeus Hamper,bhamperjy@google.cn,Pasig,Mimaropa,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Glitter Paint,Faber-Castell,419.5,2,6.79,99,COD,Cancelled
+1086,2025-07-20,Tammie Irvine,tirvinejz@skype.com,Pasig,Central Visayas,Liquitex Gloss Varnish 237ml,Pearl Paint,Mont Marte,287.1,2,69.32,49,Credit Card,Delivered
+1112,2025-08-14,Bernetta Goly,bgolyk0@homestead.com,Dasmariñas,Eastern Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Pouring Paint,Arteza,873.29,2,84.6,0,ShopeePay,Shipped
+1116,2025-02-18,Samuel MacWilliam,smacwilliamk1@ask.com,Mandaluyong,Mimaropa,Palette Knife Stainless Steel 5pc Set,Mixing Tools,Liquitex,2023.54,3,31.77,49,ShopeePay,Shipped
+1233,2025-09-22,Marv Sindall,msindallk2@unblog.fr,Bacolod,Bicol Region,Princeton Round Brush Set 6pcs,Pearl Paint,Faber-Castell,1270.27,3,84.33,99,Credit Card,Delivered
+1278,2025-06-26,Sanderson Hegg,sheggk3@amazonaws.com,Taguig,Soccsksargen,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glow Paint,DecoArt,219.86,2,69.64,0,Credit Card,Delivered
+1328,2025-05-16,Jamal Tyas,jtyask4@nsw.gov.au,Las Piñas,Central Luzon,Liquitex Basics Fluid Acrylic Set of 6,Glow Paint,Golden,654.32,2,48.59,39,Maya,Shipped
+1121,2025-07-31,Davey Brewis,dbrewisk5@sciencedirect.com,Mandaluyong,Bicol Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Mixing Tools,Pentel,1761.2,2,67.97,39,COD,Delivered
+1243,2025-06-09,Brandie Sherry,bsherryk6@pen.io,Baguio,Soccsksargen,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Stretched Canvas,Faber-Castell,1879.14,3,62.1,79,Maya,Cancelled
+1343,2025-07-29,Dun Threadgill,dthreadgillk7@godaddy.com,Iloilo City,Soccsksargen,Mont Marte Metallic Acrylic Paint 8-Piece Set,Iridescent Paint,Arteza,2433.73,2,45.79,49,ShopeePay,Delivered
+1273,2025-07-11,Suki Coffey,scoffeyk8@meetup.com,Quezon City,Ilocos Region,Liquitex Gloss Varnish 237ml,Fluid Acrylic,Golden,1472.43,3,80.09,79,Maya,Cancelled
+1208,2025-08-04,Davidde Bonifas,dbonifask9@yahoo.com,Pasig,Calabarzon,Liquitex Gloss Varnish 237ml,Neon Paint,Faber-Castell,1387.99,1,85.27,39,ShopeePay,Cancelled
+1067,2025-01-14,Dion Mattiessen,dmattiessenka@europa.eu,Baguio,Northern Mindanao,Princeton Round Brush Set 6pcs,Metallic Paint,Liquitex,905.49,2,20.16,0,COD,Cancelled
+1184,2025-10-20,Lenci Donn,ldonnkb@unicef.org,Pasig,Central Visayas,Reusable Silicone Mixing Cups 10pcs,Glitter Paint,Pebeo,127.92,3,1.08,0,Maya,Cancelled
+1329,2025-12-21,Lothaire Orneblow,lorneblowkc@independent.co.uk,Cebu City,Calabarzon,Princeton Round Brush Set 6pcs,Mixing Tools,Winsor & Newton,1942.41,3,24.68,49,GCash,Cancelled
+1323,2025-10-02,Innis Erley,ierleykd@goodreads.com,Cebu City,Northern Mindanao,Winsor & Newton Galeria Acrylic 120ml Titanium White,Metallic Paint,Mont Marte,486.81,2,85.7,0,Credit Card,Delivered
+1324,2025-10-30,Sigrid Paice,spaiceke@auda.org.au,Marikina,Calabarzon,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Metallic Paint,Winsor & Newton,1709.5,1,76.55,39,GCash,Shipped
+1346,2025-08-18,Morly Arends,marendskf@netvibes.com,Davao City,Mimaropa,Winsor & Newton Galeria Acrylic 120ml Titanium White,Iridescent Paint,Arteza,1954.62,1,78.39,79,ShopeePay,Delivered
+1141,2025-12-26,Townie Proven,tprovenkg@washington.edu,Cebu City,CAR,Princeton Round Brush Set 6pcs,Pearl Paint,Sakura,346.0,2,25.28,49,ShopeePay,Cancelled
+1297,2025-03-05,Daryl Hyndman,dhyndmankh@noaa.gov,Pasig,Central Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Mixing Tools,Pebeo,469.78,2,84.4,49,Credit Card,Shipped
+1118,2025-06-07,Gustaf Loades,gloadeski@techcrunch.com,Dasmariñas,Central Luzon,Palette Knife Stainless Steel 5pc Set,Mixing Tools,DecoArt,2195.37,2,48.81,39,ShopeePay,Cancelled
+1345,2025-06-15,Tedra Chappell,tchappellkj@disqus.com,Pasig,Cagayan Valley,Palette Knife Stainless Steel 5pc Set,Pouring Medium,Faber-Castell,169.66,3,60.29,99,Credit Card,Cancelled
+1248,2025-08-31,Myrna Pude,mpudekk@java.com,Makati,Soccsksargen,Liquitex Gloss Varnish 237ml,Neon Paint,Arteza,859.44,3,76.85,49,Credit Card,Cancelled
+1040,2025-04-06,Winn Batterbee,wbatterbeekl@flickr.com,Iloilo City,Mimaropa,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Varnish & Sealers,Daler-Rowney,757.75,3,38.79,99,ShopeePay,Delivered
+1157,2025-07-16,Vita Aspinal,vaspinalkm@posterous.com,Manila,Ilocos Region,Liquitex Basics Fluid Acrylic Set of 6,Neon Paint,Princeton,2318.61,1,65.71,79,GCash,Delivered
+1357,2025-04-28,Nollie Paroni,nparonikn@360.cn,Makati,Northern Mindanao,DecoArt Glitter Acrylic Paint Set 6x59ml,Pouring Medium,Liquitex,1027.72,3,74.66,49,COD,Shipped
+1136,2025-11-27,Yolanthe Bamsey,ybamseyko@smh.com.au,Dasmariñas,NCR,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Paint,Winsor & Newton,2403.39,1,4.05,0,COD,Delivered
+1396,2025-03-30,Vinni Grover,vgroverkp@washingtonpost.com,Davao City,Western Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Mixing Tools,Daler-Rowney,502.39,2,84.76,49,ShopeePay,Shipped
+1390,2025-12-04,Truda Samsin,tsamsinkq@booking.com,Dasmariñas,NCR,Liquitex Basics Fluid Acrylic Set of 6,Glitter Paint,DecoArt,1101.39,3,88.85,0,ShopeePay,Shipped
+1374,2025-08-18,Tommie Roddan,troddankr@seattletimes.com,Parañaque,Cagayan Valley,Princeton Round Brush Set 6pcs,Pouring Paint,Liquitex,467.0,1,8.09,79,COD,Shipped
+1055,2025-03-19,Bebe Laviss,blavissks@altervista.org,Manila,Eastern Visayas,Liquitex Gloss Varnish 237ml,Metallic Paint,Golden,1433.05,3,33.14,0,GCash,Shipped
+1090,2025-11-23,Spike Ivain,sivainkt@bing.com,Bacolod,Bicol Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Palette Knives,Faber-Castell,158.61,1,17.43,39,COD,Delivered
+1366,2025-07-18,Dud Giraldo,dgiraldoku@rediff.com,Baguio,Cagayan Valley,Winsor & Newton Galeria Acrylic 120ml Titanium White,Neon Paint,Sakura,345.45,3,20.16,79,Maya,Shipped
+1293,2025-11-18,Sharlene Dade,sdadekv@wordpress.com,Pasig,NCR,Liquitex Basics Fluid Acrylic Set of 6,Pouring Medium,Faber-Castell,1589.15,3,36.49,99,COD,Cancelled
+1336,2025-06-17,Nona Merriton,nmerritonkw@nyu.edu,Manila,Soccsksargen,Arteza Iridescent Acrylic Paint Set 24 Colors,Pouring Paint,Pentel,2358.19,1,20.66,99,ShopeePay,Cancelled
+1007,2025-03-02,Ara Macourek,amacourekkx@mysql.com,Baguio,Western Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Metallic Paint,Mont Marte,1053.88,3,13.92,79,Maya,Cancelled
+1046,2025-04-01,Katharina Ellam,kellamky@amazonaws.com,Mandaluyong,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Pouring Medium,Liquitex,597.21,3,28.71,99,Credit Card,Delivered
+1214,2025-11-13,Kelley Deer,kdeerkz@cloudflare.com,Quezon City,Davao Region,Reusable Silicone Mixing Cups 10pcs,Brushes,Princeton,1402.73,3,88.87,39,Credit Card,Shipped
+1366,2025-02-11,Eulalie Sherrocks,esherrocksl0@eventbrite.com,Bacolod,Bicol Region,Liquitex Gloss Varnish 237ml,Iridescent Paint,Daler-Rowney,1529.57,3,21.51,49,Credit Card,Cancelled
+1242,2025-12-15,Marsh D'Aulby,mdaulbyl1@livejournal.com,Marikina,Northern Mindanao,Liquitex Pouring Medium 473ml,Pouring Medium,Liquitex,1175.86,1,72.48,39,COD,Shipped
+1253,2025-07-12,Raphaela Enriques,renriquesl2@mediafire.com,Iloilo City,Calabarzon,Princeton Round Brush Set 6pcs,Neon Paint,Winsor & Newton,185.9,1,48.47,0,COD,Shipped
+1203,2025-05-02,Chandler Shoorbrooke,cshoorbrookel3@google.de,Mandaluyong,Bicol Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Glow Paint,Princeton,674.65,3,42.9,0,ShopeePay,Delivered
+1357,2025-11-08,Clayson Eloy,celoyl4@google.com.au,Makati,Davao Region,Liquitex Gloss Varnish 237ml,Pouring Medium,Faber-Castell,2474.49,3,24.62,0,Credit Card,Shipped
+1292,2025-07-10,Hammad Ross,hrossl5@flavors.me,Quezon City,Central Luzon,Reusable Silicone Mixing Cups 10pcs,Glitter Paint,DecoArt,996.98,1,29.44,79,Maya,Cancelled
+1236,2025-12-22,Bartram Vickerman,bvickermanl6@theguardian.com,Baguio,Eastern Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Palette Knives,Pentel,1811.52,1,83.97,79,COD,Cancelled
+1204,2025-07-17,Jo Seabert,jseabertl7@geocities.jp,Makati,Ilocos Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Varnish & Sealers,DecoArt,1852.13,2,2.1,39,GCash,Cancelled
+1091,2025-05-14,Audre Kivits,akivitsl8@linkedin.com,Taguig,Northern Mindanao,DecoArt Glitter Acrylic Paint Set 6x59ml,Pearl Paint,Faber-Castell,1118.81,3,65.64,49,ShopeePay,Delivered
+1103,2025-01-03,Finley Missington,fmissingtonl9@umich.edu,Parañaque,Central Visayas,Liquitex Pouring Medium 473ml,Palette Knives,Princeton,1300.46,3,44.64,99,ShopeePay,Cancelled
+1342,2025-02-14,Bary Leathlay,bleathlayla@unblog.fr,Pasig,CAR,Liquitex Gloss Varnish 237ml,Neon Paint,Pentel,1778.03,2,62.85,49,Credit Card,Cancelled
+1044,2025-05-21,Demetris Borsi,dborsilb@addthis.com,Parañaque,Western Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Palette Knives,Mont Marte,1877.46,1,18.62,39,ShopeePay,Delivered
+1068,2025-11-15,Osgood Potkins,opotkinslc@usatoday.com,Davao City,Davao Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pouring Paint,Golden,1962.64,1,37.65,49,COD,Delivered
+1031,2025-05-04,Anallese Raccio,aracciold@shinystat.com,Baguio,Mimaropa,Liquitex Pouring Medium 473ml,Glitter Paint,DecoArt,1329.4,2,19.76,79,Credit Card,Delivered
+1372,2025-11-08,Jamesy Pigrome,jpigromele@wp.com,Manila,Central Luzon,Liquitex Gloss Varnish 237ml,Glitter Paint,Golden,2137.94,2,40.02,99,Credit Card,Cancelled
+1207,2025-11-05,Elvira Waggatt,ewaggattlf@uiuc.edu,Cebu City,Cagayan Valley,Arteza Iridescent Acrylic Paint Set 24 Colors,Palette Knives,Sakura,880.96,2,63.8,79,ShopeePay,Delivered
+1049,2025-10-23,Lianne Giacovelli,lgiacovellilg@godaddy.com,Mandaluyong,Cagayan Valley,Palette Knife Stainless Steel 5pc Set,Pouring Paint,Sakura,324.35,2,51.11,99,Credit Card,Cancelled
+1399,2025-03-09,Brion Lemmon,blemmonlh@gnu.org,Taguig,NCR,Winsor & Newton Galeria Acrylic 120ml Titanium White,Brushes,Mont Marte,1824.38,1,43.89,79,Credit Card,Shipped
+1363,2025-12-13,Kora Nickoles,knickolesli@desdev.cn,Iloilo City,Central Luzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Fluid Acrylic,Liquitex,1397.47,3,53.17,49,Maya,Delivered
+1142,2025-01-20,Tandi Behninck,tbehnincklj@wsj.com,Mandaluyong,Northern Mindanao,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Medium,DecoArt,652.31,2,74.16,0,Credit Card,Shipped
+1038,2025-08-28,Elisha Bulfield,ebulfieldlk@e-recht24.de,Davao City,Soccsksargen,Liquitex Pouring Medium 473ml,Metallic Paint,Sakura,1465.1,1,83.26,49,GCash,Cancelled
+1380,2025-04-19,Irina Tiffin,itiffinll@xing.com,Quezon City,NCR,Liquitex Basics Fluid Acrylic Set of 6,Fluid Acrylic,Winsor & Newton,1582.7,3,48.79,49,Credit Card,Shipped
+1077,2025-04-04,Joannes Brownrigg,jbrownrigglm@skype.com,Manila,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Metallic Paint,Pebeo,827.58,3,68.99,49,ShopeePay,Shipped
+1325,2025-08-21,Ellette Wallworth,ewallworthln@mapquest.com,Taguig,Central Luzon,Reusable Silicone Mixing Cups 10pcs,Varnish & Sealers,Daler-Rowney,1476.41,1,37.3,39,ShopeePay,Shipped
+1002,2025-01-07,Baudoin Upston,bupstonlo@bigcartel.com,Manila,Cagayan Valley,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Brushes,Pentel,412.38,1,82.63,79,GCash,Delivered
+1012,2025-08-16,Nichols Burnsall,nburnsalllp@issuu.com,Davao City,Calabarzon,Palette Knife Stainless Steel 5pc Set,Glitter Paint,Princeton,948.47,3,26.05,49,COD,Cancelled
+1183,2025-08-02,Karlee Benallack,kbenallacklq@businessweek.com,Davao City,Davao Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pouring Medium,Daler-Rowney,495.55,1,63.16,99,Maya,Shipped
+1036,2025-03-14,Burty Cops,bcopslr@boston.com,Dasmariñas,Mimaropa,Liquitex Gloss Varnish 237ml,Neon Paint,Liquitex,2333.79,3,37.43,49,GCash,Delivered
+1258,2025-10-12,Nixie McGeagh,nmcgeaghls@cbslocal.com,Cebu City,Eastern Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Palette Knives,Faber-Castell,1183.27,1,77.28,39,ShopeePay,Cancelled
+1279,2025-08-15,Kilian Pamment,kpammentlt@bizjournals.com,Makati,Central Luzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Medium,DecoArt,964.47,1,14.02,99,COD,Shipped
+1112,2025-02-21,Andie Vyvyan,avyvyanlu@intel.com,Las Piñas,NCR,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Palette Knives,Arteza,839.97,3,4.97,79,COD,Shipped
+1055,2025-06-24,Ruth Paschek,rpascheklv@fda.gov,Dasmariñas,Soccsksargen,Palette Knife Stainless Steel 5pc Set,Neon Paint,Liquitex,2013.08,2,42.27,99,COD,Cancelled
+1301,2025-08-25,Charles Tait,ctaitlw@prweb.com,Cebu City,Bicol Region,Princeton Round Brush Set 6pcs,Mixing Tools,Faber-Castell,1745.73,3,66.78,49,Maya,Cancelled
+1105,2025-07-24,Mariejeanne Ransley,mransleylx@narod.ru,Iloilo City,Eastern Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pouring Paint,Liquitex,352.32,3,42.29,99,Credit Card,Shipped
+1246,2025-09-29,Andrew Dahlborg,adahlborgly@sohu.com,Quezon City,Western Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Iridescent Paint,Winsor & Newton,931.75,3,69.17,49,Maya,Delivered
+1093,2025-09-10,Rice Potticary,rpotticarylz@acquirethisname.com,Cebu City,NCR,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Brushes,Mont Marte,1210.17,1,21.07,99,COD,Shipped
+1069,2025-07-27,Juliette Mc Giffin,jmcm0@biblegateway.com,Bacolod,Ilocos Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glow Paint,Golden,172.53,1,87.95,79,COD,Delivered
+1365,2025-06-22,Case Greatbank,cgreatbankm1@1688.com,Pasig,Western Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Iridescent Paint,Pebeo,2302.67,1,27.48,0,Maya,Delivered
+1249,2025-08-16,Wenonah Tribe,wtribem2@livejournal.com,Dasmariñas,Soccsksargen,Liquitex Gloss Varnish 237ml,Stretched Canvas,Pebeo,459.97,2,87.5,39,ShopeePay,Delivered
+1308,2025-03-18,Therese McGinn,tmcginnm3@reverbnation.com,Pasig,Eastern Visayas,Liquitex Basics Fluid Acrylic Set of 6,Brushes,Pentel,1850.58,2,77.14,99,Credit Card,Delivered
+1019,2025-12-12,Susann Vieyra,svieyram4@printfriendly.com,Iloilo City,CAR,Arteza Iridescent Acrylic Paint Set 24 Colors,Pouring Medium,Sakura,591.1,2,19.65,49,ShopeePay,Shipped
+1385,2025-05-29,Roxie Bridgewood,rbridgewoodm5@mediafire.com,Parañaque,Cagayan Valley,Princeton Round Brush Set 6pcs,Neon Paint,DecoArt,225.66,1,25.64,49,COD,Delivered
+1368,2025-02-27,Horton Mulqueen,hmulqueenm6@prweb.com,Iloilo City,Central Luzon,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Fluid Acrylic,DecoArt,363.11,3,78.66,49,ShopeePay,Delivered
+1066,2025-03-02,Ashbey O'Sheeryne,aosheerynem7@va.gov,Davao City,NCR,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pearl Paint,Daler-Rowney,2030.95,1,67.86,0,GCash,Shipped
+1082,2025-12-25,Forrest Fasset,ffassetm8@mapy.cz,Dasmariñas,Calabarzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glitter Paint,Liquitex,178.4,1,51.33,39,ShopeePay,Delivered
+1391,2025-02-23,Risa Meni,rmenim9@istockphoto.com,Parañaque,Mimaropa,Winsor & Newton Galeria Acrylic 120ml Titanium White,Stretched Canvas,Liquitex,1327.66,3,75.09,0,Maya,Cancelled
+1368,2025-10-01,Heida Binyon,hbinyonma@prnewswire.com,Makati,Central Luzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Metallic Paint,Arteza,1378.5,1,58.51,79,ShopeePay,Delivered
+1071,2025-11-25,Ariadne Chipping,achippingmb@discuz.net,Marikina,Western Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Brushes,Sakura,782.09,3,41.23,49,Maya,Delivered
+1029,2025-09-02,Lenora Adolf,ladolfmc@businesswire.com,Cebu City,Central Luzon,DecoArt Glitter Acrylic Paint Set 6x59ml,Brushes,DecoArt,2088.25,3,45.65,39,Maya,Delivered
+1234,2025-12-01,Peadar Baigent,pbaigentmd@istockphoto.com,Iloilo City,Davao Region,Reusable Silicone Mixing Cups 10pcs,Metallic Paint,Golden,834.1,2,7.37,0,COD,Shipped
+1321,2025-03-12,Junette Sewall,jsewallme@wikispaces.com,Makati,Soccsksargen,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Mixing Tools,Golden,2068.87,1,68.09,39,COD,Cancelled
+1275,2025-01-26,Carilyn Silbersak,csilbersakmf@salon.com,Las Piñas,Western Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Iridescent Paint,Faber-Castell,738.74,1,82.11,39,Maya,Delivered
+1294,2025-03-14,Ariel Tutsell,atutsellmg@google.ca,Quezon City,Northern Mindanao,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Stretched Canvas,Pentel,1344.8,3,68.19,99,GCash,Cancelled
+1317,2025-04-07,Cecil Dwelling,cdwellingmh@va.gov,Mandaluyong,Davao Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Glow Paint,DecoArt,608.29,2,1.46,49,COD,Delivered
+1263,2025-07-24,Kristofor Oury,kourymi@yolasite.com,Pasig,Central Luzon,Palette Knife Stainless Steel 5pc Set,Pearl Paint,Princeton,1998.8,3,67.97,0,GCash,Delivered
+1229,2025-08-07,Kathye Mullally,kmullallymj@cbslocal.com,Marikina,Ilocos Region,Liquitex Pouring Medium 473ml,Pouring Medium,Pentel,219.34,1,88.74,99,GCash,Shipped
+1388,2025-05-24,Cristin Ciccarello,cciccarellomk@auda.org.au,Las Piñas,Bicol Region,Reusable Silicone Mixing Cups 10pcs,Brushes,Sakura,2221.23,1,44.27,79,Credit Card,Cancelled
+1009,2025-09-02,Griselda Bisterfeld,gbisterfeldml@ow.ly,Bacolod,Eastern Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Iridescent Paint,Pebeo,1207.79,3,49.88,79,GCash,Delivered
+1022,2025-10-29,Carleton Roblin,croblinmm@youtube.com,Quezon City,Ilocos Region,Arteza Stretched Canvas 8x10 Pack of 5,Pouring Medium,Liquitex,2017.13,1,81.23,0,GCash,Delivered
+1195,2025-04-13,Daryn Henrys,dhenrysmn@google.it,Taguig,Central Luzon,DecoArt Glitter Acrylic Paint Set 6x59ml,Iridescent Paint,Daler-Rowney,716.8,2,41.13,79,COD,Shipped
+1362,2025-05-18,Selina Roland,srolandmo@toplist.cz,Pasig,Davao Region,Arteza Stretched Canvas 8x10 Pack of 5,Iridescent Paint,Princeton,1684.82,1,67.87,99,ShopeePay,Cancelled
+1003,2025-07-26,Edouard Thirlaway,ethirlawaymp@flickr.com,Quezon City,Central Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Medium,Golden,300.8,3,77.23,0,ShopeePay,Cancelled
+1128,2025-05-21,Marcela Ongin,monginmq@answers.com,Manila,NCR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glow Paint,Princeton,1644.67,2,35.28,99,GCash,Cancelled
+1188,2025-11-02,Ardeen Howis,ahowismr@java.com,Quezon City,Cagayan Valley,Liquitex Basics Fluid Acrylic Set of 6,Pouring Paint,Winsor & Newton,114.42,2,62.6,0,COD,Delivered
+1133,2025-08-29,Delphinia Venners,dvennersms@dion.ne.jp,Mandaluyong,Calabarzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Palette Knives,Winsor & Newton,1364.66,2,25.98,49,ShopeePay,Delivered
+1186,2025-10-16,Kaile Siegertsz,ksiegertszmt@fc2.com,Makati,CAR,Mont Marte Metallic Acrylic Paint 8-Piece Set,Metallic Paint,Liquitex,2493.36,1,31.56,0,Maya,Cancelled
+1267,2025-04-03,Glenna Hewertson,ghewertsonmu@weebly.com,Las Piñas,Bicol Region,Palette Knife Stainless Steel 5pc Set,Fluid Acrylic,Golden,722.34,1,18.75,39,Maya,Shipped
+1103,2025-09-23,Marjory Biasetti,mbiasettimv@shareasale.com,Davao City,Mimaropa,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glow Paint,Golden,1592.8,3,41.57,49,GCash,Shipped
+1061,2025-11-02,Mercedes Laurenson,mlaurensonmw@goodreads.com,Marikina,Ilocos Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Palette Knives,Pentel,1695.66,1,58.27,39,GCash,Delivered
+1092,2025-12-30,Trista Mulloch,tmullochmx@va.gov,Manila,Calabarzon,Arteza Stretched Canvas 8x10 Pack of 5,Fluid Acrylic,Golden,718.57,2,69.12,99,ShopeePay,Cancelled
+1290,2025-04-25,Pennie Gutridge,pgutridgemy@drupal.org,Iloilo City,Bicol Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Fluid Acrylic,Daler-Rowney,409.1,3,22.06,0,GCash,Cancelled
+1050,2025-11-01,Kaitlin Wennam,kwennammz@telegraph.co.uk,Mandaluyong,CAR,DecoArt Glitter Acrylic Paint Set 6x59ml,Palette Knives,Pebeo,264.43,1,43.44,99,ShopeePay,Cancelled
+1319,2025-05-07,Mariya Nieass,mnieassn0@aol.com,Manila,Eastern Visayas,Reusable Silicone Mixing Cups 10pcs,Glow Paint,Golden,1338.27,2,18.83,79,Credit Card,Cancelled
+1164,2025-03-23,Toby Willcox,twillcoxn1@mayoclinic.com,Taguig,Central Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glitter Paint,Mont Marte,700.23,1,70.48,0,COD,Shipped
+1323,2025-06-20,Anstice Camilletti,acamillettin2@cmu.edu,Dasmariñas,Northern Mindanao,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Glow Paint,Liquitex,189.72,1,11.03,79,GCash,Shipped
+1271,2025-01-11,Nelli Amoss,namossn3@theglobeandmail.com,Makati,CAR,Liquitex Gloss Varnish 237ml,Mixing Tools,Winsor & Newton,468.02,1,24.03,99,Credit Card,Delivered
+1367,2025-05-07,Ivory Ghiotto,ighiotton4@bravesites.com,Mandaluyong,Davao Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Metallic Paint,Pebeo,1522.12,3,7.22,79,GCash,Cancelled
+1377,2025-12-12,Dillie Brychan,dbrychann5@uol.com.br,Quezon City,Central Luzon,Princeton Round Brush Set 6pcs,Varnish & Sealers,Winsor & Newton,261.15,3,19.36,99,Credit Card,Delivered
+1280,2025-09-29,Hazlett Edgell,hedgelln6@123-reg.co.uk,Taguig,Calabarzon,Reusable Silicone Mixing Cups 10pcs,Stretched Canvas,DecoArt,1359.13,2,83.5,99,Credit Card,Cancelled
+1223,2025-05-24,Ada Stares,astaresn7@pagesperso-orange.fr,Las Piñas,Calabarzon,Arteza Iridescent Acrylic Paint Set 24 Colors,Pouring Paint,Mont Marte,1802.47,1,79.68,79,COD,Cancelled
+1255,2025-10-27,Mauricio Crownshaw,mcrownshawn8@eepurl.com,Pasig,Cagayan Valley,Arteza Stretched Canvas 8x10 Pack of 5,Pearl Paint,Mont Marte,367.07,2,31.94,99,ShopeePay,Cancelled
+1127,2025-06-02,Silvia Riste,sristen9@engadget.com,Bacolod,Ilocos Region,Liquitex Gloss Varnish 237ml,Varnish & Sealers,Mont Marte,1836.93,3,47.54,49,GCash,Shipped
+1279,2025-04-30,Nicky Casotti,ncasottina@freewebs.com,Taguig,Ilocos Region,Liquitex Basics Fluid Acrylic Set of 6,Neon Paint,Daler-Rowney,1017.67,2,56.14,79,Maya,Shipped
+1290,2025-08-25,Mitchael Kiddye,mkiddyenb@wufoo.com,Taguig,CAR,Princeton Round Brush Set 6pcs,Neon Paint,Pentel,594.43,1,72.84,99,GCash,Shipped
+1096,2025-09-01,Saunders Timewell,stimewellnc@github.com,Dasmariñas,Eastern Visayas,Reusable Silicone Mixing Cups 10pcs,Palette Knives,Faber-Castell,1481.18,1,27.55,79,COD,Shipped
+1284,2025-09-21,Darlene Blazdell,dblazdellnd@skyrock.com,Bacolod,Central Luzon,Princeton Round Brush Set 6pcs,Iridescent Paint,Daler-Rowney,446.35,1,11.63,99,Credit Card,Delivered
+1016,2025-03-29,Renell Wint,rwintne@gravatar.com,Parañaque,Bicol Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pouring Medium,Golden,2110.85,3,81.71,49,ShopeePay,Shipped
+1390,2025-01-17,Keriann Menhci,kmenhcinf@hao123.com,Manila,Ilocos Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Stretched Canvas,Pentel,171.63,1,60.98,49,Maya,Cancelled
+1116,2025-07-31,Stevy Kegley,skegleyng@jalbum.net,Iloilo City,Northern Mindanao,Liquitex Gloss Varnish 237ml,Glow Paint,Princeton,2316.7,3,51.27,79,COD,Shipped
+1307,2025-08-26,Humfried Willgrass,hwillgrassnh@usda.gov,Dasmariñas,Western Visayas,Liquitex Gloss Varnish 237ml,Fluid Acrylic,Pebeo,1193.06,1,89.65,49,ShopeePay,Delivered
+1021,2025-05-18,Hartwell Zecchinelli,hzecchinellini@microsoft.com,Marikina,Central Visayas,Liquitex Gloss Varnish 237ml,Neon Paint,Sakura,1576.18,1,23.63,0,COD,Cancelled
+1010,2025-04-07,Mikey Chelley,mchelleynj@ft.com,Taguig,Central Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Varnish & Sealers,DecoArt,2349.75,1,88.63,99,Maya,Delivered
+1057,2025-08-16,Kippy Cronk,kcronknk@china.com.cn,Cebu City,Eastern Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Palette Knives,Sakura,2235.77,3,71.28,79,COD,Delivered
+1122,2025-10-08,Wallis Hebden,whebdennl@delicious.com,Cebu City,Ilocos Region,Reusable Silicone Mixing Cups 10pcs,Iridescent Paint,Princeton,1253.36,1,48.54,99,COD,Cancelled
+1387,2025-04-20,Saunderson Polleye,spolleyenm@vistaprint.com,Iloilo City,NCR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glow Paint,Golden,114.58,2,1.59,99,GCash,Delivered
+1134,2025-09-19,Margo Mityashev,mmityashevnn@bloomberg.com,Davao City,Cagayan Valley,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Glow Paint,Mont Marte,1871.3,1,51.34,49,GCash,Cancelled
+1280,2025-11-23,Lucinda Pavia,lpaviano@angelfire.com,Pasig,Cagayan Valley,Winsor & Newton Galeria Acrylic 120ml Titanium White,Brushes,Arteza,396.21,2,22.91,99,ShopeePay,Shipped
+1356,2025-02-27,Udell Murrells,umurrellsnp@slideshare.net,Bacolod,Eastern Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Palette Knives,Princeton,2220.95,2,8.3,0,COD,Cancelled
+1291,2025-03-10,Ernest Tarbert,etarbertnq@sogou.com,Davao City,CAR,Mont Marte Metallic Acrylic Paint 8-Piece Set,Neon Paint,Princeton,488.81,3,58.33,99,ShopeePay,Cancelled
+1354,2025-10-12,Winfred Kivelle,wkivellenr@washingtonpost.com,Parañaque,Cagayan Valley,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Palette Knives,Faber-Castell,1861.97,2,17.78,0,COD,Shipped
+1298,2025-05-29,Burk Betjes,bbetjesns@ox.ac.uk,Mandaluyong,Central Visayas,Liquitex Pouring Medium 473ml,Mixing Tools,Mont Marte,200.63,3,83.43,0,GCash,Delivered
+1240,2025-04-01,Lazar Arnli,larnlint@nps.gov,Iloilo City,Mimaropa,Liquitex Pouring Medium 473ml,Varnish & Sealers,Winsor & Newton,1951.72,3,31.76,79,Maya,Shipped
+1145,2025-01-01,Maritsa Lammerts,mlammertsnu@fotki.com,Dasmariñas,Central Visayas,Liquitex Gloss Varnish 237ml,Varnish & Sealers,Daler-Rowney,2405.01,3,68.42,79,ShopeePay,Cancelled
+1218,2025-04-24,Byrom Whiley,bwhileynv@webmd.com,Davao City,CAR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Brushes,Liquitex,271.08,1,8.3,0,ShopeePay,Cancelled
+1305,2025-11-20,Mozes Dootson,mdootsonnw@people.com.cn,Parañaque,Central Visayas,Palette Knife Stainless Steel 5pc Set,Palette Knives,Faber-Castell,1143.71,2,88.84,79,ShopeePay,Shipped
+1260,2025-04-08,Kalvin Quye,kquyenx@nytimes.com,Cebu City,Ilocos Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Fluid Acrylic,Winsor & Newton,1507.99,2,25.55,0,GCash,Shipped
+1052,2025-06-09,Tina Haines,thainesny@xrea.com,Pasig,Central Luzon,Arteza Stretched Canvas 8x10 Pack of 5,Glitter Paint,Pebeo,2280.25,2,24.77,79,Credit Card,Cancelled
+1257,2025-09-27,Fidelio Brosoli,fbrosolinz@histats.com,Mandaluyong,Western Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Fluid Acrylic,Arteza,378.3,3,11.48,0,Maya,Delivered
+1056,2025-02-25,Pier Rabley,prableyo0@bloomberg.com,Mandaluyong,CAR,Palette Knife Stainless Steel 5pc Set,Palette Knives,Daler-Rowney,1097.53,3,34.53,99,COD,Shipped
+1347,2025-01-21,Gerhardine Birchett,gbirchetto1@businessinsider.com,Parañaque,Ilocos Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Mixing Tools,Princeton,431.35,1,9.15,39,Maya,Delivered
+1373,2025-06-03,Tandi Isaq,tisaqo2@reference.com,Marikina,Ilocos Region,Liquitex Basics Fluid Acrylic Set of 6,Glitter Paint,Golden,685.38,2,89.78,0,Credit Card,Cancelled
+1080,2025-06-29,Corliss Crips,ccripso3@ft.com,Makati,Western Visayas,Princeton Round Brush Set 6pcs,Metallic Paint,Winsor & Newton,2378.22,1,67.77,0,GCash,Cancelled
+1324,2025-03-10,Valle Beston,vbestono4@soundcloud.com,Bacolod,Northern Mindanao,Arteza Stretched Canvas 8x10 Pack of 5,Mixing Tools,Golden,850.27,1,30.28,79,COD,Delivered
+1303,2025-03-17,Aila Neggrini,aneggrinio5@e-recht24.de,Taguig,Cagayan Valley,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Stretched Canvas,Arteza,1684.45,3,9.92,99,GCash,Shipped
+1270,2025-10-19,Mischa Ridding,mriddingo6@si.edu,Taguig,Central Luzon,Princeton Round Brush Set 6pcs,Brushes,Liquitex,633.17,2,65.28,99,ShopeePay,Delivered
+1280,2025-12-03,Jenna MacRitchie,jmacritchieo7@networkadvertising.org,Pasig,Western Visayas,Palette Knife Stainless Steel 5pc Set,Neon Paint,Arteza,1641.49,3,64.62,99,COD,Shipped
+1025,2025-10-03,Hardy Hebdon,hhebdono8@seattletimes.com,Dasmariñas,NCR,Reusable Silicone Mixing Cups 10pcs,Metallic Paint,Liquitex,579.27,1,5.43,99,GCash,Cancelled
+1085,2025-12-18,Pierce Guilloux,pguillouxo9@umich.edu,Bacolod,Central Visayas,Liquitex Basics Fluid Acrylic Set of 6,Metallic Paint,Faber-Castell,875.59,2,51.65,49,GCash,Shipped
+1351,2025-09-20,Lorie Monger,lmongeroa@addthis.com,Bacolod,Calabarzon,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Metallic Paint,Pentel,2005.33,2,3.13,99,COD,Delivered
+1057,2025-04-14,Norbert Lupton,nluptonob@wordpress.com,Marikina,Cagayan Valley,Princeton Round Brush Set 6pcs,Glow Paint,Liquitex,892.45,2,28.68,0,GCash,Cancelled
+1367,2025-02-07,Becka Shoemark,bshoemarkoc@prlog.org,Davao City,Central Luzon,Liquitex Basics Fluid Acrylic Set of 6,Neon Paint,Mont Marte,1319.74,3,43.72,49,GCash,Shipped
+1248,2025-04-16,Diarmid Raoult,draoultod@netscape.com,Bacolod,CAR,Arteza Iridescent Acrylic Paint Set 24 Colors,Neon Paint,Daler-Rowney,651.32,2,25.23,79,COD,Delivered
+1398,2025-03-26,Afton de Wilde,adeoe@people.com.cn,Taguig,NCR,Arteza Iridescent Acrylic Paint Set 24 Colors,Fluid Acrylic,Winsor & Newton,1751.81,1,46.75,39,COD,Shipped
+1098,2025-02-22,Rhys Richold,rricholdof@geocities.jp,Bacolod,Bicol Region,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pouring Paint,Liquitex,494.29,1,12.36,0,GCash,Shipped
+1360,2025-01-11,Elvera Keaton,ekeatonog@dyndns.org,Iloilo City,Calabarzon,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Stretched Canvas,Faber-Castell,2132.09,3,72.75,0,Maya,Cancelled
+1246,2025-10-28,Calvin Chesshyre,cchesshyreoh@e-recht24.de,Taguig,Mimaropa,Reusable Silicone Mixing Cups 10pcs,Pouring Medium,Golden,1056.69,1,32.17,0,COD,Cancelled
+1329,2025-02-11,Ralf Goldsbury,rgoldsburyoi@acquirethisname.com,Manila,Western Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Varnish & Sealers,Princeton,1193.41,3,11.36,79,Maya,Shipped
+1248,2025-04-30,Krishna Barz,kbarzoj@gnu.org,Bacolod,Northern Mindanao,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pearl Paint,Mont Marte,601.72,1,20.95,49,ShopeePay,Delivered
+1273,2025-10-02,Jan Manterfield,jmanterfieldok@icq.com,Parañaque,Western Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glitter Paint,Princeton,593.65,2,14.6,99,ShopeePay,Shipped
+1338,2025-05-17,Andras Trippitt,atrippittol@aol.com,Iloilo City,Mimaropa,Palette Knife Stainless Steel 5pc Set,Varnish & Sealers,Sakura,1036.67,3,53.05,49,COD,Delivered
+1133,2025-09-19,Wini Basnett,wbasnettom@github.com,Davao City,Ilocos Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Iridescent Paint,Pebeo,1430.35,3,49.98,49,GCash,Delivered
+1098,2025-05-05,Honor Cuer,hcueron@lycos.com,Davao City,Western Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glitter Paint,Winsor & Newton,1086.08,2,75.92,39,Maya,Cancelled
+1130,2025-10-10,Kellyann Jagg,kjaggoo@merriam-webster.com,Marikina,Mimaropa,Mont Marte Metallic Acrylic Paint 8-Piece Set,Metallic Paint,Winsor & Newton,1140.73,1,48.71,79,ShopeePay,Shipped
+1142,2025-05-22,Cordell Ordidge,cordidgeop@example.com,Marikina,Central Luzon,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Pouring Paint,Daler-Rowney,1423.91,1,15.89,39,ShopeePay,Cancelled
+1128,2025-07-03,Anton Hartell,ahartelloq@cam.ac.uk,Davao City,Calabarzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glow Paint,Pentel,954.29,3,45.2,99,COD,Delivered
+1213,2025-04-24,Thor Booy,tbooyor@nydailynews.com,Quezon City,NCR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Metallic Paint,Pentel,147.88,1,75.01,0,Maya,Shipped
+1335,2025-06-19,Erhart Davall,edavallos@boston.com,Davao City,Ilocos Region,Liquitex Pouring Medium 473ml,Pouring Paint,Golden,2206.42,2,74.47,79,Maya,Delivered
+1178,2025-08-05,Kerianne Yegoshin,kyegoshinot@shop-pro.jp,Quezon City,Cagayan Valley,Liquitex Basics Fluid Acrylic Set of 6,Stretched Canvas,Princeton,244.54,3,62.82,49,GCash,Shipped
+1006,2025-04-18,De witt Boame,dwittou@opensource.org,Marikina,Mimaropa,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Neon Paint,Winsor & Newton,785.35,1,17.9,49,COD,Cancelled
+1378,2025-03-20,Marybelle Mattys,mmattysov@odnoklassniki.ru,Bacolod,Northern Mindanao,Arteza Iridescent Acrylic Paint Set 24 Colors,Fluid Acrylic,Mont Marte,2066.38,2,29.79,79,COD,Shipped
+1225,2025-04-19,Victor Mayhead,vmayheadow@harvard.edu,Davao City,Western Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Fluid Acrylic,Liquitex,1794.99,2,49.28,79,GCash,Cancelled
+1199,2025-02-22,Aleksandr Brawley,abrawleyox@stanford.edu,Dasmariñas,Eastern Visayas,Palette Knife Stainless Steel 5pc Set,Stretched Canvas,Winsor & Newton,348.44,1,58.92,99,GCash,Shipped
+1165,2025-10-28,Nikolaus Sant,nsantoy@ibm.com,Bacolod,Soccsksargen,Reusable Silicone Mixing Cups 10pcs,Glow Paint,Golden,2475.25,1,6.85,99,GCash,Cancelled
+1065,2025-04-14,Maury Readie,mreadieoz@eventbrite.com,Mandaluyong,Central Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Brushes,Princeton,1172.64,2,47.33,39,ShopeePay,Shipped
+1315,2025-08-31,Janaya Jeanes,jjeanesp0@cloudflare.com,Cebu City,NCR,Palette Knife Stainless Steel 5pc Set,Neon Paint,Mont Marte,1512.9,1,59.72,49,COD,Cancelled
+1304,2025-09-02,Mab Wonfar,mwonfarp1@51.la,Las Piñas,Cagayan Valley,Winsor & Newton Galeria Acrylic 120ml Titanium White,Glitter Paint,Pentel,1663.85,1,67.43,49,Maya,Cancelled
+1049,2025-10-07,Gregoire McClurg,gmcclurgp2@netlog.com,Quezon City,Central Luzon,DecoArt Glitter Acrylic Paint Set 6x59ml,Glitter Paint,Arteza,375.21,3,79.56,0,GCash,Cancelled
+1072,2025-05-18,Clotilda Sherewood,csherewoodp3@mac.com,Las Piñas,NCR,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Stretched Canvas,Pentel,250.95,2,69.94,99,Maya,Delivered
+1081,2025-03-08,Hewitt Caldero,hcalderop4@bloomberg.com,Makati,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Glitter Paint,Daler-Rowney,287.67,3,72.63,0,Maya,Delivered
+1121,2025-08-22,Giavani Rishbrook,grishbrookp5@networkadvertising.org,Makati,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Pouring Paint,Daler-Rowney,628.25,3,23.94,39,GCash,Shipped
+1243,2025-12-05,Garrard Owers,gowersp6@sciencedaily.com,Marikina,NCR,Palette Knife Stainless Steel 5pc Set,Stretched Canvas,Mont Marte,2321.53,3,59.53,99,Credit Card,Shipped
+1252,2025-03-10,Queenie Oseman,qosemanp7@cdc.gov,Makati,Western Visayas,Reusable Silicone Mixing Cups 10pcs,Iridescent Paint,Mont Marte,1718.69,1,54.53,79,COD,Shipped
+1280,2025-08-08,Verla Duthy,vduthyp8@quantcast.com,Baguio,Davao Region,DecoArt Glitter Acrylic Paint Set 6x59ml,Metallic Paint,Pentel,344.89,1,79.24,39,GCash,Delivered
+1009,2025-04-12,Kendricks Coard,kcoardp9@sfgate.com,Iloilo City,Calabarzon,Princeton Round Brush Set 6pcs,Glitter Paint,Liquitex,2493.16,2,83.85,0,Credit Card,Delivered
+1341,2025-01-16,Aubert Townby,atownbypa@amazon.co.jp,Bacolod,Northern Mindanao,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Mixing Tools,Winsor & Newton,1346.29,1,16.83,99,GCash,Shipped
+1124,2025-04-08,Worthington Bellhouse,wbellhousepb@usatoday.com,Taguig,NCR,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Paint,Pebeo,1022.22,1,24.92,79,Credit Card,Delivered
+1108,2025-07-11,Sallie Bolingbroke,sbolingbrokepc@google.de,Las Piñas,Northern Mindanao,Palette Knife Stainless Steel 5pc Set,Varnish & Sealers,Winsor & Newton,386.19,1,85.95,99,Maya,Shipped
+1341,2025-01-25,Jillana Bridgens,jbridgenspd@hugedomains.com,Las Piñas,Mimaropa,Arteza Iridescent Acrylic Paint Set 24 Colors,Pearl Paint,Faber-Castell,1861.09,3,81.48,39,COD,Cancelled
+1379,2025-09-08,Carmine Dreger,cdregerpe@google.com,Taguig,Davao Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Iridescent Paint,Faber-Castell,1854.23,1,34.11,79,Credit Card,Cancelled
+1150,2025-01-23,Powell Eilhart,peilhartpf@jigsy.com,Mandaluyong,Western Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pearl Paint,Golden,235.36,2,48.76,49,COD,Delivered
+1075,2025-07-30,Lorne Heinsh,lheinshpg@census.gov,Las Piñas,Soccsksargen,Arteza Stretched Canvas 8x10 Pack of 5,Pouring Medium,Mont Marte,2214.67,3,85.7,0,Credit Card,Delivered
+1179,2025-11-08,Sheff Thying,sthyingph@cloudflare.com,Marikina,Mimaropa,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Paint,Arteza,1780.54,3,9.71,49,Credit Card,Delivered
+1131,2025-04-18,Nikkie Salle,nsallepi@archive.org,Baguio,Calabarzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Palette Knives,Sakura,400.76,1,25.06,0,Credit Card,Delivered
+1062,2025-07-18,Whitney Mintrim,wmintrimpj@blogger.com,Quezon City,Davao Region,Arteza Stretched Canvas 8x10 Pack of 5,Varnish & Sealers,Pebeo,532.54,3,6.34,99,Credit Card,Cancelled
+1010,2025-06-10,Christan Nelthorp,cnelthorppk@4shared.com,Baguio,CAR,Palette Knife Stainless Steel 5pc Set,Pouring Medium,Daler-Rowney,988.41,2,75.42,0,COD,Cancelled
+1249,2025-04-25,Armando Knowlden,aknowldenpl@baidu.com,Parañaque,Cagayan Valley,Mont Marte Metallic Acrylic Paint 8-Piece Set,Glow Paint,Sakura,2107.22,1,24.3,99,Credit Card,Cancelled
+1005,2025-08-29,Cathryn Favill,cfavillpm@slate.com,Marikina,NCR,Liquitex Gloss Varnish 237ml,Glitter Paint,Daler-Rowney,272.21,1,63.42,39,COD,Cancelled
+1150,2025-05-05,Roda Drewe,rdrewepn@unesco.org,Makati,Northern Mindanao,Liquitex Pouring Medium 473ml,Glow Paint,Sakura,592.13,1,56.5,79,Credit Card,Shipped
+1166,2025-01-05,Lanny Doley,ldoleypo@blogtalkradio.com,Taguig,Bicol Region,Palette Knife Stainless Steel 5pc Set,Metallic Paint,Golden,1595.94,1,86.59,99,Credit Card,Delivered
+1045,2025-09-26,Murry Satterfitt,msatterfittpp@dailymail.co.uk,Mandaluyong,Mimaropa,Arteza Iridescent Acrylic Paint Set 24 Colors,Brushes,Princeton,268.08,2,69.37,49,Maya,Shipped
+1025,2025-03-10,Carlye Bianco,cbiancopq@csmonitor.com,Mandaluyong,Western Visayas,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Brushes,Winsor & Newton,715.15,1,84.99,39,GCash,Shipped
+1128,2025-03-18,Annabell Comusso,acomussopr@who.int,Las Piñas,Calabarzon,Arteza Stretched Canvas 8x10 Pack of 5,Pouring Paint,Winsor & Newton,2132.08,1,75.66,79,ShopeePay,Cancelled
+1116,2025-11-01,Shane Hansell,shansellps@squidoo.com,Mandaluyong,CAR,Princeton Round Brush Set 6pcs,Glitter Paint,Golden,229.56,3,88.11,0,COD,Delivered
+1001,2025-10-18,Hollie Beirne,hbeirnept@whitehouse.gov,Davao City,Central Visayas,Winsor & Newton Galeria Acrylic 120ml Titanium White,Varnish & Sealers,DecoArt,109.51,3,84.54,39,COD,Shipped
+1123,2025-08-09,Vinny McNaught,vmcnaughtpu@miibeian.gov.cn,Dasmariñas,Soccsksargen,Reusable Silicone Mixing Cups 10pcs,Brushes,Mont Marte,1002.37,3,39.25,49,Credit Card,Delivered
+1052,2025-08-21,Julee Boles,jbolespv@google.com.au,Dasmariñas,Soccsksargen,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Iridescent Paint,Faber-Castell,2446.4,2,9.86,0,COD,Shipped
+1285,2025-07-08,Emile Smallpiece,esmallpiecepw@yale.edu,Quezon City,Central Luzon,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Glitter Paint,Mont Marte,1547.86,3,36.55,99,GCash,Shipped
+1094,2025-08-10,Linnie Sadler,lsadlerpx@uiuc.edu,Bacolod,Northern Mindanao,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pouring Paint,Liquitex,2221.98,2,38.1,79,Credit Card,Delivered
+1361,2025-12-16,Jessie Jarrold,jjarroldpy@netlog.com,Iloilo City,Calabarzon,Reusable Silicone Mixing Cups 10pcs,Glitter Paint,Daler-Rowney,482.65,1,8.5,49,Maya,Shipped
+1240,2025-10-28,Tommy Collum,tcollumpz@webeden.co.uk,Las Piñas,Central Luzon,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Stretched Canvas,Golden,2089.24,2,71.04,39,COD,Delivered
+1307,2025-11-13,Raquel Mum,rmumq0@discuz.net,Baguio,Eastern Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Iridescent Paint,Faber-Castell,478.09,2,53.18,49,COD,Delivered
+1064,2025-03-16,Angele MacMaykin,amacmaykinq1@springer.com,Mandaluyong,Cagayan Valley,DecoArt Glitter Acrylic Paint Set 6x59ml,Palette Knives,Faber-Castell,2249.18,3,12.21,49,Maya,Shipped
+1361,2025-07-01,Max Knowlys,mknowlysq2@alibaba.com,Las Piñas,Soccsksargen,Reusable Silicone Mixing Cups 10pcs,Stretched Canvas,Pentel,127.22,3,74.76,99,ShopeePay,Shipped
+1148,2025-09-02,Georgiana MacAlester,gmacalesterq3@princeton.edu,Baguio,Bicol Region,Palette Knife Stainless Steel 5pc Set,Mixing Tools,Golden,1930.83,1,51.28,79,Credit Card,Delivered
+1269,2025-04-28,Ethelyn Troake,etroakeq4@yahoo.com,Mandaluyong,NCR,Palette Knife Stainless Steel 5pc Set,Metallic Paint,Pentel,907.37,3,43.11,99,ShopeePay,Cancelled
+1219,2025-11-20,Forester Mulqueen,fmulqueenq5@mtv.com,Quezon City,Soccsksargen,Mont Marte Metallic Acrylic Paint 8-Piece Set,Iridescent Paint,Sakura,586.55,1,57.56,79,Maya,Shipped
+1141,2025-01-27,Adrienne Inkster,ainksterq6@seattletimes.com,Dasmariñas,Northern Mindanao,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Paint,Liquitex,1997.38,2,2.9,0,ShopeePay,Shipped
+1395,2025-05-04,Tabina Samweyes,tsamweyesq7@1688.com,Marikina,Eastern Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Palette Knives,Sakura,1582.61,3,3.4,99,COD,Delivered
+1207,2025-12-24,Pavia Leppard,pleppardq8@fastcompany.com,Dasmariñas,Eastern Visayas,Liquitex Basics Fluid Acrylic Set of 6,Pouring Paint,Winsor & Newton,2150.6,2,15.84,49,Maya,Delivered
+1341,2025-10-20,Free Widd,fwiddq9@opera.com,Manila,Central Visayas,DecoArt Glitter Acrylic Paint Set 6x59ml,Iridescent Paint,Liquitex,2181.44,2,41.28,79,Maya,Cancelled
+1267,2025-09-28,Lonna Noye,lnoyeqa@vistaprint.com,Marikina,Calabarzon,Winsor & Newton Galeria Acrylic 120ml Titanium White,Fluid Acrylic,Faber-Castell,1858.93,3,64.2,49,GCash,Delivered
+1148,2025-02-01,Legra Bloomfield,lbloomfieldqb@lycos.com,Mandaluyong,Northern Mindanao,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Fluid Acrylic,Pentel,2178.64,2,66.1,79,Maya,Delivered
+1061,2025-02-02,Rodrick Brettle,rbrettleqc@ft.com,Dasmariñas,Bicol Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glitter Paint,Princeton,2008.61,2,44.69,39,Credit Card,Cancelled
+1153,2025-10-05,Gauthier Molohan,gmolohanqd@privacy.gov.au,Dasmariñas,Bicol Region,Mont Marte Glow in the Dark Acrylic Paint 6x36ml,Pouring Medium,Faber-Castell,677.2,2,2.45,39,COD,Delivered
+1194,2025-02-20,Florette Haukey,fhaukeyqe@spotify.com,Bacolod,Cagayan Valley,Liquitex Pouring Medium 473ml,Neon Paint,Mont Marte,2166.29,1,46.77,0,COD,Cancelled
+1377,2025-08-22,Porter Oliff,poliffqf@cisco.com,Parañaque,Mimaropa,Mont Marte Metallic Acrylic Paint 8-Piece Set,Brushes,Winsor & Newton,631.68,3,50.89,79,COD,Delivered
+1008,2025-04-21,Blair Berkley,bberkleyqg@tmall.com,Cebu City,Mimaropa,DecoArt Glitter Acrylic Paint Set 6x59ml,Iridescent Paint,Mont Marte,580.48,2,9.51,79,ShopeePay,Cancelled
+1103,2025-05-13,Honoria Lambe,hlambeqh@sciencedirect.com,Las Piñas,Eastern Visayas,Arteza Stretched Canvas 8x10 Pack of 5,Neon Paint,DecoArt,1710.61,3,38.7,79,ShopeePay,Delivered
+1314,2025-10-25,Clayborne De Filippis,cdeqi@cnbc.com,Pasig,Mimaropa,Princeton Round Brush Set 6pcs,Stretched Canvas,Princeton,2441.78,2,56.54,39,Credit Card,Shipped
+1145,2025-08-28,Bill Million,bmillionqj@addthis.com,Cebu City,Cagayan Valley,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Medium,DecoArt,1359.87,3,64.52,99,COD,Cancelled
+1214,2025-04-06,Abey Pallaske,apallaskeqk@lulu.com,Iloilo City,Central Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Medium,Mont Marte,1918.31,2,37.22,39,ShopeePay,Cancelled
+1359,2025-12-22,Gerhard Triggle,gtriggleql@alexa.com,Quezon City,Cagayan Valley,Liquitex Pouring Medium 473ml,Fluid Acrylic,Pentel,129.7,2,36.53,0,GCash,Shipped
+1070,2025-10-06,Anderea Headon,aheadonqm@yahoo.com,Manila,Bicol Region,Liquitex Basics Fluid Acrylic Set of 6,Stretched Canvas,Sakura,1699.78,2,66.38,79,GCash,Cancelled
+1367,2025-07-08,Morgan Ickovicz,mickoviczqn@is.gd,Iloilo City,Western Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Iridescent Paint,Winsor & Newton,2096.91,1,39.17,99,Credit Card,Cancelled
+1225,2025-05-16,Armando Alessandrucci,aalessandrucciqo@bloomberg.com,Mandaluyong,Central Visayas,Liquitex Gloss Varnish 237ml,Palette Knives,Pebeo,1264.18,1,70.12,39,Credit Card,Shipped
+1276,2025-05-18,Susie Norewood,snorewoodqp@webmd.com,Cebu City,Ilocos Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Varnish & Sealers,Sakura,750.93,1,3.66,49,COD,Delivered
+1393,2025-01-09,Esme Trace,etraceqq@alexa.com,Taguig,CAR,DecoArt Glitter Acrylic Paint Set 6x59ml,Mixing Tools,Princeton,611.75,1,12.43,79,Maya,Delivered
+1004,2025-10-13,Ada Steutly,asteutlyqr@craigslist.org,Quezon City,Soccsksargen,Princeton Round Brush Set 6pcs,Stretched Canvas,Pentel,480.52,1,83.32,49,GCash,Cancelled
+1357,2025-07-13,Guillermo Clamo,gclamoqs@fotki.com,Taguig,Eastern Visayas,Arteza Iridescent Acrylic Paint Set 24 Colors,Glow Paint,Daler-Rowney,396.25,1,60.71,39,COD,Delivered
+1231,2025-07-20,Melisent Cahey,mcaheyqt@ibm.com,Baguio,Bicol Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Pearl Paint,Winsor & Newton,2027.14,3,22.94,99,GCash,Delivered
+1227,2025-12-07,Cecily Elintune,celintunequ@scientificamerican.com,Bacolod,Central Visayas,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Paint,Mont Marte,1641.14,3,61.62,49,Maya,Shipped
+1032,2025-06-04,Emmeline Delepine,edelepineqv@taobao.com,Manila,Davao Region,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Glow Paint,Golden,2156.3,2,5.59,99,GCash,Shipped
+1078,2025-12-07,Winonah Britton,wbrittonqw@last.fm,Mandaluyong,Davao Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Medium,Winsor & Newton,1221.61,3,40.08,0,ShopeePay,Cancelled
+1148,2025-12-12,Gilburt Skilling,gskillingqx@ycombinator.com,Iloilo City,Davao Region,Arteza Stretched Canvas 8x10 Pack of 5,Fluid Acrylic,Faber-Castell,984.84,3,50.62,0,Maya,Delivered
+1330,2025-04-08,Gabbey Candwell,gcandwellqy@imdb.com,Dasmariñas,Northern Mindanao,Liquitex Basics Fluid Acrylic Set of 6,Neon Paint,Pentel,2101.96,3,7.63,79,Credit Card,Delivered
+1170,2025-04-20,Morgen Muglestone,mmuglestoneqz@feedburner.com,Taguig,Cagayan Valley,Winsor & Newton Galeria Acrylic 120ml Titanium White,Fluid Acrylic,Liquitex,1836.69,1,28.18,79,Maya,Shipped
+1193,2025-04-29,Edyth Jacobowits,ejacobowitsr0@soup.io,Las Piñas,Cagayan Valley,Palette Knife Stainless Steel 5pc Set,Glitter Paint,DecoArt,856.58,2,71.13,99,ShopeePay,Delivered
+1348,2025-01-07,Melly Caddy,mcaddyr1@google.ca,Manila,Northern Mindanao,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Fluid Acrylic,Liquitex,1915.9,2,76.71,99,Credit Card,Delivered
+1162,2025-09-14,Reynard Benes,rbenesr2@dailymotion.com,Parañaque,Central Visayas,Mont Marte Metallic Acrylic Paint 8-Piece Set,Brushes,Pentel,2230.2,2,28.15,79,GCash,Shipped
+1341,2025-04-19,Shalne Shee,ssheer3@barnesandnoble.com,Mandaluyong,Cagayan Valley,Mont Marte Metallic Acrylic Paint 8-Piece Set,Mixing Tools,Golden,2300.05,2,13.22,39,ShopeePay,Shipped
+1005,2025-02-06,Vernor Stable,vstabler4@newyorker.com,Quezon City,Bicol Region,Liquitex Basics Fluid Acrylic Set of 6,Glitter Paint,Pebeo,2302.73,3,55.31,99,COD,Delivered
+1119,2025-07-19,Stevie Sear,ssearr5@blog.com,Manila,Northern Mindanao,Winsor & Newton Galeria Acrylic 120ml Titanium White,Palette Knives,Liquitex,2035.68,2,64.8,39,Maya,Cancelled
+1211,2025-10-15,Elroy Fender,efenderr6@google.de,Iloilo City,Cagayan Valley,Arteza Stretched Canvas 8x10 Pack of 5,Mixing Tools,Golden,2416.05,3,67.01,39,COD,Cancelled
+1311,2025-05-11,Marcia Curds,mcurdsr7@cnn.com,Dasmariñas,Davao Region,Liquitex Basics Fluid Acrylic Set of 6,Glitter Paint,Daler-Rowney,724.68,1,71.43,99,COD,Cancelled
+1115,2025-04-26,Corella Chaney,cchaneyr8@bluehost.com,Mandaluyong,Ilocos Region,Mont Marte Metallic Acrylic Paint 8-Piece Set,Pouring Medium,Liquitex,1668.69,2,1.15,49,ShopeePay,Shipped
+1198,2025-07-29,Damara O'Regan,doreganr9@ted.com,Marikina,Northern Mindanao,Princeton Round Brush Set 6pcs,Iridescent Paint,Faber-Castell,300.86,1,76.41,0,ShopeePay,Delivered
+1175,2025-01-12,Quinlan Weth,qwethra@360.cn,Makati,Davao Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Brushes,Golden,2294.66,1,53.79,79,GCash,Delivered
+1215,2025-06-25,Bertie Pickover,bpickoverrb@pen.io,Taguig,Eastern Visayas,Liquitex Basics Fluid Acrylic Set of 6,Palette Knives,Liquitex,516.87,1,65.89,79,Credit Card,Shipped
+1308,2025-07-02,Hali Samuels,hsamuelsrc@paginegialle.it,Mandaluyong,Cagayan Valley,Reusable Silicone Mixing Cups 10pcs,Pearl Paint,Mont Marte,155.86,1,79.5,49,Credit Card,Delivered
+1390,2025-12-18,Serene MacMurray,smacmurrayrd@apache.org,Parañaque,Mimaropa,Mont Marte Metallic Acrylic Paint 8-Piece Set,Brushes,Pentel,1627.02,1,71.16,0,Credit Card,Cancelled
+1390,2025-11-01,Melosa Lermit,mlermitre@blog.com,Quezon City,Ilocos Region,Winsor & Newton Galeria Acrylic 120ml Titanium White,Brushes,Faber-Castell,1137.36,1,1.82,79,GCash,Delivered
+1162,2025-09-28,Dacia Alabone,dalabonerf@java.com,Davao City,CAR,Liquitex Pouring Medium 473ml,Glitter Paint,DecoArt,279.01,1,32.12,49,ShopeePay,Delivered
+1173,2025-09-28,Antone Adolthine,aadolthinerg@gravatar.com,Las Piñas,Calabarzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Fluid Acrylic,Princeton,730.59,3,12.43,49,COD,Shipped
+1192,2025-06-04,Aurilia Martugin,amartuginrh@prnewswire.com,Taguig,Ilocos Region,Palette Knife Stainless Steel 5pc Set,Palette Knives,Princeton,349.75,2,44.69,99,GCash,Cancelled
+1032,2025-06-06,Fredrika Davidovitz,fdavidovitzri@fda.gov,Iloilo City,Eastern Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Stretched Canvas,Arteza,663.27,1,79.67,39,ShopeePay,Delivered
+1314,2025-10-10,Kalindi Mc Comb,kmcrj@mlb.com,Bacolod,NCR,Liquitex Pouring Medium 473ml,Pouring Medium,Princeton,1385.19,2,35.34,49,Maya,Delivered
+1104,2025-01-19,Quint Copins,qcopinsrk@surveymonkey.com,Cebu City,Western Visayas,Princeton Round Brush Set 6pcs,Fluid Acrylic,Arteza,1940.95,2,22.58,79,ShopeePay,Shipped
+1222,2025-08-06,Sonja Muzzlewhite,smuzzlewhiterl@technorati.com,Parañaque,CAR,Sakura Koi Pearl Acrylic Paint Set 12 Colors,Palette Knives,Liquitex,641.69,2,48.13,99,Maya,Shipped
+1293,2025-03-12,Zoe Doubleday,zdoubledayrm@sphinn.com,Las Piñas,Central Luzon,Mont Marte Metallic Acrylic Paint 8-Piece Set,Neon Paint,Pentel,2236.38,3,24.75,0,GCash,Delivered
+1276,2025-02-04,Yehudit De Ortega,ydern@ustream.tv,Manila,Central Visayas,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Fluid Acrylic,Princeton,2295.49,2,47.23,79,GCash,Cancelled
+1078,2025-02-11,Karylin Fretter,kfretterro@marketwatch.com,Bacolod,Central Luzon,Liquitex Pouring Medium 473ml,Palette Knives,Daler-Rowney,2349.98,1,0.14,39,COD,Shipped
+1274,2025-02-25,Margret Seiter,mseiterrp@engadget.com,Marikina,Davao Region,Pebeo Studio Acrylics Neon Pouring Colors 6x45ml,Pouring Paint,Sakura,651.16,3,85.11,0,Maya,Shipped
+1037,2025-02-19,Vida Barks,vbarksrq@bandcamp.com,Davao City,Cagayan Valley,Palette Knife Stainless Steel 5pc Set,Mixing Tools,Pentel,1047.09,1,35.37,39,Maya,Cancelled
+1228,2025-04-05,Herman Croom,hcroomrr@e-recht24.de,Marikina,Calabarzon,Arteza Acrylic Pouring Paint Set 12 Colors 60ml,Pouring Paint,Daler-Rowney,1122.68,3,9.35,39,COD,Delivered
